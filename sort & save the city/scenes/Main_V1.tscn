@@ -1,0 +1,635 @@
+[gd_scene format=3 uid="uid://chdsycylaora5"]
+
+[ext_resource type="Script" uid="uid://bi21bq8fhqb44" path="res://scenes/Main_V1.gd" id="1_17hi1"]
+[ext_resource type="PackedScene" uid="uid://mijiiwy08bpi" path="res://scenes/trash_item.tscn" id="3_vb7n3"]
+[ext_resource type="Texture2D" uid="uid://b20td2lhwdi4s" path="res://assets/trash/Organik3.png" id="4_k51j8"]
+[ext_resource type="Texture2D" uid="uid://wo3yxmpssdne" path="res://assets/trash/Organik2.png" id="4_qgcph"]
+[ext_resource type="Texture2D" uid="uid://dvjnkbm88rr4w" path="res://assets/trash/Anorgani1.png" id="5_hb3cm"]
+[ext_resource type="Texture2D" uid="uid://depreys3su6jb" path="res://assets/trash/Anorganik2.png" id="6_s4th0"]
+[ext_resource type="Texture2D" uid="uid://bs2ejarj6jakr" path="res://assets/trash/DaurUlang1.png" id="7_2mh5i"]
+[ext_resource type="Texture2D" uid="uid://bg0qqyajrgsw2" path="res://assets/trash/Anorganik3.png" id="7_qgcph"]
+[ext_resource type="Texture2D" uid="uid://8mis6234lxsr" path="res://assets/trash/DaurUlang2.png" id="8_eb0yd"]
+[ext_resource type="Texture2D" uid="uid://bjik4aapddv1s" path="res://assets/trash/B3(1).png" id="9_gnn5t"]
+[ext_resource type="Texture2D" uid="uid://doftlf8f21gha" path="res://assets/trash/DaurUlang3.png" id="10_hb3cm"]
+[ext_resource type="Texture2D" uid="uid://8wltqyd2y3xf" path="res://assets/trash/B3(2).png" id="10_w2rd2"]
+[ext_resource type="Texture2D" uid="uid://ccsqr8vdm00kn" path="res://assets/heart/Heart.png" id="11_5i41t"]
+[ext_resource type="PackedScene" uid="uid://dgu64mskuh2ym" path="res://scenes/bin.tscn" id="12_3cn1h"]
+[ext_resource type="Texture2D" uid="uid://bka4k1ww00hxi" path="res://assets/trash/B3(3).png" id="13_s4th0"]
+[ext_resource type="Texture2D" uid="uid://b8htgxoltivlm" path="res://assets/bins/Biru.png" id="13_x8lka"]
+[ext_resource type="Texture2D" uid="uid://bjlfg75pww48o" path="res://assets/bins/Kuning.png" id="14_d8of3"]
+[ext_resource type="Texture2D" uid="uid://da1fbcq2mufl1" path="res://assets/bins/Merah.png" id="15_3e6c0"]
+[ext_resource type="Texture2D" uid="uid://cx61x77s4006j" path="res://assets/cards/sampah.jpeg" id="15_17hi1"]
+[ext_resource type="Script" path="res://scenes/pause_handler.gd" id="16_pause"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_sgp6g"]
+load_path = "res://.godot/imported/bg_kotor.jpg-efecc582a4c4fecccf9f1be0e8f7cbfb.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jkv2x"]
+size = Vector2(33, 38)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jbj1t"]
+size = Vector2(30, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_muem4"]
+size = Vector2(30, 41)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dp3eg"]
+size = Vector2(28, 41)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0ld40"]
+size = Vector2(40, 34)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gqmmt"]
+size = Vector2(34, 35)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yc10j"]
+size = Vector2(24, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jscy8"]
+size = Vector2(39, 36)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6eadl"]
+size = Vector2(113, 107.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8stpq"]
+size = Vector2(112.5, 112)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_toidh"]
+size = Vector2(112, 110.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j7yyp"]
+size = Vector2(111, 112)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_muem4"]
+content_margin_left = 20.0
+content_margin_top = 20.0
+content_margin_right = 20.0
+content_margin_bottom = 20.0
+bg_color = Color(0.9607843, 0.92156863, 0.8784314, 0.78431374)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="Main_V1" type="Node2D" unique_id=1364011108]
+script = ExtResource("1_17hi1")
+
+[node name="Background" type="TextureRect" parent="." unique_id=262474135]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BgKotor" type="Sprite2D" parent="." unique_id=517364965]
+position = Vector2(577, 322)
+scale = Vector2(0.85, 0.85)
+texture = SubResource("CompressedTexture2D_sgp6g")
+
+[node name="TrashContainer" type="Node2D" parent="." unique_id=584027085]
+z_index = 1
+
+[node name="TrashOrganik1" parent="TrashContainer" unique_id=1576077094 instance=ExtResource("3_vb7n3")]
+
+[node name="Sprite2D" parent="TrashContainer/TrashOrganik1" index="0" unique_id=1807455884]
+position = Vector2(270, 519)
+scale = Vector2(0.2, 0.2)
+
+[node name="CollisionShape2D" parent="TrashContainer/TrashOrganik1" index="1" unique_id=1985971720]
+position = Vector2(269.5, 519)
+shape = SubResource("RectangleShape2D_jkv2x")
+
+[node name="TrashOrganik2" parent="TrashContainer" unique_id=1360227878 instance=ExtResource("3_vb7n3")]
+
+[node name="Sprite2D" parent="TrashContainer/TrashOrganik2" index="0" unique_id=1807455884]
+position = Vector2(862, 355.00003)
+scale = Vector2(0.2, 0.194)
+texture = ExtResource("4_qgcph")
+
+[node name="CollisionShape2D" parent="TrashContainer/TrashOrganik2" index="1" unique_id=1985971720]
+position = Vector2(862, 355)
+shape = SubResource("RectangleShape2D_jbj1t")
+
+[node name="TrashOrganik3" parent="TrashContainer" unique_id=344105070 instance=ExtResource("3_vb7n3")]
+
+[node name="Sprite2D" parent="TrashContainer/TrashOrganik3" index="0" unique_id=1807455884]
+position = Vector2(439, 323.00003)
+scale = Vector2(0.2, 0.194)
+texture = ExtResource("4_k51j8")
+
+[node name="CollisionShape2D" parent="TrashContainer/TrashOrganik3" index="1" unique_id=1985971720]
+position = Vector2(438, 323)
+shape = SubResource("RectangleShape2D_jbj1t")
+
+[node name="TrashAnorganik1" parent="TrashContainer" unique_id=1014044961 instance=ExtResource("3_vb7n3")]
+trash_type = "anorganic"
+
+[node name="Sprite2D" parent="TrashContainer/TrashAnorganik1" index="0" unique_id=1807455884]
+position = Vector2(884, 438)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("5_hb3cm")
+
+[node name="CollisionShape2D" parent="TrashContainer/TrashAnorganik1" index="1" unique_id=1985971720]
+position = Vector2(882, 438.5)
+shape = SubResource("RectangleShape2D_muem4")
+
+[node name="TrashAnorganik2" parent="TrashContainer" unique_id=453718040 instance=ExtResource("3_vb7n3")]
+trash_type = "anorganic"
+
+[node name="Sprite2D" parent="TrashContainer/TrashAnorganik2" index="0" unique_id=1807455884]
+position = Vector2(505, 395)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("6_s4th0")
+
+[node name="CollisionShape2D" parent="TrashContainer/TrashAnorganik2" index="1" unique_id=1985971720]
+position = Vector2(505, 395.5)
+shape = SubResource("RectangleShape2D_dp3eg")
+
+[node name="TrashAnorganik3" parent="TrashContainer" unique_id=1946858502 instance=ExtResource("3_vb7n3")]
+trash_type = "anorganic"
+
+[node name="Sprite2D" parent="TrashContainer/TrashAnorganik3" index="0" unique_id=1807455884]
+position = Vector2(754, 321)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("7_qgcph")
+
+[node name="CollisionShape2D" parent="TrashContainer/TrashAnorganik3" index="1" unique_id=1985971720]
+position = Vector2(754, 323)
+shape = SubResource("RectangleShape2D_dp3eg")
+
+[node name="TrashDaurUlang1" parent="TrashContainer" unique_id=259511861 instance=ExtResource("3_vb7n3")]
+trash_type = "recycle"
+
+[node name="Sprite2D" parent="TrashContainer/TrashDaurUlang1" index="0" unique_id=1807455884]
+position = Vector2(177.00003, 514.025)
+scale = Vector2(0.1, 0.09980843)
+texture = ExtResource("7_2mh5i")
+
+[node name="CollisionShape2D" parent="TrashContainer/TrashDaurUlang1" index="1" unique_id=1985971720]
+position = Vector2(175, 513)
+shape = SubResource("RectangleShape2D_0ld40")
+
+[node name="TrashDaurUlang2" parent="TrashContainer" unique_id=274296849 instance=ExtResource("3_vb7n3")]
+trash_type = "recycle"
+
+[node name="Sprite2D" parent="TrashContainer/TrashDaurUlang2" index="0" unique_id=1807455884]
+position = Vector2(622, 307.00003)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("8_eb0yd")
+
+[node name="CollisionShape2D" parent="TrashContainer/TrashDaurUlang2" index="1" unique_id=1985971720]
+position = Vector2(622, 304.5)
+shape = SubResource("RectangleShape2D_gqmmt")
+
+[node name="TrashDaurUlang3" parent="TrashContainer" unique_id=1737176249 instance=ExtResource("3_vb7n3")]
+trash_type = "recycle"
+
+[node name="Sprite2D" parent="TrashContainer/TrashDaurUlang3" index="0" unique_id=1807455884]
+position = Vector2(645, 374)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("10_hb3cm")
+
+[node name="CollisionShape2D" parent="TrashContainer/TrashDaurUlang3" index="1" unique_id=1985971720]
+position = Vector2(645, 374)
+shape = SubResource("RectangleShape2D_gqmmt")
+
+[node name="TrashB3(1)" parent="TrashContainer" unique_id=680915349 instance=ExtResource("3_vb7n3")]
+trash_type = "B3"
+
+[node name="Sprite2D" parent="TrashContainer/TrashB3(1)" index="0" unique_id=1807455884]
+position = Vector2(265, 302)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("9_gnn5t")
+
+[node name="CollisionShape2D" parent="TrashContainer/TrashB3(1)" index="1" unique_id=1985971720]
+position = Vector2(264, 303)
+shape = SubResource("RectangleShape2D_yc10j")
+
+[node name="TrashB3(2)" parent="TrashContainer" unique_id=550810788 instance=ExtResource("3_vb7n3")]
+trash_type = "B3"
+
+[node name="Sprite2D" parent="TrashContainer/TrashB3(2)" index="0" unique_id=1807455884]
+position = Vector2(951, 582)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("10_w2rd2")
+
+[node name="CollisionShape2D" parent="TrashContainer/TrashB3(2)" index="1" unique_id=1985971720]
+position = Vector2(949.5, 584)
+shape = SubResource("RectangleShape2D_jscy8")
+
+[node name="TrashB3(3)" parent="TrashContainer" unique_id=1680049820 instance=ExtResource("3_vb7n3")]
+trash_type = "B3"
+
+[node name="Sprite2D" parent="TrashContainer/TrashB3(3)" index="0" unique_id=1807455884]
+position = Vector2(548, 290.00003)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("13_s4th0")
+
+[node name="CollisionShape2D" parent="TrashContainer/TrashB3(3)" index="1" unique_id=1985971720]
+position = Vector2(543, 289)
+shape = SubResource("RectangleShape2D_jscy8")
+
+[node name="BinsContainer" type="HBoxContainer" parent="." unique_id=169811712]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Organik" parent="." unique_id=23188233 instance=ExtResource("12_3cn1h")]
+
+[node name="Sprite2D" parent="Organik" index="0" unique_id=1469206937]
+position = Vector2(360.175, 581.975)
+scale = Vector2(0.22598788, 0.21085192)
+
+[node name="CollisionShape2D" parent="Organik" index="1" unique_id=638672333]
+position = Vector2(359, 579)
+shape = SubResource("RectangleShape2D_6eadl")
+
+[node name="Anorganik" parent="." unique_id=2045648478 instance=ExtResource("12_3cn1h")]
+position = Vector2(169, -14)
+bin_type = "anorganic"
+
+[node name="Sprite2D" parent="Anorganik" index="0" unique_id=1469206937]
+position = Vector2(324, 596)
+scale = Vector2(0.37630197, 0.3413034)
+texture = ExtResource("13_x8lka")
+
+[node name="CollisionShape2D" parent="Anorganik" index="1" unique_id=638672333]
+position = Vector2(322, 593)
+shape = SubResource("RectangleShape2D_8stpq")
+
+[node name="Recycle" parent="." unique_id=1671495446 instance=ExtResource("12_3cn1h")]
+position = Vector2(332, -62)
+bin_type = "recycle"
+
+[node name="Sprite2D" parent="Recycle" index="0" unique_id=1469206937]
+position = Vector2(319.05, 641.175)
+scale = Vector2(0.20191252, 0.21823026)
+texture = ExtResource("14_d8of3")
+
+[node name="CollisionShape2D" parent="Recycle" index="1" unique_id=638672333]
+position = Vector2(324, 643)
+shape = SubResource("RectangleShape2D_toidh")
+
+[node name="B3" parent="." unique_id=1770929466 instance=ExtResource("12_3cn1h")]
+position = Vector2(501, -99)
+bin_type = "B3"
+
+[node name="Sprite2D" parent="B3" index="0" unique_id=1469206937]
+position = Vector2(284, 681)
+scale = Vector2(0.21557535, 0.21801542)
+texture = ExtResource("15_3e6c0")
+
+[node name="CollisionShape2D" parent="B3" index="1" unique_id=638672333]
+position = Vector2(283, 676)
+shape = SubResource("RectangleShape2D_j7yyp")
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=286113221]
+
+[node name="ScoreLabel" type="Label" parent="UI" unique_id=921409823]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -53.0
+offset_bottom = 23.0
+grow_horizontal = 0
+text = "Skor: 0"
+
+[node name="TimerLabel" type="Label" parent="UI" unique_id=1357924680]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -90.0
+offset_top = 8.0
+offset_right = 90.0
+offset_bottom = 40.0
+grow_horizontal = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 24
+text = "Waktu: 00:00"
+horizontal_alignment = 1
+
+[node name="LivesContainer" type="HBoxContainer" parent="UI" unique_id=180359411]
+offset_left = 3.0
+offset_top = 5.0
+offset_right = 146.0
+offset_bottom = 50.0
+theme_override_constants/separation = 1
+
+[node name="Heart1" type="TextureRect" parent="UI/LivesContainer" unique_id=1344589867]
+custom_minimum_size = Vector2(45, 45)
+layout_mode = 2
+texture = ExtResource("11_5i41t")
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_group_ = true
+
+[node name="Heart2" type="TextureRect" parent="UI/LivesContainer" unique_id=2104890525]
+custom_minimum_size = Vector2(45, 45)
+layout_mode = 2
+texture = ExtResource("11_5i41t")
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_group_ = true
+
+[node name="Heart3" type="TextureRect" parent="UI/LivesContainer" unique_id=1813153312]
+custom_minimum_size = Vector2(45, 45)
+layout_mode = 2
+texture = ExtResource("11_5i41t")
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_group_ = true
+
+[node name="PopupInfo" type="Label" parent="UI" unique_id=1556718922]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 0.3019608, 0.3019608, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 26
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="InfoPanel" type="Panel" parent="UI" unique_id=2096809952]
+z_index = 10
+custom_minimum_size = Vector2(800, 450)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = -324.0
+offset_right = 224.0
+offset_bottom = 126.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_muem4")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/InfoPanel" unique_id=1900126936]
+layout_mode = 0
+offset_right = 799.0
+offset_bottom = 448.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="UI/InfoPanel/VBoxContainer" unique_id=637851582]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="UI/InfoPanel/VBoxContainer/HBoxContainer" unique_id=1107028431]
+custom_minimum_size = Vector2(250, 350)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("15_17hi1")
+expand_mode = 1
+
+[node name="InfoTextLabel" type="RichTextLabel" parent="UI/InfoPanel/VBoxContainer/HBoxContainer" unique_id=1049880572]
+custom_minimum_size = Vector2(300, 250)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+bbcode_enabled = true
+text = "[b][color=#2c3e50]KATEGORI SAMPAH:[/color][/b]
+
+[b][color=#27ae60]1. Sampah Organik[/color][/b]
+• [i]Penjelasan:[/i] Sampah dari sisa makhluk hidup yang bisa membusuk alami dan menyatu dengan tanah.
+• [i]Contoh:[/i] Sisa makanan, kulit buah (pisang, jeruk), sayuran busuk, dan daun kering.
+
+[b][color=#2980b9]2. Sampah Anorganik[/color][/b]
+• [i]Penjelasan:[/i] Sampah buatan pabrik yang sangat kaku dan sulit terurai oleh tanah.
+• [i]Contoh:[/i] Kantong plastik, botol air mineral, bungkus snack, styrofoam, dan sedotan.
+
+[b][color=#d35400]3. Sampah Daur Ulang[/color][/b]
+• [i]Penjelasan:[/i] Sampah yang bisa diolah kembali oleh pabrik menjadi barang baru yang berguna.
+• [i]Contoh:[/i] Kertas buku, kardus paket, majalah bekas, kaleng minuman, dan botol kaca.
+
+[b][color=#c0392b]4. Sampah B3 (Bahan Berbahaya & Beracun)[/color][/b]
+• [i]Penjelasan:[/i] Limbah khusus beracun yang bisa membahayakan kesehatan dan lingkungan sekitar.
+• [i]Contoh:[/i] Baterai bekas jam/mainan, lampu neon rusak, dan kaleng semprotan nyamuk."
+
+[node name="NextButton" type="Button" parent="UI/InfoPanel" unique_id=1666294431]
+layout_mode = 0
+offset_left = 371.0
+offset_top = 382.0
+offset_right = 456.0
+offset_bottom = 413.0
+size_flags_horizontal = 4
+text = "Lanjut >"
+icon_alignment = 1
+
+[node name="SampahImage" type="TextureButton" parent="UI" unique_id=1246342536]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -211.0
+offset_bottom = 229.0
+grow_horizontal = 0
+scale = Vector2(0.2, 0.2)
+texture_normal = ExtResource("15_17hi1")
+
+[node name="CategoryLabel" type="Label" parent="UI" unique_id=791240360]
+custom_minimum_size = Vector2(150, 30)
+offset_left = 1033.0
+offset_top = 101.0
+offset_right = 1183.0
+offset_bottom = 148.0
+theme_override_font_sizes/font_size = 15
+text = "kategori
+sampah"
+horizontal_alignment = 1
+
+[node name="GameOverPanel" type="ColorRect" parent="UI" unique_id=214783726]
+z_index = 20
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.25, 0, 0, 0.7)
+
+[node name="CenterContainer" type="CenterContainer" parent="UI/GameOverPanel" unique_id=1510568900]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/GameOverPanel/CenterContainer" unique_id=1510568901]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Title" type="Label" parent="UI/GameOverPanel/CenterContainer/VBoxContainer" unique_id=557548347]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.35, 0.3, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 64
+text = "GAME OVER"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Subtitle" type="Label" parent="UI/GameOverPanel/CenterContainer/VBoxContainer" unique_id=557548348]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 28
+text = "Ayo, kamu pasti bisa!"
+horizontal_alignment = 1
+
+[node name="ScoreResult" type="Label" parent="UI/GameOverPanel/CenterContainer/VBoxContainer" unique_id=557548349]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 24
+text = "Skor: 0"
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="UI/GameOverPanel/CenterContainer/VBoxContainer" unique_id=1492810067]
+custom_minimum_size = Vector2(260, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 30
+text = "Coba Lagi"
+
+[node name="WinPanel" type="ColorRect" parent="UI" unique_id=54037735]
+z_index = 20
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0.15, 0, 0.7)
+
+[node name="CenterContainer" type="CenterContainer" parent="UI/WinPanel" unique_id=1992136120]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/WinPanel/CenterContainer" unique_id=1992136121]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Title" type="Label" parent="UI/WinPanel/CenterContainer/VBoxContainer" unique_id=1992136122]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.45, 1, 0.5, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 56
+text = "SELAMAT!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Subtitle" type="Label" parent="UI/WinPanel/CenterContainer/VBoxContainer" unique_id=1992136123]
+custom_minimum_size = Vector2(700, 0)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 28
+text = "Kamu telah menyelamatkan kota dari sampah!"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="ScoreResult" type="Label" parent="UI/WinPanel/CenterContainer/VBoxContainer" unique_id=1992136124]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 24
+text = "Skor: 0"
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="UI/WinPanel/CenterContainer/VBoxContainer" unique_id=1992136125]
+custom_minimum_size = Vector2(260, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 30
+text = "Main Lagi"
+
+[node name="NextButton" type="Button" parent="UI/WinPanel/CenterContainer/VBoxContainer" unique_id=1992136130]
+custom_minimum_size = Vector2(260, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 30
+text = "Next >"
+
+[node name="PauseButton" type="Button" parent="UI" unique_id=1357924701]
+process_mode = 3
+offset_left = 160.0
+offset_top = 8.0
+offset_right = 250.0
+offset_bottom = 44.0
+theme_override_font_sizes/font_size = 18
+text = "Jeda"
+
+[node name="PauseHandler" type="Node" parent="UI" unique_id=1357924702]
+process_mode = 3
+script = ExtResource("16_pause")
+
+[node name="PausePanel" type="ColorRect" parent="UI" unique_id=1357924703]
+process_mode = 3
+visible = false
+z_index = 30
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.65)
+
+[node name="CenterContainer" type="CenterContainer" parent="UI/PausePanel" unique_id=1357924704]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/PausePanel/CenterContainer" unique_id=1357924705]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Title" type="Label" parent="UI/PausePanel/CenterContainer/VBoxContainer" unique_id=1357924706]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 56
+text = "PAUSE"
+horizontal_alignment = 1
+
+[node name="ResumeButton" type="Button" parent="UI/PausePanel/CenterContainer/VBoxContainer" unique_id=1357924707]
+custom_minimum_size = Vector2(260, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 28
+text = "Lanjutkan"
+
+[node name="RestartButton" type="Button" parent="UI/PausePanel/CenterContainer/VBoxContainer" unique_id=1357924708]
+custom_minimum_size = Vector2(260, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 28
+text = "Mulai Ulang"
+
+[connection signal="pressed" from="UI/GameOverPanel/CenterContainer/VBoxContainer/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="UI/WinPanel/CenterContainer/VBoxContainer/Button" to="." method="_on_button_pressed"]
+
+[editable path="TrashContainer/TrashOrganik1"]
+[editable path="TrashContainer/TrashOrganik2"]
+[editable path="TrashContainer/TrashOrganik3"]
+[editable path="TrashContainer/TrashAnorganik1"]
+[editable path="TrashContainer/TrashAnorganik2"]
+[editable path="TrashContainer/TrashAnorganik3"]
+[editable path="TrashContainer/TrashDaurUlang1"]
+[editable path="TrashContainer/TrashDaurUlang2"]
+[editable path="TrashContainer/TrashDaurUlang3"]
+[editable path="TrashContainer/TrashB3(1)"]
+[editable path="TrashContainer/TrashB3(2)"]
+[editable path="TrashContainer/TrashB3(3)"]
+[editable path="Organik"]
+[editable path="Anorganik"]
+[editable path="Recycle"]
+[editable path="B3"]

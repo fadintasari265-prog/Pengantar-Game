@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dgu64mskuh2ym"]
+
+[ext_resource type="Script" uid="uid://uhl5ey3op47b" path="res://scenes/bin.gd" id="1_688sc"]
+[ext_resource type="Texture2D" uid="uid://tvt7pjlav3kg" path="res://assets/bins/Hijau.png" id="2_kk33v"]
+
+[node name="Bin" type="Area2D" unique_id=23188233]
+script = ExtResource("1_688sc")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1469206937]
+position = Vector2(445, 404)
+texture = ExtResource("2_kk33v")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=638672333]

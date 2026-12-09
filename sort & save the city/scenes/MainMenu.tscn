@@ -1,0 +1,285 @@
+[gd_scene format=3 uid="uid://q6ahp0l3dg3s"]
+
+[ext_resource type="Script" uid="uid://cbvc44ltv72h5" path="res://scenes/main_menu.gd" id="1_menu"]
+[ext_resource type="Texture2D" uid="uid://b6dsloqe40pte" path="res://assets/backgrounds/bg_kotor.jpg" id="2_bg"]
+[ext_resource type="Texture2D" uid="uid://clj46fhqgthvx" path="res://assets/maskot/normal.png" id="4_mimo"]
+[ext_resource type="Texture2D" uid="uid://4tjakfmh6q4o" path="res://assets/Title/asri.png" id="5_l72w3"]
+[ext_resource type="Texture2D" uid="uid://c6r5f36kypogl" path="res://assets/player/PlayerNormal.png" id="5_player"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_normal"]
+bg_color = Color(0.17, 0.62, 0.35, 1)
+border_width_bottom = 6
+border_color = Color(0.08, 0.4, 0.2, 1)
+corner_radius_top_left = 18
+corner_radius_top_right = 18
+corner_radius_bottom_right = 18
+corner_radius_bottom_left = 18
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pressed"]
+bg_color = Color(0.12, 0.5, 0.28, 1)
+border_width_top = 4
+border_color = Color(0.08, 0.4, 0.2, 1)
+corner_radius_top_left = 18
+corner_radius_top_right = 18
+corner_radius_bottom_right = 18
+corner_radius_bottom_left = 18
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hover"]
+bg_color = Color(0.24, 0.74, 0.43, 1)
+border_width_bottom = 6
+border_color = Color(0.08, 0.4, 0.2, 1)
+corner_radius_top_left = 18
+corner_radius_top_right = 18
+corner_radius_bottom_right = 18
+corner_radius_bottom_left = 18
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_blue"]
+bg_color = Color(0.16, 0.5, 0.74, 1)
+border_width_bottom = 6
+border_color = Color(0.08, 0.3, 0.5, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_blue_pressed"]
+bg_color = Color(0.12, 0.4, 0.62, 1)
+border_width_top = 4
+border_color = Color(0.08, 0.3, 0.5, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_blue_hover"]
+bg_color = Color(0.24, 0.6, 0.86, 1)
+border_width_bottom = 6
+border_color = Color(0.08, 0.3, 0.5, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_card"]
+content_margin_left = 28.0
+content_margin_top = 22.0
+content_margin_right = 28.0
+content_margin_bottom = 22.0
+bg_color = Color(0.9607843, 0.92156863, 0.8784314, 0.97)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[node name="MainMenu" type="Control" unique_id=1585690554]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_menu")
+
+[node name="Background" type="TextureRect" parent="." unique_id=920708358]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Dim" type="ColorRect" parent="." unique_id=637731553]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0.25)
+
+[node name="Player" type="TextureRect" parent="." unique_id=2029626341]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 70.0
+offset_top = -300.0
+offset_right = 330.0
+offset_bottom = -40.0
+grow_vertical = 0
+mouse_filter = 2
+texture = ExtResource("5_player")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Mimo" type="TextureRect" parent="." unique_id=1232948551]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -330.0
+offset_top = -300.0
+offset_right = -70.0
+offset_bottom = -40.0
+grow_horizontal = 0
+grow_vertical = 0
+mouse_filter = 2
+texture = ExtResource("4_mimo")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Title" type="TextureRect" parent="." unique_id=1439830747]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -380.0
+offset_top = -10.0
+offset_right = 380.0
+offset_bottom = 400.0
+grow_horizontal = 2
+mouse_filter = 2
+texture = ExtResource("5_l72w3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StartButton" type="Button" parent="." unique_id=869536285]
+custom_minimum_size = Vector2(280, 76)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -140.0
+offset_top = -200.0
+offset_right = 140.0
+offset_bottom = -124.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0.2, 0.08, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 38
+theme_override_styles/normal = SubResource("StyleBoxFlat_normal")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_pressed")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_hover")
+text = "START"
+
+[node name="HowToButton" type="Button" parent="." unique_id=576554999]
+custom_minimum_size = Vector2(280, 60)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -140.0
+offset_top = -110.0
+offset_right = 140.0
+offset_bottom = -50.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0.1, 0.25, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 28
+theme_override_styles/normal = SubResource("StyleBoxFlat_blue")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_blue_pressed")
+theme_override_styles/hover = SubResource("StyleBoxFlat_blue_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_blue_hover")
+text = "CARA BERMAIN"
+
+[node name="HowToPanel" type="Control" parent="." unique_id=734957909]
+visible = false
+z_index = 10
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Blocker" type="ColorRect" parent="HowToPanel" unique_id=524065644]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.6)
+
+[node name="Card" type="PanelContainer" parent="HowToPanel" unique_id=1289158284]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -390.0
+offset_top = -290.0
+offset_right = 390.0
+offset_bottom = 290.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_card")
+
+[node name="VBox" type="VBoxContainer" parent="HowToPanel/Card" unique_id=1624306544]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Title" type="Label" parent="HowToPanel/Card/VBox" unique_id=322219241]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.17, 0.24, 0.31, 1)
+theme_override_font_sizes/font_size = 34
+text = "CARA BERMAIN"
+horizontal_alignment = 1
+
+[node name="Content" type="RichTextLabel" parent="HowToPanel/Card/VBox" unique_id=2011480531]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/normal_font_size = 19
+theme_override_font_sizes/bold_font_size = 19
+bbcode_enabled = true
+text = "[b][color=#2c3e50]TUJUAN[/color][/b]
+Bersihkan Kota Ceria dengan memilah semua sampah ke tong yang tepat!
+
+[b][color=#2c3e50]CARA MAIN[/color][/b]
+• [b]Klik 2 kali pada touchpad[/b] di sampah (ketukan kedua ditahan), lalu [b]geser ke arah tong[/b] yang sesuai dan lepaskan. Jika memakai mouse, cukup tekan dan seret.
+• Jawaban benar: [b]+10 poin[/b] dan sampah hilang dari kota.
+• Jawaban salah: [b]kehilangan 1 hati[/b] dan sampah kembali ke tempat semula.
+• Kamu punya [b]3 hati[/b]. Jika habis, permainan berakhir dan kamu mengulang ronde.
+• Bersihkan [b]semua sampah[/b] untuk menang!
+
+[b][color=#2c3e50]WARNA TONG SAMPAH[/color][/b]
+• [b][color=#27ae60]Hijau[/color][/b] : Sampah Organik (sisa makanan, kulit buah, daun)
+• [b][color=#2980b9]Biru[/color][/b] : Sampah Anorganik (plastik, botol, styrofoam)
+• [b][color=#b7950b]Kuning[/color][/b] : Sampah Daur Ulang (kertas, kardus, kaleng, kaca)
+• [b][color=#c0392b]Merah[/color][/b] : Sampah B3 (baterai, lampu neon, semprotan nyamuk)
+
+[b][color=#2c3e50]TIPS[/color][/b]
+• Lupa kategorinya? Klik [b]gambar kartu di pojok kanan atas[/b] untuk membaca penjelasan.
+• Ada [b]timer[/b] di tengah atas layar. Coba selesaikan secepat mungkin!
+• Tekan tombol [b]Jeda[/b] atau tombol [b]ESC[/b] untuk menghentikan permainan sementara.
+• Poin dari ronde sebelumnya [b]tetap tersimpan[/b] dan baru hilang saat game ditutup."
+
+[node name="CloseButton" type="Button" parent="HowToPanel/Card/VBox" unique_id=1090401810]
+custom_minimum_size = Vector2(200, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 24
+text = "Tutup"

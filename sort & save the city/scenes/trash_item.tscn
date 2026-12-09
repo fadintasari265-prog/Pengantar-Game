@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://mijiiwy08bpi"]
+
+[ext_resource type="Script" uid="uid://6eqp2ei07w3c" path="res://scenes/trash_item.gd" id="1_6eadl"]
+[ext_resource type="Texture2D" uid="uid://dytumx6xq7mbb" path="res://assets/trash/Organik1.png" id="1_a56e1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_a8y0u"]
+size = Vector2(137, 150)
+
+[node name="TrashItem" type="Area2D" unique_id=1576077094]
+script = ExtResource("1_6eadl")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1807455884]
+texture = ExtResource("1_a56e1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1985971720]
+position = Vector2(-0.5, -2)
+shape = SubResource("RectangleShape2D_a8y0u")

@@ -1,0 +1,227 @@
+[gd_scene format=3 uid="uid://t235ewy43cxi"]
+
+[ext_resource type="Script" uid="uid://bl8laqxjjehgc" path="res://scenes/intro_scene.gd" id="1_yr2gr"]
+[ext_resource type="Texture2D" uid="uid://b6dsloqe40pte" path="res://assets/backgrounds/bg_kotor.jpg" id="2_nifp7"]
+[ext_resource type="Texture2D" uid="uid://clj46fhqgthvx" path="res://assets/maskot/normal.png" id="3_0vfxv"]
+[ext_resource type="Texture2D" uid="uid://c6r5f36kypogl" path="res://assets/player/PlayerNormal.png" id="4_6tor5"]
+[ext_resource type="Texture2D" uid="uid://4tjakfmh6q4o" path="res://assets/Title/asri.png" id="4_yr2gr"]
+[ext_resource type="Texture2D" uid="uid://cx61x77s4006j" path="res://assets/cards/sampah.jpeg" id="5_nx802"]
+[ext_resource type="Script" uid="uid://6y43772mxhai" path="res://scenes/bg_fill.gd" id="9_bgfill"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dlgbox"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3uwhn"]
+content_margin_left = 15.0
+content_margin_top = 15.0
+content_margin_right = 15.0
+content_margin_bottom = 15.0
+bg_color = Color(0.9607843, 0.9607843, 0.8627451, 0.78431374)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_k6el7"]
+content_margin_left = 20.0
+content_margin_top = 20.0
+content_margin_right = 20.0
+content_margin_bottom = 20.0
+bg_color = Color(0.9607843, 0.92156863, 0.8784314, 0.78431374)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nx802"]
+bg_color = Color(0.9607843, 0.92156863, 0.8784314, 0.78431374)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="IntroScene_tscn" type="Control" unique_id=1124976025]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = -324.0
+offset_right = 576.0
+offset_bottom = 324.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_yr2gr")
+
+[node name="Background" type="TextureRect" parent="." unique_id=209773701]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_nifp7")
+expand_mode = 1
+stretch_mode = 6
+script = ExtResource("9_bgfill")
+
+[node name="GameTitleBanner" type="TextureRect" parent="." unique_id=1869555781]
+custom_minimum_size = Vector2(520, 90)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -260.0
+offset_right = 260.0
+offset_bottom = 110.0
+grow_horizontal = 2
+texture = ExtResource("4_yr2gr")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="MimoCharacter" type="TextureRect" parent="." unique_id=464518614]
+layout_mode = 0
+offset_left = 914.0
+offset_top = 330.0
+offset_right = 1414.0
+offset_bottom = 830.0
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("3_0vfxv")
+
+[node name="PlayerCharacter" type="TextureRect" parent="." unique_id=1873609190]
+layout_mode = 0
+offset_left = 59.0
+offset_top = 325.0
+offset_right = 559.0
+offset_bottom = 825.0
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("4_6tor5")
+
+[node name="DialogueBox" type="Panel" parent="." unique_id=1021305379]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_dlgbox")
+
+[node name="SpeakerLabel" type="Label" parent="DialogueBox" unique_id=312051948]
+layout_mode = 0
+offset_left = 114.0
+offset_top = 448.0
+offset_right = 177.0
+offset_bottom = 476.0
+theme_override_font_sizes/font_size = 20
+text = "Narasi"
+
+[node name="DialogueLabel" type="Label" parent="DialogueBox" unique_id=2009689491]
+layout_mode = 0
+offset_left = 98.0
+offset_top = 484.0
+offset_right = 1023.0
+offset_bottom = 590.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_3uwhn")
+autowrap_mode = 3
+
+[node name="NextButton" type="Button" parent="DialogueBox" unique_id=544105146]
+layout_mode = 0
+offset_left = 926.0
+offset_top = 545.0
+offset_right = 997.0
+offset_bottom = 576.0
+text = "Lanjut >"
+
+[node name="MimoNameLabel" type="Label" parent="." unique_id=1700832750]
+layout_mode = 0
+offset_left = 901.0
+offset_top = 448.0
+offset_right = 946.0
+offset_bottom = 471.0
+text = "Mimo"
+
+[node name="PlayerNameLabel" type="Label" parent="." unique_id=918832108]
+layout_mode = 0
+offset_left = 187.0
+offset_top = 451.0
+offset_right = 246.0
+offset_bottom = 474.0
+text = "Pemain"
+
+[node name="InfoPanel" type="Panel" parent="." unique_id=1147246366]
+layout_mode = 0
+offset_left = 100.0
+offset_top = 80.0
+offset_right = 1050.0
+offset_bottom = 580.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_k6el7")
+
+[node name="Sampah" type="TextureRect" parent="InfoPanel" unique_id=124141707]
+custom_minimum_size = Vector2(250, 350)
+layout_mode = 0
+offset_left = 40.0
+offset_top = 40.0
+offset_right = 362.48907
+offset_bottom = 390.0
+texture = ExtResource("5_nx802")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="ScrollContainer" type="ScrollContainer" parent="InfoPanel" unique_id=1087851957]
+custom_minimum_size = Vector2(420, 420)
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 382.0
+offset_top = 2.0
+offset_right = -3.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="InfoPanel/ScrollContainer" unique_id=344400865]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 20
+
+[node name="InfoTextLabel" type="RichTextLabel" parent="InfoPanel/ScrollContainer/VBoxContainer" unique_id=568481606]
+custom_minimum_size = Vector2(550, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+bbcode_enabled = true
+text = "[b][color=#2c3e50]KATEGORI SAMPAH:[/color][/b]
+
+[b][color=#27ae60]1. Sampah Organik[/color][/b]
+• [i]Penjelasan:[/i] Sampah dari sisa makhluk hidup yang bisa membusuk alami dan menyatu dengan tanah.
+• [i]Contoh:[/i] Sisa makanan, kulit buah (pisang, jeruk), sayuran busuk, dan daun kering.
+
+[b][color=#2980b9]2. Sampah Anorganik[/color][/b]
+• [i]Penjelasan:[/i] Sampah buatan pabrik yang sangat kaku dan sulit terurai oleh tanah.
+• [i]Contoh:[/i] Kantong plastik, botol air mineral, bungkus snack, styrofoam, dan sedotan.
+
+[b][color=#d35400]3. Sampah Daur Ulang[/color][/b]
+• [i]Penjelasan:[/i] Sampah yang bisa diolah kembali oleh pabrik menjadi barang baru yang berguna.
+• [i]Contoh:[/i] Kertas buku, kardus paket, majalah bekas, kaleng minuman, dan botol kaca.
+
+[b][color=#c0392b]4. Sampah B3 (Bahan Berbahaya & Beracun)[/color][/b]
+• [i]Penjelasan:[/i] Limbah khusus beracun yang bisa membahayakan kesehatan dan lingkungan sekitar.
+• [i]Contoh:[/i] Baterai bekas jam/mainan, lampu neon rusak, dan kaleng semprotan nyamuk."
+fit_content = true
+
+[node name="LanjutButton" type="Button" parent="InfoPanel/ScrollContainer/VBoxContainer" unique_id=2094720571]
+custom_minimum_size = Vector2(0, 45)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_nx802")
+text = "\"Lanjutkan >\""
+
+[node name="Control" type="Control" parent="InfoPanel/ScrollContainer/VBoxContainer" unique_id=1113655563]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
