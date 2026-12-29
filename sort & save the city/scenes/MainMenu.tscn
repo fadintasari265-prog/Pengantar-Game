@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://q6ahp0l3dg3s"]
+[gd_scene format=3 uid="uid://cc78l6j5hbms7"]
 
 [ext_resource type="Script" uid="uid://cbvc44ltv72h5" path="res://scenes/main_menu.gd" id="1_menu"]
 [ext_resource type="Texture2D" uid="uid://b6dsloqe40pte" path="res://assets/backgrounds/bg_kotor.jpg" id="2_bg"]
@@ -71,7 +71,7 @@ corner_radius_top_right = 16
 corner_radius_bottom_right = 16
 corner_radius_bottom_left = 16
 
-[node name="MainMenu" type="Control" unique_id=1585690554]
+[node name="MainMenu" type="Control" unique_id=1195758726]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -80,7 +80,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_menu")
 
-[node name="Background" type="TextureRect" parent="." unique_id=920708358]
+[node name="Background" type="TextureRect" parent="." unique_id=2013746274]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -91,7 +91,7 @@ texture = ExtResource("2_bg")
 expand_mode = 1
 stretch_mode = 6
 
-[node name="Dim" type="ColorRect" parent="." unique_id=637731553]
+[node name="Dim" type="ColorRect" parent="." unique_id=1012714353]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -101,7 +101,7 @@ grow_vertical = 2
 mouse_filter = 2
 color = Color(0, 0, 0, 0.25)
 
-[node name="Player" type="TextureRect" parent="." unique_id=2029626341]
+[node name="Player" type="TextureRect" parent="." unique_id=1018189889]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -116,7 +116,7 @@ texture = ExtResource("5_player")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="Mimo" type="TextureRect" parent="." unique_id=1232948551]
+[node name="Mimo" type="TextureRect" parent="." unique_id=1924069128]
 layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
@@ -134,7 +134,7 @@ texture = ExtResource("4_mimo")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="Title" type="TextureRect" parent="." unique_id=1439830747]
+[node name="Title" type="TextureRect" parent="." unique_id=118238363]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
@@ -149,7 +149,7 @@ texture = ExtResource("5_l72w3")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="StartButton" type="Button" parent="." unique_id=869536285]
+[node name="StartButton" type="Button" parent="." unique_id=753325207]
 custom_minimum_size = Vector2(280, 76)
 layout_mode = 1
 anchors_preset = 7
@@ -176,7 +176,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_hover")
 theme_override_styles/focus = SubResource("StyleBoxFlat_hover")
 text = "START"
 
-[node name="HowToButton" type="Button" parent="." unique_id=576554999]
+[node name="HowToButton" type="Button" parent="." unique_id=883755573]
 custom_minimum_size = Vector2(280, 60)
 layout_mode = 1
 anchors_preset = 7
@@ -203,7 +203,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_blue_hover")
 theme_override_styles/focus = SubResource("StyleBoxFlat_blue_hover")
 text = "CARA BERMAIN"
 
-[node name="HowToPanel" type="Control" parent="." unique_id=734957909]
+[node name="HowToPanel" type="Control" parent="." unique_id=239451314]
 visible = false
 z_index = 10
 layout_mode = 1
@@ -213,7 +213,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Blocker" type="ColorRect" parent="HowToPanel" unique_id=524065644]
+[node name="Blocker" type="ColorRect" parent="HowToPanel" unique_id=582655029]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -222,7 +222,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 0.6)
 
-[node name="Card" type="PanelContainer" parent="HowToPanel" unique_id=1289158284]
+[node name="Card" type="PanelContainer" parent="HowToPanel" unique_id=800708069]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -237,18 +237,18 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_card")
 
-[node name="VBox" type="VBoxContainer" parent="HowToPanel/Card" unique_id=1624306544]
+[node name="VBox" type="VBoxContainer" parent="HowToPanel/Card" unique_id=220808383]
 layout_mode = 2
 theme_override_constants/separation = 12
 
-[node name="Title" type="Label" parent="HowToPanel/Card/VBox" unique_id=322219241]
+[node name="Title" type="Label" parent="HowToPanel/Card/VBox" unique_id=1815995755]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.17, 0.24, 0.31, 1)
 theme_override_font_sizes/font_size = 34
 text = "CARA BERMAIN"
 horizontal_alignment = 1
 
-[node name="Content" type="RichTextLabel" parent="HowToPanel/Card/VBox" unique_id=2011480531]
+[node name="Content" type="RichTextLabel" parent="HowToPanel/Card/VBox" unique_id=1341001092]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_colors/default_color = Color(0, 0, 0, 1)
@@ -261,7 +261,7 @@ Bersihkan Kota Ceria dengan memilah semua sampah ke tong yang tepat!
 [b][color=#2c3e50]CARA MAIN[/color][/b]
 • [b]Klik 2 kali pada touchpad[/b] di sampah (ketukan kedua ditahan), lalu [b]geser ke arah tong[/b] yang sesuai dan lepaskan. Jika memakai mouse, cukup tekan dan seret.
 • Jawaban benar: [b]+10 poin[/b] dan sampah hilang dari kota.
-• Jawaban salah: [b]kehilangan 1 hati[/b] dan sampah kembali ke tempat semula.
+• Jawaban salah: [b]kehilangan 1 hati[/b], sampah kembali ke tempat semula, dan [b]tong yang benar akan berkedip[/b] sebagai petunjuk.
 • Kamu punya [b]3 hati[/b]. Jika habis, permainan berakhir dan kamu mengulang ronde.
 • Bersihkan [b]semua sampah[/b] untuk menang!
 
@@ -277,7 +277,7 @@ Bersihkan Kota Ceria dengan memilah semua sampah ke tong yang tepat!
 • Tekan tombol [b]Jeda[/b] atau tombol [b]ESC[/b] untuk menghentikan permainan sementara.
 • Poin dari ronde sebelumnya [b]tetap tersimpan[/b] dan baru hilang saat game ditutup."
 
-[node name="CloseButton" type="Button" parent="HowToPanel/Card/VBox" unique_id=1090401810]
+[node name="CloseButton" type="Button" parent="HowToPanel/Card/VBox" unique_id=1892381451]
 custom_minimum_size = Vector2(200, 50)
 layout_mode = 2
 size_flags_horizontal = 4

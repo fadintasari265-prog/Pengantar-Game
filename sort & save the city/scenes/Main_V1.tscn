@@ -19,7 +19,100 @@
 [ext_resource type="Texture2D" uid="uid://bjlfg75pww48o" path="res://assets/bins/Kuning.png" id="14_d8of3"]
 [ext_resource type="Texture2D" uid="uid://da1fbcq2mufl1" path="res://assets/bins/Merah.png" id="15_3e6c0"]
 [ext_resource type="Texture2D" uid="uid://cx61x77s4006j" path="res://assets/cards/sampah.jpeg" id="15_17hi1"]
-[ext_resource type="Script" path="res://scenes/pause_handler.gd" id="16_pause"]
+[ext_resource type="Script" uid="uid://b8enco2cv8xg8" path="res://scenes/pause_handler.gd" id="16_pause"]
+
+[ext_resource type="PackedScene" path="res://scenes/TokoSkill.tscn" id="toko"]
+[ext_resource type="Texture2D" path="res://assets/ui/telunjuk.png" id="jari"]
+
+[sub_resource type="StyleBoxFlat" id="hijau"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0.17, 0.6, 0.33, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.08, 0.34, 0.18, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0, 0, 0, 0.25)
+shadow_size = 6
+
+[sub_resource type="StyleBoxFlat" id="hijau_h"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0.23, 0.72, 0.41, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.08, 0.34, 0.18, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0, 0, 0, 0.25)
+shadow_size = 6
+
+[sub_resource type="StyleBoxFlat" id="coklat"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0.55, 0.37, 0.18, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.33, 0.21, 0.09, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0, 0, 0, 0.25)
+shadow_size = 6
+
+[sub_resource type="StyleBoxFlat" id="coklat_h"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0.66, 0.46, 0.24, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.33, 0.21, 0.09, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0, 0, 0, 0.25)
+shadow_size = 6
+
+[sub_resource type="StyleBoxFlat" id="peringatan"]
+content_margin_left = 24.0
+content_margin_top = 24.0
+content_margin_right = 24.0
+content_margin_bottom = 24.0
+bg_color = Color(0.98, 0.93, 0.82, 1)
+border_width_left = 6
+border_width_top = 6
+border_width_right = 6
+border_width_bottom = 6
+border_color = Color(0.8, 0.2, 0.15, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+shadow_color = Color(0, 0, 0, 0.25)
+shadow_size = 6
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_sgp6g"]
 load_path = "res://.godot/imported/bg_kotor.jpg-efecc582a4c4fecccf9f1be0e8f7cbfb.ctex"
@@ -73,13 +166,6 @@ corner_radius_bottom_left = 10
 
 [node name="Main_V1" type="Node2D" unique_id=1364011108]
 script = ExtResource("1_17hi1")
-
-[node name="Background" type="TextureRect" parent="." unique_id=262474135]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
 
 [node name="BgKotor" type="Sprite2D" parent="." unique_id=517364965]
 position = Vector2(577, 322)
@@ -285,6 +371,7 @@ shape = SubResource("RectangleShape2D_j7yyp")
 [node name="UI" type="CanvasLayer" parent="." unique_id=286113221]
 
 [node name="ScoreLabel" type="Label" parent="UI" unique_id=921409823]
+unique_name_in_owner = true
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
@@ -294,6 +381,7 @@ grow_horizontal = 0
 text = "Skor: 0"
 
 [node name="TimerLabel" type="Label" parent="UI" unique_id=1357924680]
+unique_name_in_owner = true
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
@@ -340,6 +428,7 @@ stretch_mode = 5
 metadata/_edit_group_ = true
 
 [node name="PopupInfo" type="Label" parent="UI" unique_id=1556718922]
+unique_name_in_owner = true
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -354,6 +443,7 @@ vertical_alignment = 1
 autowrap_mode = 3
 
 [node name="InfoPanel" type="Panel" parent="UI" unique_id=2096809952]
+unique_name_in_owner = true
 z_index = 10
 custom_minimum_size = Vector2(800, 450)
 anchors_preset = 8
@@ -385,6 +475,7 @@ texture = ExtResource("15_17hi1")
 expand_mode = 1
 
 [node name="InfoTextLabel" type="RichTextLabel" parent="UI/InfoPanel/VBoxContainer/HBoxContainer" unique_id=1049880572]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(300, 250)
 layout_mode = 2
 size_flags_horizontal = 3
@@ -409,6 +500,7 @@ text = "[b][color=#2c3e50]KATEGORI SAMPAH:[/color][/b]
 • [i]Contoh:[/i] Baterai bekas jam/mainan, lampu neon rusak, dan kaleng semprotan nyamuk."
 
 [node name="NextButton" type="Button" parent="UI/InfoPanel" unique_id=1666294431]
+unique_name_in_owner = true
 layout_mode = 0
 offset_left = 371.0
 offset_top = 382.0
@@ -419,6 +511,7 @@ text = "Lanjut >"
 icon_alignment = 1
 
 [node name="SampahImage" type="TextureButton" parent="UI" unique_id=1246342536]
+unique_name_in_owner = true
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
@@ -429,6 +522,7 @@ scale = Vector2(0.2, 0.2)
 texture_normal = ExtResource("15_17hi1")
 
 [node name="CategoryLabel" type="Label" parent="UI" unique_id=791240360]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(150, 30)
 offset_left = 1033.0
 offset_top = 101.0
@@ -440,6 +534,7 @@ sampah"
 horizontal_alignment = 1
 
 [node name="GameOverPanel" type="ColorRect" parent="UI" unique_id=214783726]
+unique_name_in_owner = true
 z_index = 20
 anchors_preset = 15
 anchor_right = 1.0
@@ -494,6 +589,7 @@ theme_override_font_sizes/font_size = 30
 text = "Coba Lagi"
 
 [node name="WinPanel" type="ColorRect" parent="UI" unique_id=54037735]
+unique_name_in_owner = true
 z_index = 20
 anchors_preset = 15
 anchor_right = 1.0
@@ -554,9 +650,10 @@ custom_minimum_size = Vector2(260, 64)
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_font_sizes/font_size = 30
-text = "Next >"
+text = "Lanjut Cerita"
 
 [node name="PauseButton" type="Button" parent="UI" unique_id=1357924701]
+unique_name_in_owner = true
 process_mode = 3
 offset_left = 160.0
 offset_top = 8.0
@@ -570,6 +667,7 @@ process_mode = 3
 script = ExtResource("16_pause")
 
 [node name="PausePanel" type="ColorRect" parent="UI" unique_id=1357924703]
+unique_name_in_owner = true
 process_mode = 3
 visible = false
 z_index = 30
@@ -601,6 +699,7 @@ text = "PAUSE"
 horizontal_alignment = 1
 
 [node name="ResumeButton" type="Button" parent="UI/PausePanel/CenterContainer/VBoxContainer" unique_id=1357924707]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(260, 60)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -608,14 +707,12 @@ theme_override_font_sizes/font_size = 28
 text = "Lanjutkan"
 
 [node name="RestartButton" type="Button" parent="UI/PausePanel/CenterContainer/VBoxContainer" unique_id=1357924708]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(260, 60)
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_font_sizes/font_size = 28
 text = "Mulai Ulang"
-
-[connection signal="pressed" from="UI/GameOverPanel/CenterContainer/VBoxContainer/Button" to="." method="_on_button_pressed"]
-[connection signal="pressed" from="UI/WinPanel/CenterContainer/VBoxContainer/Button" to="." method="_on_button_pressed"]
 
 [editable path="TrashContainer/TrashOrganik1"]
 [editable path="TrashContainer/TrashOrganik2"]
@@ -633,3 +730,164 @@ text = "Mulai Ulang"
 [editable path="Anorganik"]
 [editable path="Recycle"]
 [editable path="B3"]
+
+[node name="TombolSkill" type="Button" parent="UI"]
+unique_name_in_owner = true
+process_mode = 3
+offset_left = 235.0
+offset_top = 8.0
+offset_right = 375.0
+offset_bottom = 46.0
+custom_minimum_size = Vector2(140, 38)
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 17
+theme_override_styles/normal = SubResource("hijau")
+theme_override_styles/hover = SubResource("hijau_h")
+theme_override_styles/pressed = SubResource("hijau")
+text = "Toko Skill"
+
+[node name="InfoSkill" type="VBoxContainer" parent="UI"]
+offset_left = 10.0
+offset_top = 60.0
+offset_right = 300.0
+offset_bottom = 260.0
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="InfoSorot" type="Label" parent="UI/InfoSkill"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(290, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.93, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 17
+text = "SOROT SIAP: klik tong sampah, sampah yang cocok akan mengambang."
+autowrap_mode = 3
+
+[node name="InfoMagnet" type="Label" parent="UI/InfoSkill"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(290, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.65, 0.6, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 17
+text = "MAGNET SIAP: lepas sampah di dekat tong yang benar."
+autowrap_mode = 3
+
+[node name="InfoRem" type="Label" parent="UI/InfoSkill"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(290, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.78, 0.4, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 17
+text = "REM AKTIF: lompatan sampah sedang diperlambat."
+autowrap_mode = 3
+
+[node name="TombolKebun" type="Button" parent="UI"]
+unique_name_in_owner = true
+visible = false
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -188.0
+offset_top = 185.0
+offset_right = -10.0
+offset_bottom = 225.0
+focus_mode = 0
+theme_override_font_sizes/font_size = 17
+theme_override_styles/normal = SubResource("coklat")
+theme_override_styles/hover = SubResource("coklat_h")
+theme_override_styles/pressed = SubResource("coklat")
+text = "Kembali ke V2"
+
+[node name="Telunjuk" type="TextureRect" parent="UI"]
+unique_name_in_owner = true
+visible = false
+offset_right = 104.0
+offset_bottom = 134.0
+pivot_offset = Vector2(52, 120)
+mouse_filter = 2
+texture = ExtResource("jari")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PanelPeringatan" type="ColorRect" parent="UI"]
+unique_name_in_owner = true
+process_mode = 3
+visible = false
+z_index = 20
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0, 0.65)
+
+[node name="Tengah" type="CenterContainer" parent="UI/PanelPeringatan"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Kartu" type="PanelContainer" parent="UI/PanelPeringatan/Tengah"]
+custom_minimum_size = Vector2(620, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("peringatan")
+
+[node name="Isi" type="VBoxContainer" parent="UI/PanelPeringatan/Tengah/Kartu"]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Pesan" type="Label" parent="UI/PanelPeringatan/Tengah/Kartu/Isi"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.25, 0.1, 0.06, 1)
+theme_override_font_sizes/font_size = 22
+text = "Hatimu tinggal 1, baca petunjuk?"
+horizontal_alignment = 1
+unique_name_in_owner = true
+autowrap_mode = 3
+
+[node name="Aksi" type="HBoxContainer" parent="UI/PanelPeringatan/Tengah/Kartu/Isi"]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="Baca" type="Button" parent="UI/PanelPeringatan/Tengah/Kartu/Isi/Aksi"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 48)
+layout_mode = 2
+size_flags_horizontal = 4
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("hijau")
+theme_override_styles/hover = SubResource("hijau_h")
+theme_override_styles/pressed = SubResource("hijau")
+text = "Baca Petunjuk"
+
+[node name="Lewati" type="Button" parent="UI/PanelPeringatan/Tengah/Kartu/Isi/Aksi"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(160, 48)
+layout_mode = 2
+size_flags_horizontal = 4
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("coklat")
+theme_override_styles/hover = SubResource("coklat_h")
+theme_override_styles/pressed = SubResource("coklat")
+text = "Lewati"
+
+[node name="TokoSkill" parent="UI" instance=ExtResource("toko")]
+unique_name_in_owner = true

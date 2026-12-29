@@ -3,23 +3,20 @@
 [ext_resource type="Script" uid="uid://bl8laqxjjehgc" path="res://scenes/intro_scene.gd" id="1_yr2gr"]
 [ext_resource type="Texture2D" uid="uid://b6dsloqe40pte" path="res://assets/backgrounds/bg_kotor.jpg" id="2_nifp7"]
 [ext_resource type="Texture2D" uid="uid://clj46fhqgthvx" path="res://assets/maskot/normal.png" id="3_0vfxv"]
+[ext_resource type="Texture2D" uid="uid://4tjakfmh6q4o" path="res://assets/Title/asri.png" id="3_k6el7"]
 [ext_resource type="Texture2D" uid="uid://c6r5f36kypogl" path="res://assets/player/PlayerNormal.png" id="4_6tor5"]
-[ext_resource type="Texture2D" uid="uid://4tjakfmh6q4o" path="res://assets/Title/asri.png" id="4_yr2gr"]
 [ext_resource type="Texture2D" uid="uid://cx61x77s4006j" path="res://assets/cards/sampah.jpeg" id="5_nx802"]
-[ext_resource type="Script" uid="uid://6y43772mxhai" path="res://scenes/bg_fill.gd" id="9_bgfill"]
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dlgbox"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3uwhn"]
-content_margin_left = 15.0
-content_margin_top = 15.0
-content_margin_right = 15.0
-content_margin_bottom = 15.0
-bg_color = Color(0.9607843, 0.9607843, 0.8627451, 0.78431374)
-corner_radius_top_left = 10
-corner_radius_top_right = 10
-corner_radius_bottom_right = 10
-corner_radius_bottom_left = 10
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dlgcard"]
+content_margin_left = 24.0
+content_margin_top = 16.0
+content_margin_right = 24.0
+content_margin_bottom = 16.0
+bg_color = Color(0.9607843, 0.9607843, 0.8627451, 0.92)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_k6el7"]
 content_margin_left = 20.0
@@ -41,15 +38,9 @@ corner_radius_bottom_left = 8
 
 [node name="IntroScene_tscn" type="Control" unique_id=1124976025]
 layout_mode = 3
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -576.0
-offset_top = -324.0
-offset_right = 576.0
-offset_bottom = 324.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_yr2gr")
@@ -61,10 +52,10 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 texture = ExtResource("2_nifp7")
 expand_mode = 1
 stretch_mode = 6
-script = ExtResource("9_bgfill")
 
 [node name="GameTitleBanner" type="TextureRect" parent="." unique_id=1869555781]
 custom_minimum_size = Vector2(520, 90)
@@ -72,91 +63,100 @@ layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -260.0
-offset_right = 260.0
-offset_bottom = 110.0
+offset_left = -278.0
+offset_top = -9.0
+offset_right = 277.0
+offset_bottom = 216.0
 grow_horizontal = 2
-texture = ExtResource("4_yr2gr")
+texture = ExtResource("3_k6el7")
 expand_mode = 1
 stretch_mode = 5
 
 [node name="MimoCharacter" type="TextureRect" parent="." unique_id=464518614]
-layout_mode = 0
-offset_left = 914.0
-offset_top = 330.0
-offset_right = 1414.0
-offset_bottom = 830.0
-scale = Vector2(0.3, 0.3)
-texture = ExtResource("3_0vfxv")
-
-[node name="PlayerCharacter" type="TextureRect" parent="." unique_id=1873609190]
-layout_mode = 0
-offset_left = 59.0
-offset_top = 325.0
-offset_right = 559.0
-offset_bottom = 825.0
-scale = Vector2(0.3, 0.3)
-texture = ExtResource("4_6tor5")
-
-[node name="DialogueBox" type="Panel" parent="." unique_id=1021305379]
 layout_mode = 1
-anchors_preset = 15
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
+offset_left = -238.0
+offset_top = -318.0
+offset_right = -88.0
+offset_bottom = -168.0
+grow_horizontal = 0
+grow_vertical = 0
 mouse_filter = 2
-theme_override_styles/panel = SubResource("StyleBoxEmpty_dlgbox")
+texture = ExtResource("3_0vfxv")
+expand_mode = 1
+stretch_mode = 5
 
-[node name="SpeakerLabel" type="Label" parent="DialogueBox" unique_id=312051948]
-layout_mode = 0
-offset_left = 114.0
-offset_top = 448.0
-offset_right = 177.0
-offset_bottom = 476.0
-theme_override_font_sizes/font_size = 20
+[node name="PlayerCharacter" type="TextureRect" parent="." unique_id=1873609190]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 59.0
+offset_top = -323.0
+offset_right = 209.0
+offset_bottom = -173.0
+grow_vertical = 0
+mouse_filter = 2
+texture = ExtResource("4_6tor5")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="DialogueBox" type="PanelContainer" parent="." unique_id=1021305379]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 60.0
+offset_top = -190.0
+offset_right = -60.0
+offset_bottom = -24.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_dlgcard")
+
+[node name="VBox" type="VBoxContainer" parent="DialogueBox" unique_id=1021305380]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="SpeakerLabel" type="Label" parent="DialogueBox/VBox" unique_id=312051948]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.17, 0.24, 0.31, 1)
+theme_override_font_sizes/font_size = 24
 text = "Narasi"
 
-[node name="DialogueLabel" type="Label" parent="DialogueBox" unique_id=2009689491]
-layout_mode = 0
-offset_left = 98.0
-offset_top = 484.0
-offset_right = 1023.0
-offset_bottom = 590.0
+[node name="DialogueLabel" type="Label" parent="DialogueBox/VBox" unique_id=2009689491]
+layout_mode = 2
+size_flags_vertical = 3
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_styles/normal = SubResource("StyleBoxFlat_3uwhn")
+theme_override_font_sizes/font_size = 21
+text = "..."
 autowrap_mode = 3
 
-[node name="NextButton" type="Button" parent="DialogueBox" unique_id=544105146]
-layout_mode = 0
-offset_left = 926.0
-offset_top = 545.0
-offset_right = 997.0
-offset_bottom = 576.0
+[node name="NextButton" type="Button" parent="DialogueBox/VBox" unique_id=544105146]
+custom_minimum_size = Vector2(110, 34)
+layout_mode = 2
+size_flags_horizontal = 8
 text = "Lanjut >"
 
-[node name="MimoNameLabel" type="Label" parent="." unique_id=1700832750]
-layout_mode = 0
-offset_left = 901.0
-offset_top = 448.0
-offset_right = 946.0
-offset_bottom = 471.0
-text = "Mimo"
-
-[node name="PlayerNameLabel" type="Label" parent="." unique_id=918832108]
-layout_mode = 0
-offset_left = 187.0
-offset_top = 451.0
-offset_right = 246.0
-offset_bottom = 474.0
-text = "Pemain"
-
 [node name="InfoPanel" type="Panel" parent="." unique_id=1147246366]
-layout_mode = 0
-offset_left = 100.0
-offset_top = 80.0
-offset_right = 1050.0
-offset_bottom = 580.0
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -475.0
+offset_top = -250.0
+offset_right = 475.0
+offset_bottom = 250.0
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_k6el7")
 
 [node name="Sampah" type="TextureRect" parent="InfoPanel" unique_id=124141707]

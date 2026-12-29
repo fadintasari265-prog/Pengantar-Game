@@ -1,8 +1,10 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://dmn4h4tys2ij6"]
 
-[ext_resource type="Script" path="res://scenes/dialog_v2.gd" id="1_dlg"]
+[ext_resource type="Script" uid="uid://b27l7s7iumn7i" path="res://scenes/dialog_v2.gd" id="1_dlg"]
 [ext_resource type="Texture2D" uid="uid://c6r5f36kypogl" path="res://assets/player/PlayerNormal.png" id="2_pl"]
+[ext_resource type="Texture2D" uid="uid://d2lm56t5irmpi" path="res://assets/backgrounds/bg_bersih.jpg" id="2_sfo5r"]
 [ext_resource type="Texture2D" uid="uid://clj46fhqgthvx" path="res://assets/maskot/normal.png" id="3_mi"]
+[ext_resource type="Texture2D" uid="uid://4tjakfmh6q4o" path="res://assets/Title/asri.png" id="4_judul"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_box"]
 content_margin_left = 24.0
@@ -15,7 +17,7 @@ corner_radius_top_right = 14
 corner_radius_bottom_right = 14
 corner_radius_bottom_left = 14
 
-[node name="Dialog_V2" type="Control"]
+[node name="Dialog_V2" type="Control" unique_id=86598429]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -24,7 +26,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_dlg")
 
-[node name="Background" type="TextureRect" parent="."]
+[node name="Background" type="TextureRect" parent="." unique_id=7820425]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -32,35 +34,51 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
+texture = ExtResource("2_sfo5r")
 expand_mode = 1
 stretch_mode = 6
 
-[node name="PlayerCharacter" type="TextureRect" parent="."]
+[node name="Judul" type="TextureRect" parent="." unique_id=1037238763]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -228.0
+offset_top = -8.0
+offset_right = 229.0
+offset_bottom = 210.0
+grow_horizontal = 2
+mouse_filter = 2
+texture = ExtResource("4_judul")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PlayerCharacter" type="TextureRect" parent="." unique_id=1748070232]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
 anchor_bottom = 1.0
-offset_left = 60.0
-offset_top = -480.0
-offset_right = 340.0
-offset_bottom = -200.0
+offset_left = 59.0
+offset_top = -323.0
+offset_right = 209.0
+offset_bottom = -173.0
 grow_vertical = 0
 mouse_filter = 2
 texture = ExtResource("2_pl")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="MimoCharacter" type="TextureRect" parent="."]
+[node name="MimoCharacter" type="TextureRect" parent="." unique_id=842347868]
 layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -340.0
-offset_top = -480.0
-offset_right = -60.0
-offset_bottom = -200.0
+offset_left = -238.0
+offset_top = -318.0
+offset_right = -88.0
+offset_bottom = -168.0
 grow_horizontal = 0
 grow_vertical = 0
 mouse_filter = 2
@@ -68,7 +86,7 @@ texture = ExtResource("3_mi")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="DialogueBox" type="PanelContainer" parent="."]
+[node name="DialogueBox" type="PanelContainer" parent="." unique_id=610655261]
 layout_mode = 1
 anchors_preset = 12
 anchor_top = 1.0
@@ -82,17 +100,17 @@ grow_horizontal = 2
 grow_vertical = 0
 theme_override_styles/panel = SubResource("StyleBoxFlat_box")
 
-[node name="VBox" type="VBoxContainer" parent="DialogueBox"]
+[node name="VBox" type="VBoxContainer" parent="DialogueBox" unique_id=675318294]
 layout_mode = 2
 theme_override_constants/separation = 6
 
-[node name="SpeakerLabel" type="Label" parent="DialogueBox/VBox"]
+[node name="SpeakerLabel" type="Label" parent="DialogueBox/VBox" unique_id=691848087]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.17, 0.24, 0.31, 1)
 theme_override_font_sizes/font_size = 24
 text = "Narasi"
 
-[node name="DialogueLabel" type="Label" parent="DialogueBox/VBox"]
+[node name="DialogueLabel" type="Label" parent="DialogueBox/VBox" unique_id=1562089552]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_colors/font_color = Color(0, 0, 0, 1)
@@ -100,7 +118,7 @@ theme_override_font_sizes/font_size = 21
 text = "..."
 autowrap_mode = 3
 
-[node name="NextButton" type="Button" parent="DialogueBox/VBox"]
+[node name="NextButton" type="Button" parent="DialogueBox/VBox" unique_id=76976539]
 custom_minimum_size = Vector2(110, 34)
 layout_mode = 2
 size_flags_horizontal = 8

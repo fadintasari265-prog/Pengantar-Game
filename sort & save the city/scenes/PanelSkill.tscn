@@ -1,0 +1,1080 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/skill_panel.gd" id="1_1iqrx"]
+[ext_resource type="Texture2D" path="res://assets/skill/sorot.png" id="2_voxj7"]
+[ext_resource type="Texture2D" path="res://assets/skill/siram.png" id="3_7kfuw"]
+[ext_resource type="Texture2D" path="res://assets/skill/kompos.png" id="4_0rcoo"]
+
+[ext_resource type="Texture2D" path="res://assets/skill/panen.png" id="i_panen"]
+[ext_resource type="Texture2D" path="res://assets/skill/basmi.png" id="i_basmi"]
+[ext_resource type="Texture2D" path="res://assets/skill/obat.png" id="i_obat"]
+[ext_resource type="Texture2D" path="res://assets/skill/sekop.png" id="i_sekop"]
+[ext_resource type="Texture2D" path="res://assets/skill/lapak.png" id="i_lapak"]
+
+[sub_resource type="StyleBoxFlat" id="k_panen"]
+content_margin_left = 14.0
+content_margin_top = 10.0
+content_margin_right = 14.0
+content_margin_bottom = 10.0
+bg_color = Color(1, 1, 1, 0.7)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.85, 0.5, 0.1, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="k_basmi"]
+content_margin_left = 14.0
+content_margin_top = 10.0
+content_margin_right = 14.0
+content_margin_bottom = 10.0
+bg_color = Color(1, 1, 1, 0.7)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.8, 0.2, 0.2, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="k_obat"]
+content_margin_left = 14.0
+content_margin_top = 10.0
+content_margin_right = 14.0
+content_margin_bottom = 10.0
+bg_color = Color(1, 1, 1, 0.7)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.55, 0.3, 0.7, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="k_sekop"]
+content_margin_left = 14.0
+content_margin_top = 10.0
+content_margin_right = 14.0
+content_margin_bottom = 10.0
+bg_color = Color(1, 1, 1, 0.7)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.4, 0.42, 0.48, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="k_lapak"]
+content_margin_left = 14.0
+content_margin_top = 10.0
+content_margin_right = 14.0
+content_margin_bottom = 10.0
+bg_color = Color(1, 1, 1, 0.7)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.8, 0.62, 0.05, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tc8kf"]
+content_margin_left = 26.0
+content_margin_top = 16.0
+content_margin_right = 26.0
+content_margin_bottom = 18.0
+bg_color = Color(0.97, 0.94, 0.86, 1)
+border_width_left = 6
+border_width_top = 6
+border_width_right = 6
+border_width_bottom = 6
+border_color = Color(0.6, 0.35, 0.8, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_suc0h"]
+bg_color = Color(0.44000003, 0.304, 0.128, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.275, 0.19, 0.08, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4t5a4"]
+bg_color = Color(0.595, 0.442, 0.244, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nvlei"]
+bg_color = Color(0.55, 0.38, 0.16, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.33, 0.228, 0.096, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qm2n2"]
+bg_color = Color(0.6175, 0.473, 0.286, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_072au"]
+bg_color = Color(0.45, 0.45, 0.45, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.3, 0.3, 0.3, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_f0pty"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6p3ni"]
+bg_color = Color(1, 1, 1, 0.9)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.6, 0.35, 0.8, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3nfyg"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.45, 0.2, 0.65, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hh1t3"]
+content_margin_left = 14.0
+content_margin_top = 10.0
+content_margin_right = 14.0
+content_margin_bottom = 10.0
+bg_color = Color(1, 1, 1, 0.7)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.136, 0.49600002, 0.28, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dbxoq"]
+bg_color = Color(0.136, 0.49600002, 0.28, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.085, 0.31, 0.175, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rwu7q"]
+bg_color = Color(0.253, 0.658, 0.415, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_34tgm"]
+bg_color = Color(0.17, 0.62, 0.35, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.102000006, 0.372, 0.21000001, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7rbss"]
+bg_color = Color(0.2945, 0.677, 0.4475, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hc0gd"]
+bg_color = Color(0.45, 0.45, 0.45, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.3, 0.3, 0.3, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6218t"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kgpir"]
+content_margin_left = 14.0
+content_margin_top = 10.0
+content_margin_right = 14.0
+content_margin_bottom = 10.0
+bg_color = Color(1, 1, 1, 0.7)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.16000001, 0.44000003, 0.71999997, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wr7ef"]
+bg_color = Color(0.16000001, 0.44000003, 0.71999997, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.1, 0.275, 0.45, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v6pxp"]
+bg_color = Color(0.28, 0.595, 0.90999997, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tjsym"]
+bg_color = Color(0.2, 0.55, 0.9, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.120000005, 0.33, 0.54, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aa8c0"]
+bg_color = Color(0.32, 0.6175, 0.91499996, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_unoe1"]
+bg_color = Color(0.45, 0.45, 0.45, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.3, 0.3, 0.3, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_en1b2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wsrhj"]
+content_margin_left = 14.0
+content_margin_top = 10.0
+content_margin_right = 14.0
+content_margin_bottom = 10.0
+bg_color = Color(1, 1, 1, 0.7)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.41599998, 0.28800002, 0.16000001, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_f2ms7"]
+bg_color = Color(0.41599998, 0.28800002, 0.16000001, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.26, 0.18, 0.1, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kqj3r"]
+bg_color = Color(0.56799996, 0.42400002, 0.28, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3brwt"]
+bg_color = Color(0.52, 0.36, 0.2, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.312, 0.21600002, 0.120000005, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m34pi"]
+bg_color = Color(0.592, 0.45600003, 0.32, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_x43wq"]
+bg_color = Color(0.45, 0.45, 0.45, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.3, 0.3, 0.3, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4ea03"]
+
+[node name="PanelSkill" type="Control" unique_id=655759900]
+process_mode = 3
+visible = false
+z_index = 3150
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("1_1iqrx")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1413421382]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0, 0.65)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=896471299]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="PanelContainer" type="PanelContainer" parent="CenterContainer" unique_id=1378887038]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_tc8kf")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/PanelContainer" unique_id=329522272]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=1023415075]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=719436465]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.45, 0.2, 0.65, 1)
+theme_override_font_sizes/font_size = 40
+text = "Skill"
+
+[node name="UangLabel" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=92935527]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.1, 0.4, 0.15, 1)
+theme_override_font_sizes/font_size = 26
+text = "Uang: Rp 0"
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="CenterContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=949716595]
+custom_minimum_size = Vector2(140, 46)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_disabled_color = Color(1, 1, 1, 0.6)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.7)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_suc0h")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_4t5a4")
+theme_override_styles/hover = SubResource("StyleBoxFlat_nvlei")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_qm2n2")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_072au")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_f0pty")
+text = "Tutup"
+metadata/_suara_hook = true
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=1495194399]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.4, 0.28, 0.15, 1)
+theme_override_font_sizes/font_size = 17
+text = "Skill hanya bisa dibeli dengan uang dari hasil menjual masakan ke pelanggan di Lapak Pasar.
+Skill bekerja sendiri saat tombol alatnya dipakai, lalu menunggu cooldown."
+
+[node name="CariInput" type="LineEdit" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=508107138]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(985, 44)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.1, 0.1, 0.1, 1)
+theme_override_colors/font_placeholder_color = Color(0.4, 0.3, 0.5, 0.8)
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_6p3ni")
+theme_override_styles/focus = SubResource("StyleBoxFlat_3nfyg")
+placeholder_text = "Cari skill... (contoh: panen, hama, lapak)"
+clear_button_enabled = true
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=556711073]
+custom_minimum_size = Vector2(985, 300)
+layout_mode = 2
+horizontal_scroll_mode = 0
+
+[node name="Daftar" type="VBoxContainer" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer" unique_id=190174957]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="Kartu_siram" type="PanelContainer" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar" unique_id=500691580]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_kgpir")
+
+[node name="Isi" type="HBoxContainer" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_siram" unique_id=2047120469]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Ikon" type="TextureRect" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_siram/Isi" unique_id=1848926833]
+custom_minimum_size = Vector2(66, 66)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+texture = ExtResource("3_7kfuw")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Teks" type="VBoxContainer" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_siram/Isi" unique_id=1943773781]
+custom_minimum_size = Vector2(620, 0)
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="Nama" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_siram/Isi/Teks" unique_id=324462483]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.1, 0.1, 0.1, 1)
+theme_override_font_sizes/font_size = 24
+text = "Siram Cepat   (Level 0 / 3)"
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_siram/Isi/Teks" unique_id=430630215]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14, 0.385, 0.63, 1)
+theme_override_font_sizes/font_size = 15
+text = "Dipakai di: game Menanam"
+
+[node name="Sekarang" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_siram/Isi/Teks" unique_id=1849922163]
+custom_minimum_size = Vector2(620, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.1, 0.35, 0.12, 1)
+theme_override_font_sizes/font_size = 16
+text = "Belum dimiliki."
+autowrap_mode = 3
+
+[node name="Berikutnya" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_siram/Isi/Teks" unique_id=1498218119]
+custom_minimum_size = Vector2(620, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.4, 0.28, 0.15, 1)
+theme_override_font_sizes/font_size = 16
+text = "Berikutnya: Saat menyiram, tanaman haus di sekitarnya ikut tersiram."
+autowrap_mode = 3
+
+[node name="Beli" type="Button" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_siram/Isi" unique_id=1536959442]
+custom_minimum_size = Vector2(190, 70)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_disabled_color = Color(1, 1, 1, 0.6)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.7)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_wr7ef")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_v6pxp")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tjsym")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_aa8c0")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_unoe1")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_en1b2")
+disabled = true
+text = "Beli
+Rp 30.000"
+metadata/no_click = true
+metadata/_suara_hook = true
+
+[node name="Kartu_kompos" type="PanelContainer" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar" unique_id=1816003291]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_wsrhj")
+
+[node name="Isi" type="HBoxContainer" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_kompos" unique_id=605756685]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Ikon" type="TextureRect" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_kompos/Isi" unique_id=871155891]
+custom_minimum_size = Vector2(66, 66)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+texture = ExtResource("4_0rcoo")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Teks" type="VBoxContainer" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_kompos/Isi" unique_id=1965588597]
+custom_minimum_size = Vector2(620, 0)
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="Nama" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_kompos/Isi/Teks" unique_id=931047286]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.1, 0.1, 0.1, 1)
+theme_override_font_sizes/font_size = 24
+text = "Kompos Cepat   (Level 0 / 3)"
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_kompos/Isi/Teks" unique_id=162485086]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.364, 0.252, 0.14, 1)
+theme_override_font_sizes/font_size = 15
+text = "Dipakai di: game Menanam"
+
+[node name="Sekarang" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_kompos/Isi/Teks" unique_id=389942209]
+custom_minimum_size = Vector2(620, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.1, 0.35, 0.12, 1)
+theme_override_font_sizes/font_size = 16
+text = "Belum dimiliki."
+autowrap_mode = 3
+
+[node name="Berikutnya" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_kompos/Isi/Teks" unique_id=743923466]
+custom_minimum_size = Vector2(620, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.4, 0.28, 0.15, 1)
+theme_override_font_sizes/font_size = 16
+text = "Berikutnya: Saat memberi kompos, tanaman lapar di sekitarnya ikut diberi kompos."
+autowrap_mode = 3
+
+[node name="Beli" type="Button" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_kompos/Isi" unique_id=211192242]
+custom_minimum_size = Vector2(190, 70)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_disabled_color = Color(1, 1, 1, 0.6)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.7)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_f2ms7")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kqj3r")
+theme_override_styles/hover = SubResource("StyleBoxFlat_3brwt")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_m34pi")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_x43wq")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4ea03")
+disabled = true
+text = "Beli
+Rp 30.000"
+metadata/no_click = true
+metadata/_suara_hook = true
+
+[node name="Kartu_panen" type="PanelContainer" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_styles/panel = SubResource("k_panen")
+
+[node name="Isi" type="HBoxContainer" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_panen"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Ikon" type="TextureRect" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_panen/Isi"]
+custom_minimum_size = Vector2(66, 66)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+texture = ExtResource("i_panen")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Teks" type="VBoxContainer" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_panen/Isi"]
+custom_minimum_size = Vector2(620, 0)
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="Nama" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_panen/Isi/Teks"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.1, 0.1, 0.1, 1)
+theme_override_font_sizes/font_size = 24
+text = "Panen Cepat   (Level 0 / 3)"
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_panen/Isi/Teks"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.6, 0.35, 0.05, 1)
+theme_override_font_sizes/font_size = 15
+text = "Dipakai di: game Menanam"
+
+[node name="Sekarang" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_panen/Isi/Teks"]
+custom_minimum_size = Vector2(620, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.1, 0.35, 0.12, 1)
+theme_override_font_sizes/font_size = 16
+text = "Belum dimiliki."
+autowrap_mode = 3
+
+[node name="Berikutnya" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_panen/Isi/Teks"]
+custom_minimum_size = Vector2(620, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.4, 0.28, 0.15, 1)
+theme_override_font_sizes/font_size = 16
+text = "Berikutnya: Saat memberi kompos, tanaman lapar di sekitarnya ikut diberi kompos."
+autowrap_mode = 3
+
+[node name="Beli" type="Button" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_panen/Isi"]
+custom_minimum_size = Vector2(190, 70)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_disabled_color = Color(1, 1, 1, 0.6)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.7)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_f2ms7")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kqj3r")
+theme_override_styles/hover = SubResource("StyleBoxFlat_3brwt")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_m34pi")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_x43wq")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4ea03")
+disabled = true
+text = "Beli
+Rp 30.000"
+metadata/no_click = true
+metadata/_suara_hook = true
+
+[node name="Kartu_basmi" type="PanelContainer" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_styles/panel = SubResource("k_basmi")
+
+[node name="Isi" type="HBoxContainer" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_basmi"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Ikon" type="TextureRect" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_basmi/Isi"]
+custom_minimum_size = Vector2(66, 66)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+texture = ExtResource("i_basmi")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Teks" type="VBoxContainer" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_basmi/Isi"]
+custom_minimum_size = Vector2(620, 0)
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="Nama" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_basmi/Isi/Teks"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.1, 0.1, 0.1, 1)
+theme_override_font_sizes/font_size = 24
+text = "Basmi Luas   (Level 0 / 3)"
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_basmi/Isi/Teks"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.6, 0.15, 0.12, 1)
+theme_override_font_sizes/font_size = 15
+text = "Dipakai di: game Menanam"
+
+[node name="Sekarang" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_basmi/Isi/Teks"]
+custom_minimum_size = Vector2(620, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.1, 0.35, 0.12, 1)
+theme_override_font_sizes/font_size = 16
+text = "Belum dimiliki."
+autowrap_mode = 3
+
+[node name="Berikutnya" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_basmi/Isi/Teks"]
+custom_minimum_size = Vector2(620, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.4, 0.28, 0.15, 1)
+theme_override_font_sizes/font_size = 16
+text = "Berikutnya: Saat memberi kompos, tanaman lapar di sekitarnya ikut diberi kompos."
+autowrap_mode = 3
+
+[node name="Beli" type="Button" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_basmi/Isi"]
+custom_minimum_size = Vector2(190, 70)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_disabled_color = Color(1, 1, 1, 0.6)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.7)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_f2ms7")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kqj3r")
+theme_override_styles/hover = SubResource("StyleBoxFlat_3brwt")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_m34pi")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_x43wq")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4ea03")
+disabled = true
+text = "Beli
+Rp 30.000"
+metadata/no_click = true
+metadata/_suara_hook = true
+
+[node name="Kartu_obat" type="PanelContainer" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_styles/panel = SubResource("k_obat")
+
+[node name="Isi" type="HBoxContainer" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_obat"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Ikon" type="TextureRect" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_obat/Isi"]
+custom_minimum_size = Vector2(66, 66)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+texture = ExtResource("i_obat")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Teks" type="VBoxContainer" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_obat/Isi"]
+custom_minimum_size = Vector2(620, 0)
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="Nama" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_obat/Isi/Teks"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.1, 0.1, 0.1, 1)
+theme_override_font_sizes/font_size = 24
+text = "Obat Semprot   (Level 0 / 3)"
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_obat/Isi/Teks"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.4, 0.2, 0.52, 1)
+theme_override_font_sizes/font_size = 15
+text = "Dipakai di: game Menanam"
+
+[node name="Sekarang" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_obat/Isi/Teks"]
+custom_minimum_size = Vector2(620, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.1, 0.35, 0.12, 1)
+theme_override_font_sizes/font_size = 16
+text = "Belum dimiliki."
+autowrap_mode = 3
+
+[node name="Berikutnya" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_obat/Isi/Teks"]
+custom_minimum_size = Vector2(620, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.4, 0.28, 0.15, 1)
+theme_override_font_sizes/font_size = 16
+text = "Berikutnya: Saat memberi kompos, tanaman lapar di sekitarnya ikut diberi kompos."
+autowrap_mode = 3
+
+[node name="Beli" type="Button" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_obat/Isi"]
+custom_minimum_size = Vector2(190, 70)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_disabled_color = Color(1, 1, 1, 0.6)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.7)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_f2ms7")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kqj3r")
+theme_override_styles/hover = SubResource("StyleBoxFlat_3brwt")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_m34pi")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_x43wq")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4ea03")
+disabled = true
+text = "Beli
+Rp 30.000"
+metadata/no_click = true
+metadata/_suara_hook = true
+
+[node name="Kartu_sekop" type="PanelContainer" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_styles/panel = SubResource("k_sekop")
+
+[node name="Isi" type="HBoxContainer" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_sekop"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Ikon" type="TextureRect" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_sekop/Isi"]
+custom_minimum_size = Vector2(66, 66)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+texture = ExtResource("i_sekop")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Teks" type="VBoxContainer" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_sekop/Isi"]
+custom_minimum_size = Vector2(620, 0)
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="Nama" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_sekop/Isi/Teks"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.1, 0.1, 0.1, 1)
+theme_override_font_sizes/font_size = 24
+text = "Sekop Lebar   (Level 0 / 3)"
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_sekop/Isi/Teks"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.3, 0.31, 0.36, 1)
+theme_override_font_sizes/font_size = 15
+text = "Dipakai di: game Menanam"
+
+[node name="Sekarang" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_sekop/Isi/Teks"]
+custom_minimum_size = Vector2(620, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.1, 0.35, 0.12, 1)
+theme_override_font_sizes/font_size = 16
+text = "Belum dimiliki."
+autowrap_mode = 3
+
+[node name="Berikutnya" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_sekop/Isi/Teks"]
+custom_minimum_size = Vector2(620, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.4, 0.28, 0.15, 1)
+theme_override_font_sizes/font_size = 16
+text = "Berikutnya: Saat memberi kompos, tanaman lapar di sekitarnya ikut diberi kompos."
+autowrap_mode = 3
+
+[node name="Beli" type="Button" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_sekop/Isi"]
+custom_minimum_size = Vector2(190, 70)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_disabled_color = Color(1, 1, 1, 0.6)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.7)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_f2ms7")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kqj3r")
+theme_override_styles/hover = SubResource("StyleBoxFlat_3brwt")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_m34pi")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_x43wq")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4ea03")
+disabled = true
+text = "Beli
+Rp 30.000"
+metadata/no_click = true
+metadata/_suara_hook = true
+
+[node name="Kartu_lapak" type="PanelContainer" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_styles/panel = SubResource("k_lapak")
+
+[node name="Isi" type="HBoxContainer" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_lapak"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Ikon" type="TextureRect" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_lapak/Isi"]
+custom_minimum_size = Vector2(66, 66)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+texture = ExtResource("i_lapak")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Teks" type="VBoxContainer" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_lapak/Isi"]
+custom_minimum_size = Vector2(620, 0)
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="Nama" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_lapak/Isi/Teks"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.1, 0.1, 0.1, 1)
+theme_override_font_sizes/font_size = 24
+text = "Pelanggan Royal   (Level 0 / 3)"
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_lapak/Isi/Teks"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.55, 0.4, 0.02, 1)
+theme_override_font_sizes/font_size = 15
+text = "Dipakai di: Lapak Pasar"
+
+[node name="Sekarang" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_lapak/Isi/Teks"]
+custom_minimum_size = Vector2(620, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.1, 0.35, 0.12, 1)
+theme_override_font_sizes/font_size = 16
+text = "Belum dimiliki."
+autowrap_mode = 3
+
+[node name="Berikutnya" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_lapak/Isi/Teks"]
+custom_minimum_size = Vector2(620, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.4, 0.28, 0.15, 1)
+theme_override_font_sizes/font_size = 16
+text = "Berikutnya: Saat memberi kompos, tanaman lapar di sekitarnya ikut diberi kompos."
+autowrap_mode = 3
+
+[node name="Beli" type="Button" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_lapak/Isi"]
+custom_minimum_size = Vector2(190, 70)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_disabled_color = Color(1, 1, 1, 0.6)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.7)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_f2ms7")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kqj3r")
+theme_override_styles/hover = SubResource("StyleBoxFlat_3brwt")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_m34pi")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_x43wq")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4ea03")
+disabled = true
+text = "Beli
+Rp 30.000"
+metadata/no_click = true
+metadata/_suara_hook = true
+
+[node name="Kosong" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar" unique_id=1445626464]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.55, 0.3, 0.15, 1)
+theme_override_font_sizes/font_size = 22
+text = "Skill tidak ditemukan. Coba kata lain."
+horizontal_alignment = 1
+
+[node name="PesanLabel" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=1397664547]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 28)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.65, 0.2, 0.1, 1)
+theme_override_font_sizes/font_size = 19
+
+[connection signal="uang_berubah" from="." to=".." method="_on_skill_dibeli"]
+[connection signal="pressed" from="CenterContainer/PanelContainer/VBoxContainer/HBoxContainer/Button" to="." method="tutup_panel"]
+[connection signal="text_changed" from="CenterContainer/PanelContainer/VBoxContainer/CariInput" to="." method="_cari_skill"]
+[connection signal="pressed" from="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_sorot/Isi/Beli" to="." method="_beli" binds= ["sorot"]]
+[connection signal="pressed" from="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_siram/Isi/Beli" to="." method="_beli" binds= ["siram"]]
+[connection signal="pressed" from="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_kompos/Isi/Beli" to="." method="_beli" binds= ["kompos"]]
+[connection signal="pressed" from="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_panen/Isi/Beli" to="." method="_beli" binds= ["panen"]]
+[connection signal="pressed" from="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_basmi/Isi/Beli" to="." method="_beli" binds= ["basmi"]]
+[connection signal="pressed" from="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_obat/Isi/Beli" to="." method="_beli" binds= ["obat"]]
+[connection signal="pressed" from="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_sekop/Isi/Beli" to="." method="_beli" binds= ["sekop"]]
+[connection signal="pressed" from="CenterContainer/PanelContainer/VBoxContainer/ScrollContainer/Daftar/Kartu_lapak/Isi/Beli" to="." method="_beli" binds= ["lapak"]]

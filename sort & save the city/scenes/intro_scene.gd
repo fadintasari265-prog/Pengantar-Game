@@ -3,11 +3,9 @@ extends Control
 @onready var background_sprite = $Background
 @onready var mimo_sprite = $MimoCharacter
 @onready var player_sprite = $PlayerCharacter
-@onready var speaker_label = $DialogueBox/SpeakerLabel
-@onready var mimo_name_label = $MimoNameLabel
-@onready var player_name_label = $PlayerNameLabel
-@onready var dialogue_label = $DialogueBox/DialogueLabel
-@onready var next_button = $DialogueBox/NextButton
+@onready var speaker_label = $DialogueBox/VBox/SpeakerLabel
+@onready var dialogue_label = $DialogueBox/VBox/DialogueLabel
+@onready var next_button = $DialogueBox/VBox/NextButton
 
 @onready var dialogue_box = $DialogueBox
 @onready var info_panel = $InfoPanel
@@ -20,7 +18,7 @@ extends Control
 @onready var lanjut_button = $InfoPanel/ScrollContainer/VBoxContainer/LanjutButton
 
 var img_bg_kotor = preload("res://assets/backgrounds/bg_kotor.jpg")
-# Isi path gambar judul jika ingin di-load lewat kode, atau biarkan null jika sudah diisi di Inspector
+# khusus menampung aset gambar
 var img_judul_game: Texture2D = null
 
 var img_mimo_normal = preload("res://assets/maskot/normal.png")
@@ -38,171 +36,158 @@ var img_player_senyum = preload("res://assets/player/PlayerSenyum.png")
 var story_data = [
 	{
 		"speaker": "Narasi",
-		"text": "Pada suatu hari, seorang pedagang datang ke sebuah kota bernama Kota Ceria. Ia memiliki impian untuk membuka usaha kecil dengan menjual bahan yang dia tanam sendiri kepada penduduk kota.",
+		"text": "Seorang pemuda baik hati tiba di Kota Ceria. Impiannya sederhana: menanam sayur dan buah, lalu menjualnya di pasar kota!",
 		"image": null,
 		"show_mimo": false,
 		"show_player": false
 	},
 	{
 		"speaker": "Narasi",
-		"text": "Namun, saat tiba di sana, ia terkejut melihat kondisi kota yang sangat kotor. Sampah plastik berserakan di jalan, kertas beterbangan, dan sisa makanan menumpuk di sudut-sudut kota.",
+		"text": "Tapi, wah! Kota ini kotor sekali. Botol plastik berserakan, kertas beterbangan, dan sisa makanan menumpuk di mana-mana.",
 		"image": null,
 		"show_mimo": false,
 		"show_player": false
 	},
 	{
 		"speaker": "Narasi",
-		"text": "Akibatnya, banyak penduduk enggan keluar rumah dan kawasan pasar menjadi sepi. Meskipun begitu, pedagang tersebut tidak ingin menyerah pada mimpinya.",
+		"text": "Pasar yang dulu ramai kini sepi. Tidak ada yang mau berbelanja di tempat sekotor ini.",
 		"image": null,
 		"show_mimo": false,
 		"show_player": false
 	},
 	{
 		"speaker": "Mimo",
-		"text": "Hai! Apakah kamu wali kota di sini?",
+		"text": "Halo, halo! Kamu orang baru, ya? Aku Mimo, penjaga Kota Ceria!",
 		"image": img_mimo_normal,
 		"show_mimo": true,
 		"show_player": false
 	},
 	{
 		"speaker": "Pemain",
-		"text": "Bukan!",
-		"image": img_player_terkejut,
+		"text": "Halo, Mimo! Aku datang untuk menanam sayur dan buah. Hasilnya mau kujual di pasar.",
+		"image": img_player_normal,
 		"show_mimo": false,
 		"show_player": true
 	},
 	{
 		"speaker": "Pemain",
-		"text": "Aku datang untuk membuka usaha dan berdagang di kota ini.",
-		"image": img_player_semangat,
-		"show_mimo": false,
-		"show_player": true
-	},
-	{
-		"speaker": "Pemain",
-		"text": "memangnya aku kelihatan seperti wali kota?",
+		"text": "Tapi kenapa kota ini kotor sekali?",
 		"image": img_player_terkejut,
 		"show_mimo": false,
 		"show_player": true
 	},
 	{
 		"speaker": "Mimo",
-		"text": "Hehe, bukan kok!",
-		"image": img_mimo_semangat,
-		"show_mimo": true,
-		"show_player": false
-	},
-	{
-		"speaker": "Mimo",
-		"text": "Tapi kamu tahu, kan, kalau kota ini sedang dalam masalah?",
-		"image": img_mimo_terkejut,
-		"show_mimo": true,
-		"show_player": false
-	},
-	{
-		"speaker": "Pemain",
-		"text": "Masalah apa? Aku baru saja sampai.",
-		"image": img_player_terkejut,
-		"show_mimo": false,
-		"show_player": true
-	},
-	{
-		"speaker": "Mimo",
-		"text": "Lihat sekelilingmu! Sampah ada di mana-mana. Banyak orang tidak nyaman berbelanja di sini.",
+		"text": "Dulu orang-orang membuang sampah sembarangan dan mencampur semuanya jadi satu.",
 		"image": img_mimo_sedih,
 		"show_mimo": true,
 		"show_player": false
 	},
 	{
-		"speaker": "Pemain",
-		"text": "Wah, pantas saja pasar terlihat sepi. Kalau begini, bagaimana aku bisa memulai usahaku?",
-		"image": img_player_sedih,
-		"show_mimo": false,
-		"show_player": true
+		"speaker": "Mimo",
+		"text": "Plastik tidak bisa membusuk, sisa makanan jadi bau, dan air hujan menyeret semuanya ke tanah dan sungai.",
+		"image": img_mimo_sedih,
+		"show_mimo": true,
+		"show_player": false
 	},
 	{
 		"speaker": "Mimo",
-		"text": "Bagaimana kalau kita membersihkan kota ini bersama-sama? Kota yang bersih akan membuat orang lebih nyaman datang ke pasar!",
-		"image": img_mimo_semangat,
+		"text": "Sekarang tanahnya penuh sampah, jadi tanaman tidak bisa tumbuh sehat. Pasar pun kehabisan sayur segar.",
+		"image": img_mimo_normal,
 		"show_mimo": true,
 		"show_player": false
 	},
 	{
 		"speaker": "Pemain",
-		"text": "Ide bagus! Aku akan membantumu. Ayo, kita mulai dari mengumpulkan dan memilah sampah!",
-		"image": img_player_senyum,
+		"text": "Waduh... kalau begitu aku tidak bisa menanam apa-apa.",
+		"image": img_player_sedih,
+		"show_mimo": false,
+		"show_player": true
+	},
+	{
+		"speaker": "Pemain",
+		"text": "Aku hanya ingin menanam dan berjualan di pasar. Aku tidak ingin jadi wali kota, hehe.",
+		"image": img_player_normal,
+		"show_mimo": false,
+		"show_player": true
+	},
+	{
+		"speaker": "Mimo",
+		"text": "Tenang! Kamu cukup membantuku memilah sampah dulu. Setelah tanahnya bersih, kamu boleh menanam sepuasnya!",
+		"image": img_mimo_senyum,
+		"show_mimo": true,
+		"show_player": false
+	},
+	{
+		"speaker": "Pemain",
+		"text": "Siap! Kalau itu syaratnya supaya aku bisa berjualan di pasar, aku mau!",
+		"image": img_player_semangat,
 		"show_mimo": false,
 		"show_player": true
 	},
 	{
 		"speaker": "Narasi",
-		"text": "Mimo kemudian menjelaskan bahwa sampah harus dimasukkan ke tong yang sesuai dengan jenisnya.",
+		"text": "Mimo mengajarkan bahwa sampah harus dibuang ke tong yang cocok dengan jenisnya.",
 		"image": null,
 		"show_mimo": false,
 		"show_player": false
 	},
 	{
 		"speaker": "Mimo",
-		"text": "Ingat, ya! Setiap sampah punya tempatnya sendiri.",
-		"image": img_mimo_senyum,
+		"text": "Ingat ya, setiap sampah punya rumahnya sendiri!",
+		"image": img_mimo_semangat,
 		"show_mimo": true,
 		"show_player": false
 	},
 	{
 		"speaker": "Pemain",
-		"text": "Kalau aku berhasil memilahnya dengan benar, apa yang akan kudapatkan?",
+		"text": "Kalau aku memilah dengan benar, apa yang kudapat?",
 		"image": img_player_normal,
 		"show_mimo": false,
 		"show_player": true
 	},
 	{
 		"speaker": "Mimo",
-		"text": "Kamu mendapat 10 poin untuk setiap sampah yang berhasil dipilah dengan benar. Tapi hati-hati! Kalau salah memasukkannya, kamu akan kehilangan satu hati.",
+		"text": "Kamu dapat 10 poin untuk setiap sampah yang masuk ke tong yang benar. Poinnya bisa dipakai membeli benih nanti!",
 		"image": img_mimo_senyum,
 		"show_mimo": true,
 		"show_player": false
 	},
 	{
-		"speaker": "Pemain",
-		"text": "Berapa hati yang kamu berikan padaku?",
-		"image": img_player_normal,
-		"show_mimo": false,
-		"show_player": true
-	},
-	{
 		"speaker": "Mimo",
-		"text": "Aku hanya akan memberikan 3 hati padamu, jika kamu gagal menjaga ketiga hati itu maka kamu akan memulai semuanya dari awal, apakah kamu sanggup?",
-		"image": img_mimo_terkejut,
+		"text": "Tapi hati-hati! Kalau salah tong, satu hati akan hilang. Kamu punya 3 hati.",
+		"image": img_mimo_normal,
 		"show_mimo": true,
 		"show_player": false
 	},
 	{
 		"speaker": "Pemain",
-		"text": "Tentu saja! Aku akan membersihkan kota ini sampai bersih agar bisa berdagang dengan nyaman!",
+		"text": "Aku sudah tidak sabar menanam! Ayo mulai!",
 		"image": img_player_semangat,
 		"show_mimo": false,
 		"show_player": true
 	},
 	{
 		"speaker": "Mimo",
-		"text": "Semangat! Mari kita ubah Kota Ceria menjadi kota yang bersih dan ramai kembali!",
+		"text": "Hore! Ayo bersihkan tanah Kota Ceria supaya pasar ramai lagi!",
 		"image": img_mimo_semangat,
 		"show_mimo": true,
 		"show_player": false
 	}
 ]
 
-var current_index = 0
+var current_index = 0 #melacak posisi baris dialog yang sedang aktif
 
 func _ready():
+	Suara.musik("dialog1") 
 	if background_sprite:
 		background_sprite.texture = img_bg_kotor
 		
 	if info_panel:
 		info_panel.visible = false
 		
-	_setup_game_title()
-	_update_game_title_visibility(true)
+	_setup_game_title() # Menyiapkan tampilan
+	_update_game_title_visibility(true) # Menampilkan layar
 		
 	if lanjut_button:
 		# Tombol berada di dalam kontainer, awalnya dikunci dan transparan
@@ -218,92 +203,87 @@ func _ready():
 		
 	load_story_line(current_index)
 	next_button.pressed.connect(_on_next_pressed)
+	next_button.grab_focus() # Enter / Spasi juga bisa untuk lanjut
 
-func _setup_game_title():
+func _setup_game_title(): # Menyiapkan tampilan gambar judul game tersedia.
+	if not game_title: # Menghentikan fungsi lebih awal jika referensi node judul belum terisi.
+		return
+	if game_title is TextureRect and img_judul_game != null: # Memastikan node bertipe TextureRect.
+		game_title.texture = img_judul_game # Memasang gambar judul ke komponen TextureRect.
+		game_title.expand_mode = TextureRect.EXPAND_IGNORE_SIZE # Gambar mengikuti ukuran kontrol.
+		game_title.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED # Menjaga rasio asli.
+
+func _update_game_title_visibility(show_title: bool): # Menampilkan dan menempatkan judul
 	if not game_title:
 		return
-	if game_title is TextureRect and img_judul_game != null:
-		game_title.texture = img_judul_game
-		game_title.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
-		game_title.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
-
-func _update_game_title_visibility(show_title: bool):
-	if not game_title:
-		return
-	game_title.visible = show_title
-	if show_title and game_title is Control:
-		game_title.set_anchors_and_offsets_preset(Control.PRESET_TOP_LEFT)
-		if game_title.size.x <= 1.0 or game_title.size.y <= 1.0:
-			game_title.size = Vector2(360.0, 110.0)
-		await get_tree().process_frame
-		if not is_instance_valid(game_title) or not game_title.visible:
+	game_title.visible = show_title # Menampilkan atau menyembunyikan judul.
+	if show_title and game_title is Control: # Mengatur layout.
+		game_title.set_anchors_and_offsets_preset(Control.PRESET_TOP_LEFT) # Mengunci kiri atas.
+		if game_title.size.x <= 1.0 or game_title.size.y <= 1.0: # Mengecek ukuran judul masih nol .
+			game_title.size = Vector2(360.0, 110.0) #ukuran cadangan perhitungan tengah tak meleset.
+		await get_tree().process_frame # Menunggu satu frame supaya layout/ukuran UI sempat diperbarui engine.
+		if not is_instance_valid(game_title) or not game_title.visible: # Guard agar tidak crash jika node hilang atau disembunyikan saat jeda frame.
 			return
-		var lebar_judul = game_title.size.x
-		var lebar_layar = get_viewport_rect().size.x
-		if lebar_layar <= 1.0:
-			lebar_layar = 1152.0
-		game_title.position = Vector2((lebar_layar - lebar_judul) / 2.0, 16.0)
+		var lebar_judul = game_title.size.x # Mengambil lebar aktual judul setelah frame diproses.
+		var lebar_layar = get_viewport_rect().size.x # Mengambil lebar viewport/layar aktif.
+		if lebar_layar <= 1.0: # Fallback jika ukuran viewport belum terbaca valid.
+			lebar_layar = 1152.0 # Menggunakan lebar desain default (1152 px).
+		game_title.position = Vector2((lebar_layar - lebar_judul) / 2.0, 16.0) # Menempatkan judul di tengah horizontal dengan jarak 16 px dari atas.
 
+# Mengambil dialog sesuai index
 func load_story_line(index: int):
 	var current_data = story_data[index]
 	dialogue_label.text = current_data["text"]
 	var speaker = current_data["speaker"]
-	
-	if speaker == "Narasi":
-		speaker_label.visible = true
-		speaker_label.text = "Narasi"
-		mimo_name_label.visible = false
-		player_name_label.visible = false
-	elif speaker == "Mimo":
-		speaker_label.visible = false
-		mimo_name_label.visible = true
-		mimo_name_label.text = "Mimo"
-		player_name_label.visible = false
+
+	# Nama pembicara tampil di atas teks dengan warna berbeda
+	speaker_label.text = speaker
+	if speaker == "Mimo":
+		speaker_label.add_theme_color_override("font_color", Color(0.1, 0.6, 0.25))
 	elif speaker == "Pemain":
-		speaker_label.visible = false
-		mimo_name_label.visible = false
-		player_name_label.visible = true
-		player_name_label.text = "Pemain"
-	
+		speaker_label.add_theme_color_override("font_color", Color(0.15, 0.4, 0.85))
+	else:
+		speaker_label.add_theme_color_override("font_color", Color(0.45, 0.45, 0.45))
+
 	mimo_sprite.visible = current_data["show_mimo"]
 	if current_data["show_mimo"]:
 		mimo_sprite.texture = current_data["image"]
-		
+
 	player_sprite.visible = current_data["show_player"]
 	if current_data["show_player"]:
 		player_sprite.texture = current_data["image"]
 
-func _on_next_pressed():
-	current_index += 1
-	if current_index < story_data.size():
-		load_story_line(current_index)
-	else:
-		if dialogue_box:
-			dialogue_box.visible = false
-		_update_game_title_visibility(false)
-		mimo_sprite.visible = false
-		player_sprite.visible = false
-		mimo_name_label.visible = false
-		player_name_label.visible = false
-		
-		if info_panel:
-			info_panel.visible = true
-			check_if_bottom_reached()
+func _on_next_pressed(): 
+	current_index += 1 # Menggeser ke baris dialog berikutnya.
+	if current_index < story_data.size(): # Mengecek apakah masih ada dialog yang belum tampil.
+		load_story_line(current_index) # Menampilkan teks dan data dialog sesuai indeks baru.
+	else: # Dijalankan ketika seluruh baris cerita sudah selesai dibaca.
+		if dialogue_box: # Memastikan node kotak dialog ada sebelum disembunyikan.
+			dialogue_box.visible = false # Menyembunyikan kotak dialog agar layar lebih bersih.
+		_update_game_title_visibility(false) 
+		mimo_sprite.visible = false 
+		player_sprite.visible = false 
 
+		if info_panel: 
+			info_panel.visible = true # Menampilkan panel petunjuk setelah dialog selesai.
+			Suara.sfx("page") 
+			check_if_bottom_reached() # Mengecek status scroll panel.
+
+# dipanggil otomatis setiap kali posisi scrollbar berubah
 func _on_scroll_value_changed(_value: float):
 	check_if_bottom_reached()
 
 func check_if_bottom_reached():
-	if not scroll_container or not lanjut_button:
+	if not scroll_container or not lanjut_button: # belum ada, langsung berhenti agar tidak error.
 		return
 		
 	var v_scroll = scroll_container.get_v_scroll_bar()
 	var max_scroll = v_scroll.max_value - v_scroll.page
 	
 	# Jika kontennya pas atau tidak memerlukan scroll
-	if max_scroll <= 1.0:
-		lanjut_button.disabled = false
-		lanjut_button.modulate.a = 1.0
+	if max_scroll <= 1.0: # Cek jarak gulir maksimum
+		lanjut_button.disabled = false # Buka kunci tombol Lanjut agar bisa diklik.
+		lanjut_button.modulate.a = 1.0 # Mengubah transparan menjadi jelas
 		return
 		
 	# Jika pemain menggulir sampai ke batas paling bawah

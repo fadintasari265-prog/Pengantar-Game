@@ -1,0 +1,218 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/toko_skill.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/KartuSkill.tscn" id="2"]
+[ext_resource type="Texture2D" path="res://assets/skill/sorot.png" id="i_sorot"]
+[ext_resource type="Texture2D" path="res://assets/skill/magnet.png" id="i_magnet"]
+[ext_resource type="Texture2D" path="res://assets/skill/perlambat.png" id="i_perlambat"]
+
+[sub_resource type="StyleBoxFlat" id="papan"]
+content_margin_left = 16.0
+content_margin_top = 16.0
+content_margin_right = 16.0
+content_margin_bottom = 16.0
+bg_color = Color(0.98, 0.94, 0.84, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0.55, 0.34, 0.13, 1)
+corner_radius_top_left = 26
+corner_radius_top_right = 26
+corner_radius_bottom_right = 26
+corner_radius_bottom_left = 26
+shadow_color = Color(0, 0, 0, 0.25)
+shadow_size = 6
+
+[sub_resource type="StyleBoxFlat" id="uang"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0.86, 0.95, 0.83, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.17, 0.5, 0.2, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+shadow_color = Color(0, 0, 0, 0.25)
+shadow_size = 6
+
+[sub_resource type="StyleBoxFlat" id="k_magnet"]
+content_margin_left = 14.0
+content_margin_top = 14.0
+content_margin_right = 14.0
+content_margin_bottom = 14.0
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.82, 0.22, 0.2, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_color = Color(0, 0, 0, 0.25)
+shadow_size = 6
+
+[sub_resource type="StyleBoxFlat" id="k_perlambat"]
+content_margin_left = 14.0
+content_margin_top = 14.0
+content_margin_right = 14.0
+content_margin_bottom = 14.0
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.9, 0.55, 0.12, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_color = Color(0, 0, 0, 0.25)
+shadow_size = 6
+
+[sub_resource type="StyleBoxFlat" id="coklat"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0.55, 0.37, 0.18, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.33, 0.21, 0.09, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0, 0, 0, 0.25)
+shadow_size = 6
+
+[sub_resource type="StyleBoxFlat" id="coklat_h"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0.66, 0.46, 0.24, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.33, 0.21, 0.09, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0, 0, 0, 0.25)
+shadow_size = 6
+
+[node name="TokoSkill" type="Control"]
+process_mode = 3
+visible = false
+z_index = 30
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1")
+
+[node name="Redup" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0, 0.7)
+
+[node name="Tengah" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Papan" type="PanelContainer" parent="Tengah"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("papan")
+
+[node name="Isi" type="VBoxContainer" parent="Tengah/Papan"]
+layout_mode = 2
+theme_override_constants/separation = 7
+
+[node name="Judul" type="Label" parent="Tengah/Papan/Isi"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.55, 0.3, 0.08, 1)
+theme_override_font_sizes/font_size = 34
+text = "★ Toko Skill ★"
+horizontal_alignment = 1
+
+[node name="KotakUang" type="PanelContainer" parent="Tengah/Papan/Isi"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/panel = SubResource("uang")
+
+[node name="Uang" type="Label" parent="Tengah/Papan/Isi/KotakUang"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.08, 0.38, 0.14, 1)
+theme_override_font_sizes/font_size = 24
+text = "Uang: Rp 0"
+horizontal_alignment = 1
+unique_name_in_owner = true
+
+[node name="Daftar" type="HBoxContainer" parent="Tengah/Papan/Isi"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Sorot" parent="Tengah/Papan/Isi/Daftar" instance=ExtResource("2")]
+layout_mode = 2
+kunci = "sorot"
+nama = "Sorot Sampah"
+ikon = ExtResource("i_sorot")
+keterangan = PackedStringArray("Klik tong sampah: sampah cocok mengambang 4 detik. Cooldown 30 detik.", "Berikutnya: mengambang 6 detik, cooldown 20 detik.", "Berikutnya: mengambang 8 detik, cooldown 10 detik.")
+
+[node name="Magnet" parent="Tengah/Papan/Isi/Daftar" instance=ExtResource("2")]
+layout_mode = 2
+theme_override_styles/panel = SubResource("k_magnet")
+kunci = "magnet"
+nama = "Magnet Tong"
+ikon = ExtResource("i_magnet")
+keterangan = PackedStringArray("Otomatis siap: lepas sampah dekat tong yang benar, aktif 8 detik. Cooldown 30 detik.", "Berikutnya: lebih jauh, cooldown 20 detik.", "Berikutnya: paling jauh, cooldown 10 detik.")
+
+[node name="Rem" parent="Tengah/Papan/Isi/Daftar" instance=ExtResource("2")]
+layout_mode = 2
+theme_override_styles/panel = SubResource("k_perlambat")
+kunci = "perlambat"
+nama = "Rem Sampah"
+ikon = ExtResource("i_perlambat")
+keterangan = PackedStringArray("Otomatis jalan 8 detik: lompatan sampah jadi pelan. Cooldown 30 detik.", "Berikutnya: makin pelan, cooldown 20 detik.", "Berikutnya: sampah diam, cooldown 10 detik.")
+
+[node name="Pesan" type="Label" parent="Tengah/Papan/Isi"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.45, 0.3, 0.12, 1)
+theme_override_font_sizes/font_size = 17
+text = "Uang didapat dari menjual hasil panen di Lapak Pasar."
+horizontal_alignment = 1
+unique_name_in_owner = true
+
+[node name="Tutup" type="Button" parent="Tengah/Papan/Isi"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(220, 48)
+layout_mode = 2
+size_flags_horizontal = 4
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("coklat")
+theme_override_styles/hover = SubResource("coklat_h")
+theme_override_styles/pressed = SubResource("coklat")
+text = "Tutup"
+

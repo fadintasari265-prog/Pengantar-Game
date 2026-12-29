@@ -1,0 +1,132 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/kartu_skill.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/skill/sorot.png" id="2"]
+
+[sub_resource type="StyleBoxFlat" id="kartu"]
+content_margin_left = 14.0
+content_margin_top = 14.0
+content_margin_right = 14.0
+content_margin_bottom = 14.0
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.17, 0.6, 0.33, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_color = Color(0, 0, 0, 0.25)
+shadow_size = 6
+
+[sub_resource type="StyleBoxFlat" id="hijau"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0.17, 0.6, 0.33, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.08, 0.34, 0.18, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0, 0, 0, 0.25)
+shadow_size = 6
+
+[sub_resource type="StyleBoxFlat" id="hijau_h"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0.23, 0.72, 0.41, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.08, 0.34, 0.18, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0, 0, 0, 0.25)
+shadow_size = 6
+
+[sub_resource type="StyleBoxFlat" id="mati"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0.62, 0.6, 0.56, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.45, 0.43, 0.4, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0, 0, 0, 0.25)
+shadow_size = 6
+
+[node name="KartuSkill" type="PanelContainer"]
+custom_minimum_size = Vector2(280, 300)
+theme_override_styles/panel = SubResource("kartu")
+script = ExtResource("1")
+
+[node name="Isi" type="VBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Ikon" type="TextureRect" parent="Isi"]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Nama" type="Label" parent="Isi"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.18, 0.12, 0.06, 1)
+theme_override_font_sizes/font_size = 24
+text = "Sorot Sampah"
+horizontal_alignment = 1
+
+[node name="Level" type="Label" parent="Isi"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9, 0.6, 0.05, 1)
+theme_override_font_sizes/font_size = 26
+text = "○ ○ ○"
+horizontal_alignment = 1
+
+[node name="Keterangan" type="Label" parent="Isi"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.32, 0.26, 0.2, 1)
+theme_override_font_sizes/font_size = 16
+text = "Keterangan skill"
+horizontal_alignment = 1
+custom_minimum_size = Vector2(250, 66)
+autowrap_mode = 3
+size_flags_vertical = 3
+
+[node name="Beli" type="Button" parent="Isi"]
+custom_minimum_size = Vector2(220, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 19
+theme_override_styles/normal = SubResource("hijau")
+theme_override_styles/hover = SubResource("hijau_h")
+theme_override_styles/pressed = SubResource("hijau")
+theme_override_styles/disabled = SubResource("mati")
+text = "Beli"
