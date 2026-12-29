@@ -1,0 +1,1362 @@
+[gd_scene format=3 uid="uid://cg6a65nvfye7o"]
+
+[ext_resource type="Script" uid="uid://4y3rimygcr12" path="res://scenes/plant_plot.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bgvm7564kmf5e" path="res://assets/tanaman/benih.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://dryai5s7m5vfp" path="res://assets/tanaman/mati.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://pafxaabtlo63" path="res://assets/tanaman/padi_1.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://chuox04hjmeye" path="res://assets/tanaman/padi_2.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://bogp0hm88t45e" path="res://assets/tanaman/padi_3.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://ruguyra6fjqf" path="res://assets/tanaman/padi_4.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://bcsketc5y2seo" path="res://assets/tanaman/padi_5.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://c6wpuse6x4ga" path="res://assets/tanaman/padi_6.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://mfqkw7ykmhfc" path="res://assets/tanaman/kangkung_1.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://bdxlit58gifye" path="res://assets/tanaman/kangkung_2.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://ddvoul14iks5h" path="res://assets/tanaman/kangkung_3.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://hcupeublcpl" path="res://assets/tanaman/kangkung_4.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://7y5uo0b2b2iu" path="res://assets/tanaman/kangkung_5.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://bbon6xuqbjeaq" path="res://assets/tanaman/kangkung_6.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://d1y8nxmikf7kr" path="res://assets/tanaman/talas_1.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://o2gek5co6ixb" path="res://assets/tanaman/talas_2.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://ct4tmxrnriuu1" path="res://assets/tanaman/talas_3.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://ne8mkabd6vkt" path="res://assets/tanaman/talas_4.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://cubcg22c7skj4" path="res://assets/tanaman/talas_5.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://cyg141ao33pk4" path="res://assets/tanaman/talas_6.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://ck87gxgjq2x7e" path="res://assets/tanaman/selada_air_1.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://d2qe1cfm8g3mi" path="res://assets/tanaman/selada_air_2.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://sne0ncr1l7ia" path="res://assets/tanaman/selada_air_3.png" id="24"]
+[ext_resource type="Texture2D" uid="uid://b8v8ajuf0svud" path="res://assets/tanaman/selada_air_4.png" id="25"]
+[ext_resource type="Texture2D" uid="uid://b08h12u3s47ol" path="res://assets/tanaman/selada_air_5.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://bcvnuypufqsvc" path="res://assets/tanaman/selada_air_6.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://b0f5ta18mcshw" path="res://assets/tanaman/genjer_1.png" id="28"]
+[ext_resource type="Texture2D" uid="uid://ce2qjcs8jtexv" path="res://assets/tanaman/genjer_2.png" id="29"]
+[ext_resource type="Texture2D" uid="uid://bm5mn7cbinpii" path="res://assets/tanaman/genjer_3.png" id="30"]
+[ext_resource type="Texture2D" uid="uid://difursn7is5o8" path="res://assets/tanaman/genjer_4.png" id="31"]
+[ext_resource type="Texture2D" uid="uid://2xgoa6edliej" path="res://assets/tanaman/genjer_5.png" id="32"]
+[ext_resource type="Texture2D" uid="uid://c6dj7bvl0ivq6" path="res://assets/tanaman/genjer_6.png" id="33"]
+[ext_resource type="Texture2D" uid="uid://bj4w1k1h18yck" path="res://assets/tanaman/teratai_1.png" id="34"]
+[ext_resource type="Texture2D" uid="uid://cp5qvo377cv8q" path="res://assets/tanaman/teratai_2.png" id="35"]
+[ext_resource type="Texture2D" uid="uid://b15sl3mupuybh" path="res://assets/tanaman/teratai_3.png" id="36"]
+[ext_resource type="Texture2D" uid="uid://bf7cn7mn3j8qs" path="res://assets/tanaman/teratai_4.png" id="37"]
+[ext_resource type="Texture2D" uid="uid://bsyiujsncvxym" path="res://assets/tanaman/teratai_5.png" id="38"]
+[ext_resource type="Texture2D" uid="uid://bgolyfp1jmgfn" path="res://assets/tanaman/teratai_6.png" id="39"]
+[ext_resource type="Texture2D" uid="uid://bla7s7y1u5sfd" path="res://assets/tanaman/paku_1.png" id="40"]
+[ext_resource type="Texture2D" uid="uid://brht1t28kt3qd" path="res://assets/tanaman/paku_2.png" id="41"]
+[ext_resource type="Texture2D" uid="uid://dnuwap6mh5xqr" path="res://assets/tanaman/paku_3.png" id="42"]
+[ext_resource type="Texture2D" uid="uid://dhb4uyvxwv1or" path="res://assets/tanaman/paku_4.png" id="43"]
+[ext_resource type="Texture2D" uid="uid://ck28s623op37g" path="res://assets/tanaman/paku_5.png" id="44"]
+[ext_resource type="Texture2D" uid="uid://cjl85i2xotx4f" path="res://assets/tanaman/paku_6.png" id="45"]
+[ext_resource type="Texture2D" uid="uid://br2hk76s2ryh1" path="res://assets/tanaman/pegagan_1.png" id="46"]
+[ext_resource type="Texture2D" uid="uid://lg605ntrci3j" path="res://assets/tanaman/pegagan_2.png" id="47"]
+[ext_resource type="Texture2D" uid="uid://bb33hwjplpiqn" path="res://assets/tanaman/pegagan_3.png" id="48"]
+[ext_resource type="Texture2D" uid="uid://cxsyrw3sdvwgw" path="res://assets/tanaman/pegagan_4.png" id="49"]
+[ext_resource type="Texture2D" uid="uid://bqko122ty6uol" path="res://assets/tanaman/pegagan_5.png" id="50"]
+[ext_resource type="Texture2D" uid="uid://dwrhuligvbsl3" path="res://assets/tanaman/pegagan_6.png" id="51"]
+[ext_resource type="Texture2D" uid="uid://f0phmd35087e" path="res://assets/tanaman/seledri_1.png" id="52"]
+[ext_resource type="Texture2D" uid="uid://6t78g4p2wurk" path="res://assets/tanaman/seledri_2.png" id="53"]
+[ext_resource type="Texture2D" uid="uid://cnm6gb2ijjwsi" path="res://assets/tanaman/seledri_3.png" id="54"]
+[ext_resource type="Texture2D" uid="uid://dre4l5duipukh" path="res://assets/tanaman/seledri_4.png" id="55"]
+[ext_resource type="Texture2D" uid="uid://or8trliwa3oh" path="res://assets/tanaman/seledri_5.png" id="56"]
+[ext_resource type="Texture2D" uid="uid://bp26ub4ku1vy8" path="res://assets/tanaman/seledri_6.png" id="57"]
+[ext_resource type="Texture2D" uid="uid://bc4ds1dstfb2h" path="res://assets/tanaman/tomat_1.png" id="58"]
+[ext_resource type="Texture2D" uid="uid://dh45gmjcka0xi" path="res://assets/tanaman/tomat_2.png" id="59"]
+[ext_resource type="Texture2D" uid="uid://d0au2wkrjgico" path="res://assets/tanaman/tomat_3.png" id="60"]
+[ext_resource type="Texture2D" uid="uid://bj4ywre47iup8" path="res://assets/tanaman/tomat_4.png" id="61"]
+[ext_resource type="Texture2D" uid="uid://dn76g6ogg5v5i" path="res://assets/tanaman/tomat_5.png" id="62"]
+[ext_resource type="Texture2D" uid="uid://40fcckal0l17" path="res://assets/tanaman/tomat_6.png" id="63"]
+[ext_resource type="Texture2D" uid="uid://bq1ahu22pry5n" path="res://assets/tanaman/cabai_1.png" id="64"]
+[ext_resource type="Texture2D" uid="uid://bk54bmxx44sm" path="res://assets/tanaman/cabai_2.png" id="65"]
+[ext_resource type="Texture2D" uid="uid://db3nyifff8rv2" path="res://assets/tanaman/cabai_3.png" id="66"]
+[ext_resource type="Texture2D" uid="uid://dvcd1unt3s3jk" path="res://assets/tanaman/cabai_4.png" id="67"]
+[ext_resource type="Texture2D" uid="uid://cfpwsshjx5r7" path="res://assets/tanaman/cabai_5.png" id="68"]
+[ext_resource type="Texture2D" uid="uid://cx1jrqqdf7e4p" path="res://assets/tanaman/cabai_6.png" id="69"]
+[ext_resource type="Texture2D" uid="uid://c4yqdcwt8cqxg" path="res://assets/tanaman/cabai_rawit_1.png" id="70"]
+[ext_resource type="Texture2D" uid="uid://cps3rtt48x4ji" path="res://assets/tanaman/cabai_rawit_2.png" id="71"]
+[ext_resource type="Texture2D" uid="uid://davmd07ma6ecu" path="res://assets/tanaman/cabai_rawit_3.png" id="72"]
+[ext_resource type="Texture2D" uid="uid://byurp735amft5" path="res://assets/tanaman/cabai_rawit_4.png" id="73"]
+[ext_resource type="Texture2D" uid="uid://cbifrwigg10jd" path="res://assets/tanaman/cabai_rawit_5.png" id="74"]
+[ext_resource type="Texture2D" uid="uid://daegslmc7lwdj" path="res://assets/tanaman/cabai_rawit_6.png" id="75"]
+[ext_resource type="Texture2D" uid="uid://b70it130rousf" path="res://assets/tanaman/paprika_1.png" id="76"]
+[ext_resource type="Texture2D" uid="uid://w75uqkqu3alm" path="res://assets/tanaman/paprika_2.png" id="77"]
+[ext_resource type="Texture2D" uid="uid://q7xxiudg36sb" path="res://assets/tanaman/paprika_3.png" id="78"]
+[ext_resource type="Texture2D" uid="uid://dirovakg1bj0" path="res://assets/tanaman/paprika_4.png" id="79"]
+[ext_resource type="Texture2D" uid="uid://ckht2amj83vvl" path="res://assets/tanaman/paprika_5.png" id="80"]
+[ext_resource type="Texture2D" uid="uid://c1mtaofvv7a1y" path="res://assets/tanaman/paprika_6.png" id="81"]
+[ext_resource type="Texture2D" uid="uid://bpgblirxn2w31" path="res://assets/tanaman/terong_1.png" id="82"]
+[ext_resource type="Texture2D" uid="uid://0n5jyx143bn8" path="res://assets/tanaman/terong_2.png" id="83"]
+[ext_resource type="Texture2D" uid="uid://odu3ejuhopc4" path="res://assets/tanaman/terong_3.png" id="84"]
+[ext_resource type="Texture2D" uid="uid://dgf4f8e27bi6c" path="res://assets/tanaman/terong_4.png" id="85"]
+[ext_resource type="Texture2D" uid="uid://gtth0u48hmef" path="res://assets/tanaman/terong_5.png" id="86"]
+[ext_resource type="Texture2D" uid="uid://2wdd2654xjjv" path="res://assets/tanaman/terong_6.png" id="87"]
+[ext_resource type="Texture2D" uid="uid://bj7bpbgwfksgq" path="res://assets/tanaman/bayam_1.png" id="88"]
+[ext_resource type="Texture2D" uid="uid://dysi8tvoli4sk" path="res://assets/tanaman/bayam_2.png" id="89"]
+[ext_resource type="Texture2D" uid="uid://foygpryct73u" path="res://assets/tanaman/bayam_3.png" id="90"]
+[ext_resource type="Texture2D" uid="uid://cmxr58o3w16yg" path="res://assets/tanaman/bayam_4.png" id="91"]
+[ext_resource type="Texture2D" uid="uid://b71x15b6x353u" path="res://assets/tanaman/bayam_5.png" id="92"]
+[ext_resource type="Texture2D" uid="uid://b76qdrnuy8gfm" path="res://assets/tanaman/bayam_6.png" id="93"]
+[ext_resource type="Texture2D" uid="uid://dik0siscpjt6u" path="res://assets/tanaman/sawi_1.png" id="94"]
+[ext_resource type="Texture2D" uid="uid://b6aydduhmv5uw" path="res://assets/tanaman/sawi_2.png" id="95"]
+[ext_resource type="Texture2D" uid="uid://derxgb4newui0" path="res://assets/tanaman/sawi_3.png" id="96"]
+[ext_resource type="Texture2D" uid="uid://dgx31uevdsmfv" path="res://assets/tanaman/sawi_4.png" id="97"]
+[ext_resource type="Texture2D" uid="uid://d2tg42nhjx2br" path="res://assets/tanaman/sawi_5.png" id="98"]
+[ext_resource type="Texture2D" uid="uid://dsqaeo368j05c" path="res://assets/tanaman/sawi_6.png" id="99"]
+[ext_resource type="Texture2D" uid="uid://d3b1d2d0p6vei" path="res://assets/tanaman/pakcoy_1.png" id="100"]
+[ext_resource type="Texture2D" uid="uid://cp65ybrqe77rm" path="res://assets/tanaman/pakcoy_2.png" id="101"]
+[ext_resource type="Texture2D" uid="uid://dfocv6t8r32jn" path="res://assets/tanaman/pakcoy_3.png" id="102"]
+[ext_resource type="Texture2D" uid="uid://b25q52u23ok38" path="res://assets/tanaman/pakcoy_4.png" id="103"]
+[ext_resource type="Texture2D" uid="uid://raobkvwkejvn" path="res://assets/tanaman/pakcoy_5.png" id="104"]
+[ext_resource type="Texture2D" uid="uid://d175luw6m74vg" path="res://assets/tanaman/pakcoy_6.png" id="105"]
+[ext_resource type="Texture2D" uid="uid://bqt1gvoijgtl6" path="res://assets/tanaman/selada_1.png" id="106"]
+[ext_resource type="Texture2D" uid="uid://bsayqdvi4oytl" path="res://assets/tanaman/selada_2.png" id="107"]
+[ext_resource type="Texture2D" uid="uid://c6brs1wdgwe7i" path="res://assets/tanaman/selada_3.png" id="108"]
+[ext_resource type="Texture2D" uid="uid://ql2ocwipdopv" path="res://assets/tanaman/selada_4.png" id="109"]
+[ext_resource type="Texture2D" uid="uid://dbqbtbul58io6" path="res://assets/tanaman/selada_5.png" id="110"]
+[ext_resource type="Texture2D" uid="uid://b4fy6i0gggtoo" path="res://assets/tanaman/selada_6.png" id="111"]
+[ext_resource type="Texture2D" uid="uid://4xnp8f8vfueu" path="res://assets/tanaman/kubis_1.png" id="112"]
+[ext_resource type="Texture2D" uid="uid://8wbysn36uiot" path="res://assets/tanaman/kubis_2.png" id="113"]
+[ext_resource type="Texture2D" uid="uid://cwsygi6vmox51" path="res://assets/tanaman/kubis_3.png" id="114"]
+[ext_resource type="Texture2D" uid="uid://bp8f4hygs10eb" path="res://assets/tanaman/kubis_4.png" id="115"]
+[ext_resource type="Texture2D" uid="uid://cfsmmsos4gjdd" path="res://assets/tanaman/kubis_5.png" id="116"]
+[ext_resource type="Texture2D" uid="uid://6s3sx633qah7" path="res://assets/tanaman/kubis_6.png" id="117"]
+[ext_resource type="Texture2D" uid="uid://bewixqvygoqpy" path="res://assets/tanaman/brokoli_1.png" id="118"]
+[ext_resource type="Texture2D" uid="uid://bgltruqvx1ai0" path="res://assets/tanaman/brokoli_2.png" id="119"]
+[ext_resource type="Texture2D" uid="uid://cxytsns4bxif6" path="res://assets/tanaman/brokoli_3.png" id="120"]
+[ext_resource type="Texture2D" uid="uid://wxftdeemgcgo" path="res://assets/tanaman/brokoli_4.png" id="121"]
+[ext_resource type="Texture2D" uid="uid://bvat2eb2gh20t" path="res://assets/tanaman/brokoli_5.png" id="122"]
+[ext_resource type="Texture2D" uid="uid://d3w1jmk5jaj0v" path="res://assets/tanaman/brokoli_6.png" id="123"]
+[ext_resource type="Texture2D" uid="uid://ysmhs4pmmg1j" path="res://assets/tanaman/kembang_kol_1.png" id="124"]
+[ext_resource type="Texture2D" uid="uid://dal2n4e18fjpi" path="res://assets/tanaman/kembang_kol_2.png" id="125"]
+[ext_resource type="Texture2D" uid="uid://bcgvky0u5b8lu" path="res://assets/tanaman/kembang_kol_3.png" id="126"]
+[ext_resource type="Texture2D" uid="uid://lnm67w774mh8" path="res://assets/tanaman/kembang_kol_4.png" id="127"]
+[ext_resource type="Texture2D" uid="uid://cpy1vnokgjqjh" path="res://assets/tanaman/kembang_kol_5.png" id="128"]
+[ext_resource type="Texture2D" uid="uid://cfsgstw60ju2o" path="res://assets/tanaman/kembang_kol_6.png" id="129"]
+[ext_resource type="Texture2D" uid="uid://cgr1wfmfjkmq4" path="res://assets/tanaman/buncis_1.png" id="130"]
+[ext_resource type="Texture2D" uid="uid://dvtp1beyiuwd" path="res://assets/tanaman/buncis_2.png" id="131"]
+[ext_resource type="Texture2D" uid="uid://bpgp3wrstli1a" path="res://assets/tanaman/buncis_3.png" id="132"]
+[ext_resource type="Texture2D" uid="uid://bql4w0ieu1anb" path="res://assets/tanaman/buncis_4.png" id="133"]
+[ext_resource type="Texture2D" uid="uid://dwddag5ayvxg1" path="res://assets/tanaman/buncis_5.png" id="134"]
+[ext_resource type="Texture2D" uid="uid://div6wxdbtbega" path="res://assets/tanaman/buncis_6.png" id="135"]
+[ext_resource type="Texture2D" uid="uid://dyl8u6oqpu4mg" path="res://assets/tanaman/kacang_panjang_1.png" id="136"]
+[ext_resource type="Texture2D" uid="uid://cheymh4hdanl0" path="res://assets/tanaman/kacang_panjang_2.png" id="137"]
+[ext_resource type="Texture2D" uid="uid://l2s6kh07ef76" path="res://assets/tanaman/kacang_panjang_3.png" id="138"]
+[ext_resource type="Texture2D" uid="uid://qdkdux251qmx" path="res://assets/tanaman/kacang_panjang_4.png" id="139"]
+[ext_resource type="Texture2D" uid="uid://bvhde24341kmt" path="res://assets/tanaman/kacang_panjang_5.png" id="140"]
+[ext_resource type="Texture2D" uid="uid://bol2goiyk2rlb" path="res://assets/tanaman/kacang_panjang_6.png" id="141"]
+[ext_resource type="Texture2D" uid="uid://burtk8cu224nw" path="res://assets/tanaman/mentimun_1.png" id="142"]
+[ext_resource type="Texture2D" uid="uid://dfbaqudnfwf4c" path="res://assets/tanaman/mentimun_2.png" id="143"]
+[ext_resource type="Texture2D" uid="uid://be1cg7spf6vum" path="res://assets/tanaman/mentimun_3.png" id="144"]
+[ext_resource type="Texture2D" uid="uid://co835stx053ic" path="res://assets/tanaman/mentimun_4.png" id="145"]
+[ext_resource type="Texture2D" uid="uid://lmn4msu88jee" path="res://assets/tanaman/mentimun_5.png" id="146"]
+[ext_resource type="Texture2D" uid="uid://blqtpuowmo7vy" path="res://assets/tanaman/mentimun_6.png" id="147"]
+[ext_resource type="Texture2D" uid="uid://c0iyl12jx0beg" path="res://assets/tanaman/bawang_daun_1.png" id="148"]
+[ext_resource type="Texture2D" uid="uid://fdpm3ddpiduh" path="res://assets/tanaman/bawang_daun_2.png" id="149"]
+[ext_resource type="Texture2D" uid="uid://bs62hkpflrg62" path="res://assets/tanaman/bawang_daun_3.png" id="150"]
+[ext_resource type="Texture2D" uid="uid://cn528i2i0kb7t" path="res://assets/tanaman/bawang_daun_4.png" id="151"]
+[ext_resource type="Texture2D" uid="uid://b7g278gfag2oa" path="res://assets/tanaman/bawang_daun_5.png" id="152"]
+[ext_resource type="Texture2D" uid="uid://c0dgioce5n8sn" path="res://assets/tanaman/bawang_daun_6.png" id="153"]
+[ext_resource type="Texture2D" uid="uid://ccvvfu1mbqfei" path="res://assets/tanaman/kemangi_1.png" id="154"]
+[ext_resource type="Texture2D" uid="uid://b5rvcx54dc0hi" path="res://assets/tanaman/kemangi_2.png" id="155"]
+[ext_resource type="Texture2D" uid="uid://b785hwrxaikg3" path="res://assets/tanaman/kemangi_3.png" id="156"]
+[ext_resource type="Texture2D" uid="uid://cdo3pt85qhryw" path="res://assets/tanaman/kemangi_4.png" id="157"]
+[ext_resource type="Texture2D" uid="uid://djye6v8a0002e" path="res://assets/tanaman/kemangi_5.png" id="158"]
+[ext_resource type="Texture2D" uid="uid://ccoa0qjxt7lcm" path="res://assets/tanaman/kemangi_6.png" id="159"]
+[ext_resource type="Texture2D" uid="uid://bl5y8dx5sylah" path="res://assets/tanaman/okra_1.png" id="160"]
+[ext_resource type="Texture2D" uid="uid://doefgn3ee4rqj" path="res://assets/tanaman/okra_2.png" id="161"]
+[ext_resource type="Texture2D" uid="uid://b7lq8yf5jg8s1" path="res://assets/tanaman/okra_3.png" id="162"]
+[ext_resource type="Texture2D" uid="uid://ca62dc6gn6g7r" path="res://assets/tanaman/okra_4.png" id="163"]
+[ext_resource type="Texture2D" uid="uid://vxsoq5sriu7s" path="res://assets/tanaman/okra_5.png" id="164"]
+[ext_resource type="Texture2D" uid="uid://c6jkuouw7jot5" path="res://assets/tanaman/okra_6.png" id="165"]
+[ext_resource type="Texture2D" uid="uid://bjh01g7ixb4ru" path="res://assets/tanaman/labu_siam_1.png" id="166"]
+[ext_resource type="Texture2D" uid="uid://crosck6alym8r" path="res://assets/tanaman/labu_siam_2.png" id="167"]
+[ext_resource type="Texture2D" uid="uid://bxodf768a3bnh" path="res://assets/tanaman/labu_siam_3.png" id="168"]
+[ext_resource type="Texture2D" uid="uid://bw6e4un3lrm3f" path="res://assets/tanaman/labu_siam_4.png" id="169"]
+[ext_resource type="Texture2D" uid="uid://csa82ycbn41qj" path="res://assets/tanaman/labu_siam_5.png" id="170"]
+[ext_resource type="Texture2D" uid="uid://dasbwlptyru2q" path="res://assets/tanaman/labu_siam_6.png" id="171"]
+[ext_resource type="Texture2D" uid="uid://s23yky0o3sd7" path="res://assets/tanaman/wortel_1.png" id="172"]
+[ext_resource type="Texture2D" uid="uid://dpn115eiuuw3g" path="res://assets/tanaman/wortel_2.png" id="173"]
+[ext_resource type="Texture2D" uid="uid://cnntxviawqgn5" path="res://assets/tanaman/wortel_3.png" id="174"]
+[ext_resource type="Texture2D" uid="uid://cn8rb5oco4gwl" path="res://assets/tanaman/wortel_4.png" id="175"]
+[ext_resource type="Texture2D" uid="uid://dpm7ie4pdb16w" path="res://assets/tanaman/wortel_5.png" id="176"]
+[ext_resource type="Texture2D" uid="uid://c4hhlokk5n6wd" path="res://assets/tanaman/wortel_6.png" id="177"]
+[ext_resource type="Texture2D" uid="uid://c30o5kmgudpym" path="res://assets/tanaman/semangka_1.png" id="178"]
+[ext_resource type="Texture2D" uid="uid://dnp0iywmlsui2" path="res://assets/tanaman/semangka_2.png" id="179"]
+[ext_resource type="Texture2D" uid="uid://cyxjv6heitr2l" path="res://assets/tanaman/semangka_3.png" id="180"]
+[ext_resource type="Texture2D" uid="uid://drlyd7nb2cm1u" path="res://assets/tanaman/semangka_4.png" id="181"]
+[ext_resource type="Texture2D" uid="uid://b1wapaq5ipwkp" path="res://assets/tanaman/semangka_5.png" id="182"]
+[ext_resource type="Texture2D" uid="uid://dp3mls1onuwbx" path="res://assets/tanaman/semangka_6.png" id="183"]
+[ext_resource type="Texture2D" uid="uid://cywvp8beo6oxr" path="res://assets/tanaman/melon_1.png" id="184"]
+[ext_resource type="Texture2D" uid="uid://dy2goghdu7jwt" path="res://assets/tanaman/melon_2.png" id="185"]
+[ext_resource type="Texture2D" uid="uid://oebmgaykyhy2" path="res://assets/tanaman/melon_3.png" id="186"]
+[ext_resource type="Texture2D" uid="uid://xhhblyjalogj" path="res://assets/tanaman/melon_4.png" id="187"]
+[ext_resource type="Texture2D" uid="uid://dnn31cxuyw2we" path="res://assets/tanaman/melon_5.png" id="188"]
+[ext_resource type="Texture2D" uid="uid://cx15oj5fuqck4" path="res://assets/tanaman/melon_6.png" id="189"]
+[ext_resource type="Texture2D" uid="uid://2bkeblv0pd2q" path="res://assets/tanaman/bawang_1.png" id="190"]
+[ext_resource type="Texture2D" uid="uid://2h65pq4hs5xx" path="res://assets/tanaman/bawang_2.png" id="191"]
+[ext_resource type="Texture2D" uid="uid://bx5c8xkor5w62" path="res://assets/tanaman/bawang_3.png" id="192"]
+[ext_resource type="Texture2D" uid="uid://b84pvwcfmqeb0" path="res://assets/tanaman/bawang_4.png" id="193"]
+[ext_resource type="Texture2D" uid="uid://dkedumbp1pq05" path="res://assets/tanaman/bawang_5.png" id="194"]
+[ext_resource type="Texture2D" uid="uid://biq2l4efaxke7" path="res://assets/tanaman/bawang_6.png" id="195"]
+[ext_resource type="Texture2D" uid="uid://cjmc4jyjty3rs" path="res://assets/tanaman/bawang_putih_1.png" id="196"]
+[ext_resource type="Texture2D" uid="uid://4g3qxd26osbq" path="res://assets/tanaman/bawang_putih_2.png" id="197"]
+[ext_resource type="Texture2D" uid="uid://r8mnyriecc0" path="res://assets/tanaman/bawang_putih_3.png" id="198"]
+[ext_resource type="Texture2D" uid="uid://cdp4vr4h1qjtd" path="res://assets/tanaman/bawang_putih_4.png" id="199"]
+[ext_resource type="Texture2D" uid="uid://ce22bprlctoiw" path="res://assets/tanaman/bawang_putih_5.png" id="200"]
+[ext_resource type="Texture2D" uid="uid://42o6tvr7jhe1" path="res://assets/tanaman/bawang_putih_6.png" id="201"]
+[ext_resource type="Texture2D" uid="uid://b4qv0hmdd13mo" path="res://assets/tanaman/ubi_jalar_1.png" id="202"]
+[ext_resource type="Texture2D" uid="uid://1cvlguovnn5s" path="res://assets/tanaman/ubi_jalar_2.png" id="203"]
+[ext_resource type="Texture2D" uid="uid://b1r7wn0acinam" path="res://assets/tanaman/ubi_jalar_3.png" id="204"]
+[ext_resource type="Texture2D" uid="uid://crnlncea1i5ao" path="res://assets/tanaman/ubi_jalar_4.png" id="205"]
+[ext_resource type="Texture2D" uid="uid://by438h5tikooa" path="res://assets/tanaman/ubi_jalar_5.png" id="206"]
+[ext_resource type="Texture2D" uid="uid://dwwewr54t72bu" path="res://assets/tanaman/ubi_jalar_6.png" id="207"]
+[ext_resource type="Texture2D" uid="uid://c12qqhb06p58k" path="res://assets/tanaman/kacang_tanah_1.png" id="208"]
+[ext_resource type="Texture2D" uid="uid://dk0sgwgaxq4bg" path="res://assets/tanaman/kacang_tanah_2.png" id="209"]
+[ext_resource type="Texture2D" uid="uid://c5tocjhytljb3" path="res://assets/tanaman/kacang_tanah_3.png" id="210"]
+[ext_resource type="Texture2D" uid="uid://b3qluk4sisfg2" path="res://assets/tanaman/kacang_tanah_4.png" id="211"]
+[ext_resource type="Texture2D" uid="uid://ecwya1rwhlr7" path="res://assets/tanaman/kacang_tanah_5.png" id="212"]
+[ext_resource type="Texture2D" uid="uid://dcisrp6bjwcp7" path="res://assets/tanaman/kacang_tanah_6.png" id="213"]
+[ext_resource type="Texture2D" uid="uid://cxqcbv4jk3uew" path="res://assets/tanaman/lobak_1.png" id="214"]
+[ext_resource type="Texture2D" uid="uid://dii7352j8khaf" path="res://assets/tanaman/lobak_2.png" id="215"]
+[ext_resource type="Texture2D" uid="uid://dmwea3qu8ldyk" path="res://assets/tanaman/lobak_3.png" id="216"]
+[ext_resource type="Texture2D" uid="uid://ccg5e0b27k2wk" path="res://assets/tanaman/lobak_4.png" id="217"]
+[ext_resource type="Texture2D" uid="uid://r7h8p1easgm7" path="res://assets/tanaman/lobak_5.png" id="218"]
+[ext_resource type="Texture2D" uid="uid://cra7p3pswxvdx" path="res://assets/tanaman/lobak_6.png" id="219"]
+[ext_resource type="Texture2D" uid="uid://bdkjj2eknwjkk" path="res://assets/tanaman/bit_1.png" id="220"]
+[ext_resource type="Texture2D" uid="uid://b1ixa5rfe8t08" path="res://assets/tanaman/bit_2.png" id="221"]
+[ext_resource type="Texture2D" uid="uid://cya0l8piv36t2" path="res://assets/tanaman/bit_3.png" id="222"]
+[ext_resource type="Texture2D" uid="uid://vasraofo1vwx" path="res://assets/tanaman/bit_4.png" id="223"]
+[ext_resource type="Texture2D" uid="uid://bxwgglq8d1o5j" path="res://assets/tanaman/bit_5.png" id="224"]
+[ext_resource type="Texture2D" uid="uid://cu8fvybxrmqax" path="res://assets/tanaman/bit_6.png" id="225"]
+[ext_resource type="Texture2D" uid="uid://dkv6xxxlul2fw" path="res://assets/tanaman/labu_kuning_1.png" id="226"]
+[ext_resource type="Texture2D" uid="uid://ncmkotaiq32x" path="res://assets/tanaman/labu_kuning_2.png" id="227"]
+[ext_resource type="Texture2D" uid="uid://b5bbnt3lg6183" path="res://assets/tanaman/labu_kuning_3.png" id="228"]
+[ext_resource type="Texture2D" uid="uid://c8qkkmlq5605n" path="res://assets/tanaman/labu_kuning_4.png" id="229"]
+[ext_resource type="Texture2D" uid="uid://csn2ynlpy5r13" path="res://assets/tanaman/labu_kuning_5.png" id="230"]
+[ext_resource type="Texture2D" uid="uid://dbfkcidyrpkma" path="res://assets/tanaman/labu_kuning_6.png" id="231"]
+[ext_resource type="Texture2D" uid="uid://b6amki0xwjmmk" path="res://assets/tanaman/jagung_1.png" id="232"]
+[ext_resource type="Texture2D" uid="uid://dn4iqsdew0ed6" path="res://assets/tanaman/jagung_2.png" id="233"]
+[ext_resource type="Texture2D" uid="uid://cvxbs4f3w0chv" path="res://assets/tanaman/jagung_3.png" id="234"]
+[ext_resource type="Texture2D" uid="uid://bff3aoiudhx55" path="res://assets/tanaman/jagung_4.png" id="235"]
+[ext_resource type="Texture2D" uid="uid://cgmtb3lmvhiyy" path="res://assets/tanaman/jagung_5.png" id="236"]
+[ext_resource type="Texture2D" uid="uid://c7vxk0nl4v8w5" path="res://assets/tanaman/jagung_6.png" id="237"]
+[ext_resource type="Texture2D" uid="uid://ljegvkry0b7f" path="res://assets/tanaman/kentang_1.png" id="238"]
+[ext_resource type="Texture2D" uid="uid://gtigwbs7cote" path="res://assets/tanaman/kentang_2.png" id="239"]
+[ext_resource type="Texture2D" uid="uid://chq7npaemn5xj" path="res://assets/tanaman/kentang_3.png" id="240"]
+[ext_resource type="Texture2D" uid="uid://dw8vex31727r2" path="res://assets/tanaman/kentang_4.png" id="241"]
+[ext_resource type="Texture2D" uid="uid://crdil3sxdxfnh" path="res://assets/tanaman/kentang_5.png" id="242"]
+[ext_resource type="Texture2D" uid="uid://cu23cxyu18vrk" path="res://assets/tanaman/kentang_6.png" id="243"]
+[ext_resource type="Texture2D" uid="uid://dmmnsbej0ywol" path="res://assets/tanaman/kedelai_1.png" id="244"]
+[ext_resource type="Texture2D" uid="uid://n5jtwogxgd2d" path="res://assets/tanaman/kedelai_2.png" id="245"]
+[ext_resource type="Texture2D" uid="uid://cagocwj2yeor0" path="res://assets/tanaman/kedelai_3.png" id="246"]
+[ext_resource type="Texture2D" uid="uid://ctpswpwntplmo" path="res://assets/tanaman/kedelai_4.png" id="247"]
+[ext_resource type="Texture2D" uid="uid://4u7d5gnhs6a6" path="res://assets/tanaman/kedelai_5.png" id="248"]
+[ext_resource type="Texture2D" uid="uid://dmg2ethbeuy7a" path="res://assets/tanaman/kedelai_6.png" id="249"]
+[ext_resource type="Texture2D" uid="uid://6owclfk36a17" path="res://assets/tanaman/singkong_1.png" id="250"]
+[ext_resource type="Texture2D" uid="uid://c3yi6qq4b5h6t" path="res://assets/tanaman/singkong_2.png" id="251"]
+[ext_resource type="Texture2D" uid="uid://0vwqda2kael" path="res://assets/tanaman/singkong_3.png" id="252"]
+[ext_resource type="Texture2D" uid="uid://clhslbop5yb2c" path="res://assets/tanaman/singkong_4.png" id="253"]
+[ext_resource type="Texture2D" uid="uid://i7civd2hkrrb" path="res://assets/tanaman/singkong_5.png" id="254"]
+[ext_resource type="Texture2D" uid="uid://cel3wwpkgkyoi" path="res://assets/tanaman/singkong_6.png" id="255"]
+[ext_resource type="Texture2D" uid="uid://cppiy55teaj5o" path="res://assets/tanaman/jahe_1.png" id="256"]
+[ext_resource type="Texture2D" uid="uid://dsu8g3yjng1k4" path="res://assets/tanaman/jahe_2.png" id="257"]
+[ext_resource type="Texture2D" uid="uid://det2q6pekup57" path="res://assets/tanaman/jahe_3.png" id="258"]
+[ext_resource type="Texture2D" uid="uid://bv82klg7817s6" path="res://assets/tanaman/jahe_4.png" id="259"]
+[ext_resource type="Texture2D" uid="uid://cfeuhclgevi4l" path="res://assets/tanaman/jahe_5.png" id="260"]
+[ext_resource type="Texture2D" uid="uid://b8akkmxq81q3o" path="res://assets/tanaman/jahe_6.png" id="261"]
+[ext_resource type="Texture2D" uid="uid://d0hjgdy6af0mn" path="res://assets/tanaman/kunyit_1.png" id="262"]
+[ext_resource type="Texture2D" uid="uid://bpubh43aw4kej" path="res://assets/tanaman/kunyit_2.png" id="263"]
+[ext_resource type="Texture2D" uid="uid://bpaiesyygiq88" path="res://assets/tanaman/kunyit_3.png" id="264"]
+[ext_resource type="Texture2D" uid="uid://lb4mlex3c3om" path="res://assets/tanaman/kunyit_4.png" id="265"]
+[ext_resource type="Texture2D" uid="uid://404filtr5xlo" path="res://assets/tanaman/kunyit_5.png" id="266"]
+[ext_resource type="Texture2D" uid="uid://dpq6brxjdv0mk" path="res://assets/tanaman/kunyit_6.png" id="267"]
+[ext_resource type="Texture2D" uid="uid://br7dm4jyj3ig0" path="res://assets/tanaman/tebu_1.png" id="268"]
+[ext_resource type="Texture2D" uid="uid://bc41meor2hm75" path="res://assets/tanaman/tebu_2.png" id="269"]
+[ext_resource type="Texture2D" uid="uid://dlierudilxpy5" path="res://assets/tanaman/tebu_3.png" id="270"]
+[ext_resource type="Texture2D" uid="uid://42jx8wrta8hd" path="res://assets/tanaman/tebu_4.png" id="271"]
+[ext_resource type="Texture2D" uid="uid://dk8aafhswy8uv" path="res://assets/tanaman/tebu_5.png" id="272"]
+[ext_resource type="Texture2D" uid="uid://dsvm1g1sb6o0g" path="res://assets/tanaman/tebu_6.png" id="273"]
+[ext_resource type="Texture2D" uid="uid://do08esuxdsdsc" path="res://assets/tanaman/tanah.png" id="274"]
+[ext_resource type="Texture2D" uid="uid://cnr4ml1f41xxj" path="res://assets/tanaman/cincin.png" id="275"]
+
+[sub_resource type="SpriteFrames" id="foto"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("190")
+}, {
+"duration": 1.0,
+"texture": ExtResource("191")
+}, {
+"duration": 1.0,
+"texture": ExtResource("192")
+}, {
+"duration": 1.0,
+"texture": ExtResource("193")
+}, {
+"duration": 1.0,
+"texture": ExtResource("194")
+}, {
+"duration": 1.0,
+"texture": ExtResource("195")
+}],
+"loop": 0,
+"name": &"bawang",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("148")
+}, {
+"duration": 1.0,
+"texture": ExtResource("149")
+}, {
+"duration": 1.0,
+"texture": ExtResource("150")
+}, {
+"duration": 1.0,
+"texture": ExtResource("151")
+}, {
+"duration": 1.0,
+"texture": ExtResource("152")
+}, {
+"duration": 1.0,
+"texture": ExtResource("153")
+}],
+"loop": 0,
+"name": &"bawang_daun",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("196")
+}, {
+"duration": 1.0,
+"texture": ExtResource("197")
+}, {
+"duration": 1.0,
+"texture": ExtResource("198")
+}, {
+"duration": 1.0,
+"texture": ExtResource("199")
+}, {
+"duration": 1.0,
+"texture": ExtResource("200")
+}, {
+"duration": 1.0,
+"texture": ExtResource("201")
+}],
+"loop": 0,
+"name": &"bawang_putih",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("88")
+}, {
+"duration": 1.0,
+"texture": ExtResource("89")
+}, {
+"duration": 1.0,
+"texture": ExtResource("90")
+}, {
+"duration": 1.0,
+"texture": ExtResource("91")
+}, {
+"duration": 1.0,
+"texture": ExtResource("92")
+}, {
+"duration": 1.0,
+"texture": ExtResource("93")
+}],
+"loop": 0,
+"name": &"bayam",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2")
+}],
+"loop": 0,
+"name": &"benih",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("220")
+}, {
+"duration": 1.0,
+"texture": ExtResource("221")
+}, {
+"duration": 1.0,
+"texture": ExtResource("222")
+}, {
+"duration": 1.0,
+"texture": ExtResource("223")
+}, {
+"duration": 1.0,
+"texture": ExtResource("224")
+}, {
+"duration": 1.0,
+"texture": ExtResource("225")
+}],
+"loop": 0,
+"name": &"bit",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("118")
+}, {
+"duration": 1.0,
+"texture": ExtResource("119")
+}, {
+"duration": 1.0,
+"texture": ExtResource("120")
+}, {
+"duration": 1.0,
+"texture": ExtResource("121")
+}, {
+"duration": 1.0,
+"texture": ExtResource("122")
+}, {
+"duration": 1.0,
+"texture": ExtResource("123")
+}],
+"loop": 0,
+"name": &"brokoli",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("130")
+}, {
+"duration": 1.0,
+"texture": ExtResource("131")
+}, {
+"duration": 1.0,
+"texture": ExtResource("132")
+}, {
+"duration": 1.0,
+"texture": ExtResource("133")
+}, {
+"duration": 1.0,
+"texture": ExtResource("134")
+}, {
+"duration": 1.0,
+"texture": ExtResource("135")
+}],
+"loop": 0,
+"name": &"buncis",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("64")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69")
+}],
+"loop": 0,
+"name": &"cabai",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("70")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73")
+}, {
+"duration": 1.0,
+"texture": ExtResource("74")
+}, {
+"duration": 1.0,
+"texture": ExtResource("75")
+}],
+"loop": 0,
+"name": &"cabai_rawit",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("28")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33")
+}],
+"loop": 0,
+"name": &"genjer",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("232")
+}, {
+"duration": 1.0,
+"texture": ExtResource("233")
+}, {
+"duration": 1.0,
+"texture": ExtResource("234")
+}, {
+"duration": 1.0,
+"texture": ExtResource("235")
+}, {
+"duration": 1.0,
+"texture": ExtResource("236")
+}, {
+"duration": 1.0,
+"texture": ExtResource("237")
+}],
+"loop": 0,
+"name": &"jagung",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("256")
+}, {
+"duration": 1.0,
+"texture": ExtResource("257")
+}, {
+"duration": 1.0,
+"texture": ExtResource("258")
+}, {
+"duration": 1.0,
+"texture": ExtResource("259")
+}, {
+"duration": 1.0,
+"texture": ExtResource("260")
+}, {
+"duration": 1.0,
+"texture": ExtResource("261")
+}],
+"loop": 0,
+"name": &"jahe",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("136")
+}, {
+"duration": 1.0,
+"texture": ExtResource("137")
+}, {
+"duration": 1.0,
+"texture": ExtResource("138")
+}, {
+"duration": 1.0,
+"texture": ExtResource("139")
+}, {
+"duration": 1.0,
+"texture": ExtResource("140")
+}, {
+"duration": 1.0,
+"texture": ExtResource("141")
+}],
+"loop": 0,
+"name": &"kacang_panjang",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("208")
+}, {
+"duration": 1.0,
+"texture": ExtResource("209")
+}, {
+"duration": 1.0,
+"texture": ExtResource("210")
+}, {
+"duration": 1.0,
+"texture": ExtResource("211")
+}, {
+"duration": 1.0,
+"texture": ExtResource("212")
+}, {
+"duration": 1.0,
+"texture": ExtResource("213")
+}],
+"loop": 0,
+"name": &"kacang_tanah",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15")
+}],
+"loop": 0,
+"name": &"kangkung",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("244")
+}, {
+"duration": 1.0,
+"texture": ExtResource("245")
+}, {
+"duration": 1.0,
+"texture": ExtResource("246")
+}, {
+"duration": 1.0,
+"texture": ExtResource("247")
+}, {
+"duration": 1.0,
+"texture": ExtResource("248")
+}, {
+"duration": 1.0,
+"texture": ExtResource("249")
+}],
+"loop": 0,
+"name": &"kedelai",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("154")
+}, {
+"duration": 1.0,
+"texture": ExtResource("155")
+}, {
+"duration": 1.0,
+"texture": ExtResource("156")
+}, {
+"duration": 1.0,
+"texture": ExtResource("157")
+}, {
+"duration": 1.0,
+"texture": ExtResource("158")
+}, {
+"duration": 1.0,
+"texture": ExtResource("159")
+}],
+"loop": 0,
+"name": &"kemangi",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("124")
+}, {
+"duration": 1.0,
+"texture": ExtResource("125")
+}, {
+"duration": 1.0,
+"texture": ExtResource("126")
+}, {
+"duration": 1.0,
+"texture": ExtResource("127")
+}, {
+"duration": 1.0,
+"texture": ExtResource("128")
+}, {
+"duration": 1.0,
+"texture": ExtResource("129")
+}],
+"loop": 0,
+"name": &"kembang_kol",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("238")
+}, {
+"duration": 1.0,
+"texture": ExtResource("239")
+}, {
+"duration": 1.0,
+"texture": ExtResource("240")
+}, {
+"duration": 1.0,
+"texture": ExtResource("241")
+}, {
+"duration": 1.0,
+"texture": ExtResource("242")
+}, {
+"duration": 1.0,
+"texture": ExtResource("243")
+}],
+"loop": 0,
+"name": &"kentang",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("112")
+}, {
+"duration": 1.0,
+"texture": ExtResource("113")
+}, {
+"duration": 1.0,
+"texture": ExtResource("114")
+}, {
+"duration": 1.0,
+"texture": ExtResource("115")
+}, {
+"duration": 1.0,
+"texture": ExtResource("116")
+}, {
+"duration": 1.0,
+"texture": ExtResource("117")
+}],
+"loop": 0,
+"name": &"kubis",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("262")
+}, {
+"duration": 1.0,
+"texture": ExtResource("263")
+}, {
+"duration": 1.0,
+"texture": ExtResource("264")
+}, {
+"duration": 1.0,
+"texture": ExtResource("265")
+}, {
+"duration": 1.0,
+"texture": ExtResource("266")
+}, {
+"duration": 1.0,
+"texture": ExtResource("267")
+}],
+"loop": 0,
+"name": &"kunyit",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("226")
+}, {
+"duration": 1.0,
+"texture": ExtResource("227")
+}, {
+"duration": 1.0,
+"texture": ExtResource("228")
+}, {
+"duration": 1.0,
+"texture": ExtResource("229")
+}, {
+"duration": 1.0,
+"texture": ExtResource("230")
+}, {
+"duration": 1.0,
+"texture": ExtResource("231")
+}],
+"loop": 0,
+"name": &"labu_kuning",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("166")
+}, {
+"duration": 1.0,
+"texture": ExtResource("167")
+}, {
+"duration": 1.0,
+"texture": ExtResource("168")
+}, {
+"duration": 1.0,
+"texture": ExtResource("169")
+}, {
+"duration": 1.0,
+"texture": ExtResource("170")
+}, {
+"duration": 1.0,
+"texture": ExtResource("171")
+}],
+"loop": 0,
+"name": &"labu_siam",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("214")
+}, {
+"duration": 1.0,
+"texture": ExtResource("215")
+}, {
+"duration": 1.0,
+"texture": ExtResource("216")
+}, {
+"duration": 1.0,
+"texture": ExtResource("217")
+}, {
+"duration": 1.0,
+"texture": ExtResource("218")
+}, {
+"duration": 1.0,
+"texture": ExtResource("219")
+}],
+"loop": 0,
+"name": &"lobak",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3")
+}],
+"loop": 0,
+"name": &"mati",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("184")
+}, {
+"duration": 1.0,
+"texture": ExtResource("185")
+}, {
+"duration": 1.0,
+"texture": ExtResource("186")
+}, {
+"duration": 1.0,
+"texture": ExtResource("187")
+}, {
+"duration": 1.0,
+"texture": ExtResource("188")
+}, {
+"duration": 1.0,
+"texture": ExtResource("189")
+}],
+"loop": 0,
+"name": &"melon",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("142")
+}, {
+"duration": 1.0,
+"texture": ExtResource("143")
+}, {
+"duration": 1.0,
+"texture": ExtResource("144")
+}, {
+"duration": 1.0,
+"texture": ExtResource("145")
+}, {
+"duration": 1.0,
+"texture": ExtResource("146")
+}, {
+"duration": 1.0,
+"texture": ExtResource("147")
+}],
+"loop": 0,
+"name": &"mentimun",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("160")
+}, {
+"duration": 1.0,
+"texture": ExtResource("161")
+}, {
+"duration": 1.0,
+"texture": ExtResource("162")
+}, {
+"duration": 1.0,
+"texture": ExtResource("163")
+}, {
+"duration": 1.0,
+"texture": ExtResource("164")
+}, {
+"duration": 1.0,
+"texture": ExtResource("165")
+}],
+"loop": 0,
+"name": &"okra",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9")
+}],
+"loop": 0,
+"name": &"padi",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("100")
+}, {
+"duration": 1.0,
+"texture": ExtResource("101")
+}, {
+"duration": 1.0,
+"texture": ExtResource("102")
+}, {
+"duration": 1.0,
+"texture": ExtResource("103")
+}, {
+"duration": 1.0,
+"texture": ExtResource("104")
+}, {
+"duration": 1.0,
+"texture": ExtResource("105")
+}],
+"loop": 0,
+"name": &"pakcoy",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("40")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45")
+}],
+"loop": 0,
+"name": &"paku",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("76")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80")
+}, {
+"duration": 1.0,
+"texture": ExtResource("81")
+}],
+"loop": 0,
+"name": &"paprika",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("46")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51")
+}],
+"loop": 0,
+"name": &"pegagan",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("94")
+}, {
+"duration": 1.0,
+"texture": ExtResource("95")
+}, {
+"duration": 1.0,
+"texture": ExtResource("96")
+}, {
+"duration": 1.0,
+"texture": ExtResource("97")
+}, {
+"duration": 1.0,
+"texture": ExtResource("98")
+}, {
+"duration": 1.0,
+"texture": ExtResource("99")
+}],
+"loop": 0,
+"name": &"sawi",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("106")
+}, {
+"duration": 1.0,
+"texture": ExtResource("107")
+}, {
+"duration": 1.0,
+"texture": ExtResource("108")
+}, {
+"duration": 1.0,
+"texture": ExtResource("109")
+}, {
+"duration": 1.0,
+"texture": ExtResource("110")
+}, {
+"duration": 1.0,
+"texture": ExtResource("111")
+}],
+"loop": 0,
+"name": &"selada",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27")
+}],
+"loop": 0,
+"name": &"selada_air",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("52")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57")
+}],
+"loop": 0,
+"name": &"seledri",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("178")
+}, {
+"duration": 1.0,
+"texture": ExtResource("179")
+}, {
+"duration": 1.0,
+"texture": ExtResource("180")
+}, {
+"duration": 1.0,
+"texture": ExtResource("181")
+}, {
+"duration": 1.0,
+"texture": ExtResource("182")
+}, {
+"duration": 1.0,
+"texture": ExtResource("183")
+}],
+"loop": 0,
+"name": &"semangka",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("250")
+}, {
+"duration": 1.0,
+"texture": ExtResource("251")
+}, {
+"duration": 1.0,
+"texture": ExtResource("252")
+}, {
+"duration": 1.0,
+"texture": ExtResource("253")
+}, {
+"duration": 1.0,
+"texture": ExtResource("254")
+}, {
+"duration": 1.0,
+"texture": ExtResource("255")
+}],
+"loop": 0,
+"name": &"singkong",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21")
+}],
+"loop": 0,
+"name": &"talas",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("268")
+}, {
+"duration": 1.0,
+"texture": ExtResource("269")
+}, {
+"duration": 1.0,
+"texture": ExtResource("270")
+}, {
+"duration": 1.0,
+"texture": ExtResource("271")
+}, {
+"duration": 1.0,
+"texture": ExtResource("272")
+}, {
+"duration": 1.0,
+"texture": ExtResource("273")
+}],
+"loop": 0,
+"name": &"tebu",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("34")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39")
+}],
+"loop": 0,
+"name": &"teratai",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("82")
+}, {
+"duration": 1.0,
+"texture": ExtResource("83")
+}, {
+"duration": 1.0,
+"texture": ExtResource("84")
+}, {
+"duration": 1.0,
+"texture": ExtResource("85")
+}, {
+"duration": 1.0,
+"texture": ExtResource("86")
+}, {
+"duration": 1.0,
+"texture": ExtResource("87")
+}],
+"loop": 0,
+"name": &"terong",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("58")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63")
+}],
+"loop": 0,
+"name": &"tomat",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("202")
+}, {
+"duration": 1.0,
+"texture": ExtResource("203")
+}, {
+"duration": 1.0,
+"texture": ExtResource("204")
+}, {
+"duration": 1.0,
+"texture": ExtResource("205")
+}, {
+"duration": 1.0,
+"texture": ExtResource("206")
+}, {
+"duration": 1.0,
+"texture": ExtResource("207")
+}],
+"loop": 0,
+"name": &"ubi_jalar",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("172")
+}, {
+"duration": 1.0,
+"texture": ExtResource("173")
+}, {
+"duration": 1.0,
+"texture": ExtResource("174")
+}, {
+"duration": 1.0,
+"texture": ExtResource("175")
+}, {
+"duration": 1.0,
+"texture": ExtResource("176")
+}, {
+"duration": 1.0,
+"texture": ExtResource("177")
+}],
+"loop": 0,
+"name": &"wortel",
+"speed": 5.0
+}]
+
+[node name="Tanaman" type="Control" unique_id=1274966511]
+custom_minimum_size = Vector2(110, 150)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 110.0
+offset_bottom = 150.0
+mouse_default_cursor_shape = 2
+script = ExtResource("1")
+
+[node name="Tanah" type="Sprite2D" parent="." unique_id=927928476]
+show_behind_parent = true
+position = Vector2(55, 109)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("274")
+
+[node name="Cincin" type="Sprite2D" parent="." unique_id=1500247985]
+visible = false
+show_behind_parent = true
+position = Vector2(55, 110)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("275")
+
+[node name="Foto" type="AnimatedSprite2D" parent="." unique_id=10202538]
+show_behind_parent = true
+position = Vector2(55, 108)
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("foto")
+animation = &"bawang"
+centered = false
+offset = Vector2(-140, -200)

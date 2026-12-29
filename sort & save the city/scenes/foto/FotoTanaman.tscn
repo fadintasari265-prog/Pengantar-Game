@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://b4cuuqlshjla3"]
+
+[ext_resource type="Script" uid="uid://6rvl5b7cd0y5" path="res://scenes/foto_tanaman.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://40fcckal0l17" path="res://assets/tanaman/tomat_6.png" id="2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ict55"]
+bg_color = Color(0.99, 0.97, 0.9, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.7225, 0.187, 0.15300001, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
+[node name="FotoTanaman" type="Panel" unique_id=1957686291]
+custom_minimum_size = Vector2(60, 60)
+clip_contents = true
+offset_right = 60.0
+offset_bottom = 60.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ict55")
+script = ExtResource("1")
+
+[node name="Gambar" type="TextureRect" parent="." unique_id=977864198]
+layout_mode = 0
+offset_left = -10.0
+offset_top = -5.542862
+offset_right = 70.0
+offset_bottom = 68.74286
+mouse_filter = 2
+texture = ExtResource("2")
+expand_mode = 1
