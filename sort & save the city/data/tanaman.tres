@@ -1,0 +1,456 @@
+[gd_resource type="Resource" format=3 uid="uid://byb31lsyqncx5"]
+
+[ext_resource type="Script" uid="uid://3um1ame0isp1" path="res://data/data.gd" id="1_pk3hd"]
+
+[resource]
+script = ExtResource("1_pk3hd")
+isi = {
+"bawang": {
+"deskripsi": "Bawang merah adalah umbi untuk bumbu masakan. Bawang tumbuh baik di tanah berpasir dan dipanen sekitar 2 bulan.",
+"harga": 500,
+"nama": "Bawang Merah",
+"tanah": ["berpasir"],
+"waktu": 40.0,
+"warna": Color(0.72, 0.25, 0.4, 1)
+},
+"bawang_daun": {
+"daun": Color(0.25, 0.62, 0.25, 1),
+"deskripsi": "Bawang daun adalah daun hijau yang harum untuk bumbu. Daunnya tumbuh berumpun dan dipanen sekitar 2 bulan.",
+"gaya": "rumpun",
+"harga": 100,
+"nama": "Bawang Daun",
+"tanah": ["biasa", "lempung"],
+"waktu": 38.0,
+"warna": Color(0.3, 0.7, 0.3, 1)
+},
+"bawang_putih": {
+"daun": Color(0.3, 0.66, 0.3, 1),
+"deskripsi": "Bawang putih adalah umbi berbumbu tajam yang tumbuh di bawah tanah. Bawang putih dipanen sekitar 4 bulan setelah tanam.",
+"gaya": "rumpun",
+"harga": 600,
+"nama": "Bawang Putih",
+"tanah": ["berpasir", "lempung"],
+"umbi": Color(0.96, 0.94, 0.88, 1),
+"waktu": 62.0,
+"warna": Color(0.96, 0.94, 0.88, 1)
+},
+"bayam": {
+"deskripsi": "Bayam adalah sayuran daun yang kaya zat besi. Tumbuhnya cepat, sekitar 1 bulan sudah bisa dipanen.",
+"harga": 70,
+"nama": "Bayam",
+"tanah": ["biasa", "lempung"],
+"waktu": 24.0,
+"warna": Color(0.2, 0.6, 0.25, 1)
+},
+"bit": {
+"daun": Color(0.3, 0.6, 0.3, 1),
+"deskripsi": "Bit adalah umbi merah keunguan yang manis dan kaya zat besi. Bit dipanen sekitar 2 bulan setelah tanam.",
+"gaya": "daun",
+"harga": 180,
+"nama": "Bit",
+"tanah": ["berpasir", "lempung"],
+"umbi": Color(0.6, 0.12, 0.32, 1),
+"waktu": 40.0,
+"warna": Color(0.6, 0.15, 0.35, 1)
+},
+"brokoli": {
+"daun": Color(0.28, 0.6, 0.28, 1),
+"deskripsi": "Brokoli adalah bunga hijau kecil yang menggumpal dan kaya vitamin. Brokoli dipanen sekitar 3 bulan setelah tanam.",
+"gaya": "kepala",
+"harga": 300,
+"nama": "Brokoli",
+"tanah": ["biasa", "lempung"],
+"waktu": 55.0,
+"warna": Color(0.2, 0.5, 0.22, 1)
+},
+"buncis": {
+"bentuk": "polong",
+"daun": Color(0.25, 0.55, 0.2, 1),
+"deskripsi": "Buncis menghasilkan polong hijau yang renyah. Tanaman ini dipanen sekitar 2 bulan setelah tanam.",
+"gaya": "batang",
+"harga": 120,
+"nama": "Buncis",
+"tanah": ["biasa", "lempung"],
+"waktu": 40.0,
+"warna": Color(0.3, 0.65, 0.25, 1)
+},
+"cabai": {
+"deskripsi": "Cabai rasanya pedas dan suka sinar matahari. Di tanah kering, cabai dipanen sekitar 3 sampai 4 bulan.",
+"harga": 250,
+"nama": "Cabai",
+"tanah": ["biasa", "berpasir"],
+"waktu": 55.0,
+"warna": Color(0.8, 0.12, 0.1, 1)
+},
+"cabai_rawit": {
+"bentuk": "lonjong",
+"daun": Color(0.25, 0.58, 0.25, 1),
+"deskripsi": "Cabai rawit kecil tetapi sangat pedas. Tanamannya tahan panas dan dipanen sekitar 3 bulan setelah tanam.",
+"gaya": "semak",
+"harga": 220,
+"nama": "Cabai Rawit",
+"tanah": ["biasa", "berpasir", "lempung"],
+"waktu": 55.0,
+"warna": Color(0.92, 0.18, 0.1, 1)
+},
+"genjer": {
+"daun": Color(0.4, 0.7, 0.25, 1),
+"deskripsi": "Genjer adalah sayuran rawa yang tumbuh di air dangkal. Daun mudanya enak ditumis dan dipanen sekitar 1 bulan.",
+"gaya": "daun",
+"harga": 70,
+"nama": "Genjer",
+"tanah": ["basah"],
+"waktu": 26.0,
+"warna": Color(0.5, 0.78, 0.3, 1)
+},
+"jagung": {
+"deskripsi": "Jagung menghasilkan biji kuning yang manis di dalam tongkolnya. Di tanah lempung, jagung dipanen sekitar 3 bulan.",
+"harga": 200,
+"nama": "Jagung",
+"tanah": ["lempung", "biasa"],
+"waktu": 55.0,
+"warna": Color(0.95, 0.8, 0.2, 1)
+},
+"jahe": {
+"daun": Color(0.35, 0.65, 0.3, 1),
+"deskripsi": "Jahe adalah rimpang hangat yang tumbuh di bawah tanah. Jahe baru dipanen sekitar 8 bulan setelah tanam.",
+"gaya": "rumpun",
+"harga": 350,
+"nama": "Jahe",
+"tanah": ["lempung"],
+"umbi": Color(0.85, 0.7, 0.4, 1),
+"waktu": 75.0,
+"warna": Color(0.85, 0.7, 0.4, 1)
+},
+"kacang_panjang": {
+"bentuk": "panjang",
+"daun": Color(0.3, 0.6, 0.25, 1),
+"deskripsi": "Kacang panjang menghasilkan polong yang panjang sekali dan merambat ke atas. Dipanen sekitar 2 bulan setelah tanam.",
+"gaya": "batang",
+"harga": 100,
+"nama": "Kacang Panjang",
+"tanah": ["biasa", "berpasir", "lempung"],
+"waktu": 42.0,
+"warna": Color(0.35, 0.7, 0.3, 1)
+},
+"kacang_tanah": {
+"daun": Color(0.3, 0.58, 0.25, 1),
+"deskripsi": "Kacang tanah menyimpan polongnya di dalam tanah. Tanaman ini suka tanah berpasir dan dipanen sekitar 3 bulan.",
+"gaya": "daun",
+"harga": 250,
+"nama": "Kacang Tanah",
+"tanah": ["berpasir"],
+"umbi": Color(0.85, 0.7, 0.45, 1),
+"waktu": 52.0,
+"warna": Color(0.4, 0.65, 0.3, 1)
+},
+"kangkung": {
+"deskripsi": "Kangkung adalah sayuran hijau yang suka air. Tumbuhnya cepat, sekitar 1 bulan sudah bisa dipanen.",
+"harga": 60,
+"nama": "Kangkung",
+"tanah": ["basah", "biasa"],
+"waktu": 20.0,
+"warna": Color(0.35, 0.7, 0.35, 1)
+},
+"kedelai": {
+"bentuk": "lonjong",
+"daun": Color(0.3, 0.6, 0.25, 1),
+"deskripsi": "Kedelai menghasilkan polong berbulu berisi biji kecil. Biji ini dibuat menjadi tahu dan tempe, dipanen sekitar 3 bulan.",
+"gaya": "semak",
+"harga": 220,
+"nama": "Kedelai",
+"tanah": ["lempung", "biasa"],
+"waktu": 52.0,
+"warna": Color(0.5, 0.72, 0.3, 1)
+},
+"kemangi": {
+"daun": Color(0.2, 0.5, 0.22, 1),
+"deskripsi": "Kemangi adalah daun harum untuk lalapan dan bumbu. Kemangi tumbuh cepat dan dipanen sekitar 1,5 bulan.",
+"gaya": "daun",
+"harga": 80,
+"nama": "Kemangi",
+"tanah": ["biasa", "berpasir"],
+"waktu": 28.0,
+"warna": Color(0.25, 0.6, 0.28, 1)
+},
+"kembang_kol": {
+"daun": Color(0.35, 0.65, 0.3, 1),
+"deskripsi": "Kembang kol berbentuk gumpalan putih yang lembut. Tanaman ini dipanen sekitar 3 bulan setelah ditanam.",
+"gaya": "kepala",
+"harga": 320,
+"nama": "Kembang Kol",
+"tanah": ["biasa", "lempung"],
+"waktu": 58.0,
+"warna": Color(0.96, 0.95, 0.86, 1)
+},
+"kentang": {
+"daun": Color(0.28, 0.6, 0.28, 1),
+"deskripsi": "Kentang adalah umbi yang tumbuh di bawah tanah gembur. Kentang dipanen sekitar 3 bulan setelah ditanam.",
+"gaya": "daun",
+"harga": 400,
+"nama": "Kentang",
+"tanah": ["lempung"],
+"umbi": Color(0.82, 0.65, 0.4, 1),
+"waktu": 52.0,
+"warna": Color(0.82, 0.65, 0.4, 1)
+},
+"kubis": {
+"daun": Color(0.4, 0.68, 0.35, 1),
+"deskripsi": "Kubis atau kol membentuk gumpalan daun bulat yang padat. Kubis tumbuh di tanah subur dan dipanen sekitar 3 bulan.",
+"gaya": "kepala",
+"harga": 180,
+"nama": "Kubis",
+"tanah": ["biasa", "lempung"],
+"waktu": 55.0,
+"warna": Color(0.62, 0.82, 0.5, 1)
+},
+"kunyit": {
+"daun": Color(0.35, 0.65, 0.3, 1),
+"deskripsi": "Kunyit adalah rimpang berwarna kuning jingga untuk bumbu dan jamu. Kunyit dipanen sekitar 8 bulan setelah tanam.",
+"gaya": "rumpun",
+"harga": 200,
+"nama": "Kunyit",
+"tanah": ["lempung"],
+"umbi": Color(0.95, 0.6, 0.1, 1),
+"waktu": 70.0,
+"warna": Color(0.95, 0.6, 0.1, 1)
+},
+"labu_kuning": {
+"bentuk": "bulat",
+"daun": Color(0.3, 0.6, 0.25, 1),
+"deskripsi": "Labu kuning adalah buah besar berwarna jingga yang merambat. Daging buahnya manis dan dipanen sekitar 4 bulan.",
+"gaya": "rambat",
+"harga": 150,
+"nama": "Labu Kuning",
+"tanah": ["berpasir", "biasa"],
+"waktu": 62.0,
+"warna": Color(0.95, 0.58, 0.15, 1)
+},
+"labu_siam": {
+"bentuk": "bulat",
+"daun": Color(0.3, 0.6, 0.25, 1),
+"deskripsi": "Labu siam atau jipang adalah sayuran hijau yang merambat. Buahnya dipanen sekitar 4 bulan setelah tanam.",
+"gaya": "rambat",
+"harga": 120,
+"nama": "Labu Siam",
+"tanah": ["biasa", "lempung"],
+"waktu": 60.0,
+"warna": Color(0.62, 0.82, 0.5, 1)
+},
+"lobak": {
+"daun": Color(0.35, 0.68, 0.3, 1),
+"deskripsi": "Lobak adalah umbi putih yang renyah dan sedikit pedas. Lobak tumbuh cepat, sekitar 1,5 bulan sudah bisa dipanen.",
+"gaya": "daun",
+"harga": 90,
+"nama": "Lobak",
+"tanah": ["berpasir", "biasa"],
+"umbi": Color(0.96, 0.95, 0.92, 1),
+"waktu": 30.0,
+"warna": Color(0.95, 0.95, 0.9, 1)
+},
+"melon": {
+"bentuk": "bulat",
+"daun": Color(0.3, 0.6, 0.28, 1),
+"deskripsi": "Melon adalah buah manis yang wangi dan berair. Melon tumbuh merambat di tanah berpasir dan dipanen sekitar 3 bulan.",
+"gaya": "rambat",
+"harga": 450,
+"nama": "Melon",
+"tanah": ["berpasir"],
+"waktu": 58.0,
+"warna": Color(0.88, 0.9, 0.55, 1)
+},
+"mentimun": {
+"bentuk": "lonjong",
+"daun": Color(0.25, 0.55, 0.22, 1),
+"deskripsi": "Mentimun adalah buah hijau yang segar dan berair. Tanaman ini merambat dan dipanen sekitar 2 bulan setelah tanam.",
+"gaya": "rambat",
+"harga": 120,
+"nama": "Mentimun",
+"tanah": ["biasa", "berpasir"],
+"waktu": 40.0,
+"warna": Color(0.3, 0.62, 0.25, 1)
+},
+"okra": {
+"bentuk": "tegak",
+"daun": Color(0.3, 0.6, 0.25, 1),
+"deskripsi": "Okra adalah sayuran polong hijau berlendir yang tumbuh tegak. Okra dipanen sekitar 2 bulan setelah tanam.",
+"gaya": "batang",
+"harga": 140,
+"nama": "Okra",
+"tanah": ["biasa", "berpasir", "lempung"],
+"waktu": 42.0,
+"warna": Color(0.4, 0.7, 0.3, 1)
+},
+"padi": {
+"deskripsi": "Padi adalah tanaman penghasil beras. Padi tumbuh di sawah yang tergenang air dan baru dipanen sekitar 4 bulan.",
+"harga": 150,
+"nama": "Padi",
+"tanah": ["basah"],
+"waktu": 80.0,
+"warna": Color(0.88, 0.74, 0.25, 1)
+},
+"pakcoy": {
+"daun": Color(0.35, 0.7, 0.3, 1),
+"deskripsi": "Pakcoy adalah sayuran hijau bertangkai putih yang renyah. Tumbuhnya cepat, sekitar 1 bulan sudah bisa dipanen.",
+"gaya": "daun",
+"harga": 100,
+"nama": "Pakcoy",
+"tanah": ["biasa", "lempung"],
+"waktu": 24.0,
+"warna": Color(0.6, 0.85, 0.4, 1)
+},
+"paku": {
+"daun": Color(0.22, 0.5, 0.22, 1),
+"deskripsi": "Paku sayur adalah tanaman yang suka tempat lembap. Pucuk mudanya enak ditumis dan bisa dipanen sekitar 1 bulan.",
+"gaya": "daun",
+"harga": 80,
+"nama": "Paku Sayur",
+"tanah": ["basah", "biasa"],
+"waktu": 26.0,
+"warna": Color(0.3, 0.6, 0.28, 1)
+},
+"paprika": {
+"bentuk": "bulat",
+"daun": Color(0.25, 0.58, 0.25, 1),
+"deskripsi": "Paprika adalah buah besar yang manis dengan banyak warna. Paprika perlu dirawat teliti dan dipanen sekitar 4 bulan.",
+"gaya": "semak",
+"harga": 500,
+"nama": "Paprika",
+"tanah": ["biasa"],
+"waktu": 65.0,
+"warna": Color(0.92, 0.2, 0.15, 1)
+},
+"pegagan": {
+"daun": Color(0.35, 0.62, 0.28, 1),
+"deskripsi": "Pegagan adalah tanaman obat yang menjalar di tanah lembap. Daunnya bulat kecil dan dipanen sekitar 1,5 bulan.",
+"gaya": "daun",
+"harga": 90,
+"nama": "Pegagan",
+"tanah": ["basah", "biasa"],
+"waktu": 30.0,
+"warna": Color(0.45, 0.72, 0.35, 1)
+},
+"sawi": {
+"deskripsi": "Sawi adalah sayuran daun yang renyah dan enak untuk sup. Sekitar 1 bulan setelah tanam, sawi siap dipanen.",
+"harga": 80,
+"nama": "Sawi",
+"tanah": ["biasa", "lempung"],
+"waktu": 26.0,
+"warna": Color(0.55, 0.78, 0.3, 1)
+},
+"selada": {
+"daun": Color(0.5, 0.8, 0.3, 1),
+"deskripsi": "Selada adalah sayuran daun segar untuk lalapan dan salad. Selada dipanen sekitar 1,5 bulan setelah tanam.",
+"gaya": "daun",
+"harga": 140,
+"nama": "Selada",
+"tanah": ["biasa"],
+"waktu": 30.0,
+"warna": Color(0.65, 0.88, 0.4, 1)
+},
+"selada_air": {
+"daun": Color(0.25, 0.6, 0.3, 1),
+"deskripsi": "Selada air adalah sayuran hijau yang tumbuh di air yang mengalir pelan. Rasanya segar dan bisa dipanen sekitar 1 bulan.",
+"gaya": "daun",
+"harga": 90,
+"nama": "Selada Air",
+"tanah": ["basah"],
+"waktu": 24.0,
+"warna": Color(0.3, 0.7, 0.35, 1)
+},
+"seledri": {
+"daun": Color(0.5, 0.72, 0.3, 1),
+"deskripsi": "Seledri adalah sayuran harum untuk sup. Seledri suka tanah yang lembap dan dipanen sekitar 2 bulan.",
+"gaya": "daun",
+"harga": 150,
+"nama": "Seledri",
+"tanah": ["basah", "biasa", "lempung"],
+"waktu": 40.0,
+"warna": Color(0.6, 0.8, 0.35, 1)
+},
+"semangka": {
+"deskripsi": "Semangka adalah buah besar yang manis dan penuh air. Di tanah berpasir yang hangat, semangka dipanen sekitar 3 bulan.",
+"harga": 350,
+"nama": "Semangka",
+"tanah": ["berpasir"],
+"waktu": 60.0,
+"warna": Color(0.25, 0.6, 0.35, 1)
+},
+"singkong": {
+"bentuk": "pohon",
+"daun": Color(0.3, 0.6, 0.25, 1),
+"deskripsi": "Singkong adalah umbi besar yang jadi makanan pokok banyak orang. Singkong dipanen sekitar 8 bulan setelah tanam.",
+"gaya": "batang",
+"harga": 80,
+"nama": "Singkong",
+"tanah": ["lempung", "berpasir"],
+"umbi": Color(0.65, 0.5, 0.35, 1),
+"waktu": 80.0,
+"warna": Color(0.5, 0.35, 0.2, 1)
+},
+"talas": {
+"deskripsi": "Talas adalah umbi yang suka tanah basah. Daunnya lebar seperti jantung, dan umbinya baru dipanen sekitar 6 bulan.",
+"harga": 120,
+"nama": "Talas",
+"tanah": ["basah", "lempung"],
+"waktu": 70.0,
+"warna": Color(0.42, 0.58, 0.4, 1)
+},
+"tebu": {
+"bentuk": "tebu",
+"daun": Color(0.35, 0.65, 0.3, 1),
+"deskripsi": "Tebu adalah batang tinggi yang manis dan jadi bahan gula. Tebu tumbuh lama, sekitar 1 tahun sebelum dipanen.",
+"gaya": "batang",
+"harga": 300,
+"nama": "Tebu",
+"tanah": ["lempung"],
+"waktu": 90.0,
+"warna": Color(0.5, 0.6, 0.3, 1)
+},
+"teratai": {
+"bunga": Color(0.97, 0.65, 0.8, 1),
+"daun": Color(0.2, 0.55, 0.3, 1),
+"deskripsi": "Teratai adalah bunga cantik yang mengapung di kolam. Daunnya lebar dan bunganya mekar setelah sekitar 3 bulan.",
+"gaya": "daun",
+"harga": 250,
+"nama": "Teratai",
+"tanah": ["basah"],
+"waktu": 60.0,
+"warna": Color(0.95, 0.6, 0.75, 1)
+},
+"terong": {
+"deskripsi": "Terong adalah sayuran ungu yang tumbuh di tanah lempung yang subur. Terong dipanen sekitar 3 bulan.",
+"harga": 150,
+"nama": "Terong",
+"tanah": ["biasa", "lempung"],
+"waktu": 50.0,
+"warna": Color(0.5, 0.25, 0.62, 1)
+},
+"tomat": {
+"deskripsi": "Tomat adalah buah merah yang kaya vitamin C. Tomat tumbuh di tanah kering yang gembur dan dipanen sekitar 3 bulan.",
+"harga": 200,
+"nama": "Tomat",
+"tanah": ["biasa", "lempung"],
+"waktu": 45.0,
+"warna": Color(0.85, 0.22, 0.18, 1)
+},
+"ubi_jalar": {
+"daun": Color(0.28, 0.6, 0.3, 1),
+"deskripsi": "Ubi jalar adalah umbi manis yang tumbuh di bawah tanah dan daunnya menjalar. Dipanen sekitar 4 bulan setelah tanam.",
+"gaya": "daun",
+"harga": 100,
+"nama": "Ubi Jalar",
+"tanah": ["berpasir", "lempung"],
+"umbi": Color(0.78, 0.42, 0.5, 1),
+"waktu": 62.0,
+"warna": Color(0.3, 0.62, 0.3, 1)
+},
+"wortel": {
+"deskripsi": "Wortel adalah umbi oranye yang baik untuk mata. Wortel tumbuh di tanah berpasir dan dipanen sekitar 3 bulan.",
+"harga": 150,
+"nama": "Wortel",
+"tanah": ["berpasir", "biasa"],
+"waktu": 45.0,
+"warna": Color(0.93, 0.5, 0.1, 1)
+}
+}

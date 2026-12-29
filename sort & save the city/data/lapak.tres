@@ -1,0 +1,276 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://data/data.gd" id="1_qhqe0"]
+
+[resource]
+script = ExtResource("1_qhqe0")
+npc = [{
+"file": "rubah",
+"nama": "Rubi si Rubah"
+}, {
+"file": "kelinci",
+"nama": "Kiki si Kelinci"
+}, {
+"file": "tikus",
+"nama": "Tiko si Tikus"
+}, {
+"file": "beruang",
+"nama": "Bruno si Beruang"
+}, {
+"file": "rusa",
+"nama": "Rara si Rusa"
+}, {
+"file": "kelinci_piknik",
+"nama": "Pipi si Kelinci Kecil"
+}, {
+"file": "tikus_sepeda",
+"nama": "Tutu si Tikus Sepeda"
+}]
+resep = [{
+"bahan": {
+"bawang_putih": 1,
+"brokoli": 1,
+"buncis": 1,
+"kembang_kol": 1,
+"kubis": 1,
+"pakcoy": 1,
+"wortel": 1
+},
+"nama": "Capcay"
+}, {
+"bahan": {
+"cabai": 1,
+"kacang_tanah": 2,
+"kangkung": 1,
+"kentang": 1,
+"kubis": 1,
+"mentimun": 1
+},
+"nama": "Gado-gado"
+}, {
+"bahan": {
+"bayam": 1,
+"cabai_rawit": 1,
+"kacang_panjang": 1,
+"kacang_tanah": 2,
+"kangkung": 1,
+"kemangi": 1
+},
+"nama": "Pecel Sayur"
+}, {
+"bahan": {
+"bawang": 1,
+"cabai": 1,
+"jagung": 1,
+"kacang_panjang": 1,
+"labu_siam": 1,
+"tomat": 1
+},
+"nama": "Sayur Asem"
+}, {
+"bahan": {
+"bawang_daun": 1,
+"kentang": 1,
+"kubis": 1,
+"seledri": 1,
+"wortel": 1
+},
+"nama": "Sup Sayur"
+}, {
+"bahan": {
+"bawang": 1,
+"bawang_putih": 1,
+"cabai": 1,
+"mentimun": 1,
+"padi": 2,
+"sawi": 1
+},
+"nama": "Nasi Goreng Spesial"
+}, {
+"bahan": {
+"bawang_putih": 1,
+"cabai": 1,
+"kangkung": 2
+},
+"nama": "Tumis Kangkung"
+}, {
+"bahan": {
+"bawang": 1,
+"cabai_rawit": 1,
+"genjer": 2
+},
+"nama": "Tumis Genjer"
+}, {
+"bahan": {
+"bawang": 1,
+"cabai": 1,
+"kunyit": 1,
+"paku": 2
+},
+"nama": "Tumis Paku"
+}, {
+"bahan": {
+"cabai_rawit": 1,
+"kemangi": 1,
+"mentimun": 1,
+"selada": 1,
+"terong": 1,
+"tomat": 1
+},
+"nama": "Lalapan dan Sambal"
+}, {
+"bahan": {
+"bawang": 1,
+"cabai": 2,
+"tomat": 2
+},
+"nama": "Sambal Tomat"
+}, {
+"bahan": {
+"mentimun": 1,
+"paprika": 1,
+"pegagan": 1,
+"selada": 1,
+"selada_air": 1,
+"tomat": 1
+},
+"nama": "Salad Segar"
+}, {
+"bahan": {
+"bawang": 1,
+"cabai": 1,
+"kacang_panjang": 1,
+"kedelai": 1,
+"labu_siam": 1,
+"terong": 1
+},
+"nama": "Sayur Lodeh"
+}, {
+"bahan": {
+"bawang_putih": 1,
+"cabai_rawit": 1,
+"kedelai": 2,
+"kunyit": 1
+},
+"nama": "Tempe Bumbu Kuning"
+}, {
+"bahan": {
+"bawang": 1,
+"bawang_daun": 1,
+"jagung": 2,
+"seledri": 1
+},
+"nama": "Perkedel Jagung"
+}, {
+"bahan": {
+"bawang": 1,
+"bayam": 1,
+"jagung": 1,
+"okra": 2
+},
+"nama": "Sayur Bening Okra"
+}, {
+"bahan": {
+"cabai": 1,
+"melon": 1,
+"mentimun": 1,
+"semangka": 1
+},
+"nama": "Rujak Buah"
+}, {
+"bahan": {
+"melon": 1,
+"semangka": 1,
+"tebu": 1
+},
+"nama": "Es Buah Tebu"
+}, {
+"bahan": {
+"bit": 1,
+"jahe": 1,
+"wortel": 2
+},
+"nama": "Jus Sehat"
+}, {
+"bahan": {
+"jahe": 1,
+"kunyit": 2,
+"tebu": 1
+},
+"nama": "Jamu Kunyit Asam"
+}, {
+"bahan": {
+"labu_kuning": 1,
+"singkong": 1,
+"tebu": 1,
+"ubi_jalar": 1
+},
+"nama": "Kolak Manis"
+}, {
+"bahan": {
+"jahe": 1,
+"talas": 2,
+"tebu": 1
+},
+"nama": "Bubur Talas"
+}, {
+"bahan": {
+"bawang_putih": 1,
+"lobak": 2,
+"seledri": 1,
+"wortel": 1
+},
+"nama": "Sup Lobak"
+}, {
+"bahan": {
+"bawang": 1,
+"bawang_daun": 1,
+"kentang": 2,
+"seledri": 1
+},
+"nama": "Perkedel Kentang"
+}, {
+"bahan": {
+"bawang_putih": 1,
+"jahe": 1,
+"selada_air": 2
+},
+"nama": "Sup Selada Air"
+}, {
+"bahan": {
+"bawang_putih": 1,
+"cabai": 1,
+"jahe": 1,
+"teratai": 2
+},
+"nama": "Tumis Batang Teratai"
+}, {
+"bahan": {
+"bawang": 1,
+"brokoli": 1,
+"paprika": 2
+},
+"nama": "Tumis Paprika Brokoli"
+}, {
+"bahan": {
+"bawang": 1,
+"cabai_rawit": 1,
+"kunyit": 1,
+"padi": 2
+},
+"nama": "Nasi Kuning"
+}, {
+"bahan": {
+"bawang_putih": 1,
+"cabai": 1,
+"singkong": 2
+},
+"nama": "Keripik Singkong Pedas"
+}, {
+"bahan": {
+"jagung": 2,
+"kacang_tanah": 2
+},
+"nama": "Jagung Bakar dan Kacang Rebus"
+}]
+kategori = [["Sayur Daun", ["kangkung", "bayam", "sawi", "pakcoy", "selada", "selada_air", "genjer", "paku", "pegagan", "seledri", "kemangi", "bawang_daun"]], ["Sayur Buah dan Polong", ["tomat", "terong", "paprika", "mentimun", "okra", "buncis", "kacang_panjang", "labu_siam", "labu_kuning"]], ["Sayur Bunga dan Kol", ["kubis", "brokoli", "kembang_kol"]], ["Umbi dan Akar", ["wortel", "lobak", "bit", "kentang", "ubi_jalar", "singkong", "talas"]], ["Bumbu dan Rempah", ["cabai", "cabai_rawit", "bawang", "bawang_putih", "jahe", "kunyit"]], ["Buah Segar", ["semangka", "melon"]], ["Biji dan Kacang", ["padi", "jagung", "kacang_tanah", "kedelai"]], ["Lainnya", ["tebu", "teratai"]]]

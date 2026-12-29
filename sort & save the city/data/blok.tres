@@ -1,0 +1,32 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://data/data.gd" id="1_yq2g3"]
+
+[resource]
+script = ExtResource("1_yq2g3")
+isi = {
+0: {
+"ciri": "kering dan gembur, seperti tanah kebun biasa",
+"nama": "Tanah Kering",
+"poly": PackedVector2Array(80, 470, 378, 362, 662, 428, 385, 568),
+"tanah": "biasa"
+},
+1: {
+"ciri": "berpasir, gembur, dan mudah menyerap air",
+"nama": "Tanah Berpasir",
+"poly": PackedVector2Array(480, 344, 640, 278, 852, 318, 712, 402),
+"tanah": "berpasir"
+},
+2: {
+"ciri": "lempung yang subur dan menyimpan air dengan baik",
+"nama": "Tanah Lempung",
+"poly": PackedVector2Array(808, 412, 968, 324, 1276, 368, 1162, 468, 1078, 480),
+"tanah": "lempung"
+},
+3: {
+"ciri": "selalu basah dan berlumpur, seperti sawah",
+"nama": "Lahan Basah",
+"poly": PackedVector2Array(500, 580, 755, 440, 1098, 522, 930, 722),
+"tanah": "basah"
+}
+}

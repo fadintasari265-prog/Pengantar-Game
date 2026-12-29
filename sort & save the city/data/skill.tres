@@ -1,0 +1,49 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://data/data.gd" id="1_p3twk"]
+
+[resource]
+script = ExtResource("1_p3twk")
+skill = [{
+"kunci": "siram",
+"level": ["Saat menyiram, tanaman haus di sekitarnya ikut tersiram. Cooldown 30 detik.", "Siram area cooldown 20 detik, ditambah Siram Otomatis tiap 20 detik.", "Siram area cooldown 10 detik, otomatis tiap 10 detik, jangkauan lebih luas."],
+"nama": "Siram Cepat",
+"tempat": "Dipakai di: game Menanam",
+"warna": Color(0.2, 0.55, 0.9, 1)
+}, {
+"kunci": "kompos",
+"level": ["Saat memberi kompos, tanaman lapar di sekitarnya ikut diberi. Cooldown 30 detik.", "Kompos area cooldown 20 detik, ditambah Kompos Otomatis tiap 20 detik.", "Kompos area cooldown 10 detik, otomatis tiap 10 detik, jangkauan lebih luas."],
+"nama": "Kompos Cepat",
+"tempat": "Dipakai di: game Menanam",
+"warna": Color(0.52, 0.36, 0.2, 1)
+}, {
+"kunci": "panen",
+"level": ["Saat memanen, tanaman matang di sekitarnya ikut terpanen. Cooldown 30 detik.", "Cooldown jadi 20 detik.", "Cooldown 10 detik dan jangkauan lebih luas."],
+"nama": "Panen Cepat",
+"tempat": "Dipakai di: game Menanam",
+"warna": Color(0.85, 0.5, 0.1, 1)
+}, {
+"kunci": "basmi",
+"level": ["Saat membasmi hama, hama di tanaman sekitarnya ikut terbasmi. Cooldown 30 detik.", "Cooldown jadi 20 detik.", "Cooldown 10 detik dan jangkauan lebih luas."],
+"nama": "Basmi Luas",
+"tempat": "Dipakai di: game Menanam",
+"warna": Color(0.8, 0.2, 0.2, 1)
+}, {
+"kunci": "obat",
+"level": ["Saat mengobati, tanaman sakit di sekitarnya ikut sembuh. Cooldown 30 detik.", "Cooldown jadi 20 detik.", "Cooldown 10 detik dan jangkauan lebih luas."],
+"nama": "Obat Semprot",
+"tempat": "Dipakai di: game Menanam",
+"warna": Color(0.55, 0.3, 0.7, 1)
+}, {
+"kunci": "sekop",
+"level": ["Saat memakai sekop, tanaman mati dan gulma di sekitarnya ikut dibersihkan. Cooldown 30 detik.", "Cooldown jadi 20 detik.", "Cooldown 10 detik dan jangkauan lebih luas."],
+"nama": "Sekop Lebar",
+"tempat": "Dipakai di: game Menanam",
+"warna": Color(0.4, 0.42, 0.48, 1)
+}, {
+"kunci": "lapak",
+"level": ["Saat menyerahkan pesanan, dapat bonus uang 25%. Cooldown 30 detik.", "Bonus uang 50%, cooldown 20 detik.", "Bonus uang 75%, cooldown 10 detik."],
+"nama": "Pelanggan Royal",
+"tempat": "Dipakai di: Lapak Pasar",
+"warna": Color(0.8, 0.62, 0.05, 1)
+}]
